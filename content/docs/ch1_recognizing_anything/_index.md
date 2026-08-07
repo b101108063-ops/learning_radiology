@@ -30,7 +30,8 @@ Röntgen 當時正在研究**陰極射線管（Cathode Ray Tube）**，卻注意
 - X 光的發現徹底改變了醫學診斷的面貌
 - 了解更多早期歷史，請見 **e-Appendix E**
 
-### Fig. 1.1 X光的發現
+![Wilhelm Röntgen 1895年發現X光](/images/ch1/ch1_p014_1.jpeg)
+#### Fig. 1.1 Wilhelm Röntgen 1895年發現X光
 > Wilhelm Röntgen 在 1895 年德國的實驗室中發現了 X 射線。這項發現為他贏得了歷史上第一座諾貝爾物理學獎。
 
 ---

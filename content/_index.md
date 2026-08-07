@@ -9,13 +9,14 @@ description: "Learning Radiology 繁體中文學習指南"
 
 ## 章節導覽
 
-| 章節 | 主題 | 狀態 |
-|------|------|------|
-| [CH1 辨識一切：過去、現在與未來](/docs/ch1_recognizing_anything/) | X光、CT、超聲波、MRI、核子醫學、AI | 已完成 |
-| [CH2 辨識正常肺部解剖](/docs/ch2_pulmonary_anatomy/) | 胸片技術、肺血管、支氣管、肋膜、CT解剖 | 已完成 |
-| [CH3 辨識正常心臟解剖](/docs/ch3_cardiac_anatomy/) | 心臟輪廓、CT、冠狀动脉、MRI | 已完成 |
-| CH4 辨識肺部浸潤病變 | Airspace vs. Interstitial Disease | 進行中 |
-| CH5 辨識肺部實化與不透性病變 | Hemithorax opacification | 待處理 |
+| 章節 | 主題 | 圖片 | 狀態 |
+|------|------|------|------|
+| [CH1](/docs/ch1_recognizing_anything/) | 辨識一切：過去、現在與未來 | 11張 | 已完成 |
+| [CH2](/docs/ch2_pulmonary_anatomy/) | 辨識正常肺部解剖 | 11張 | 已完成 |
+| [CH3](/docs/ch3_cardiac_anatomy/) | 辨識正常心臟解剖 | 9張 | 已完成 |
+| [CH4](/docs/ch4_airspace_interstitial/) | 辨識肺部浸潤病變 | 12張 | 已完成 |
+| [CH5](/docs/ch5_opacified_hemithorax/) | 辨識肺部實化與不透性病變 | 4張 | 已完成 |
+| [CH6](/docs/ch6_atelectasis/) | 辨識肺塌陷 | 9張 | 已完成 |
 
 ## 如何使用本指南
 

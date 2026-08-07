@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH4 辨識 Airspace 與 Interstitial 肺病 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch4辨識-airspace-與-interstitial-肺病">CH4｜辨識 Airspace 與 Interstitial 肺病</h1>
+<p><strong>Recognizing Airspace Versus Interstitial Lung Disease</strong></p>
+<hr>
+<h2 id="-章節摘要">📋 章節摘要</h2>
+<p>肺部疾病依病理與影像表現可分為兩大類：<strong>Airspace disease（肺泡性疾病）<strong>與</strong>Interstitial disease（間質性疾病）</strong>。本章節學習如何從傳統胸部 X 光與 CT 影像區分這兩種模式，進而縮小鑑別診斷範圍。</p>
+<blockquote>
+<p><strong>Case Quiz 4 思考題</strong>
+左肺上葉特寫影像——這是 airspace disease 還是 interstitial lung disease？若合併咳嗽病史，最可能的診斷為何？（答案見本章末）</p>
+</blockquote>
+<hr>
+<h2 id="-肺實質疾病分類box-41">🏷️ 肺實質疾病分類（Box 4.1）</h2>
+<p>肺實質疾病可分為兩大類：</p>
+<table>
+  <thead>
+      <tr>
+          <th>Airspace Diseases（急性）</th>
+          <th>Airspace Diseases（慢性）</th>
+          <th>Interstitial Diseases（Reticular）</th>
+          <th>Interstitial Diseases（Nodular）</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Pneumonia</td>
+          <td>Adenocarcinoma</td>
+          <td>Pulmonary interstitial edema</td>
+          <td>Bronchogenic carcinoma</td>
+      </tr>
+      <tr>
+          <td>Pulmonary alveolar edema</td>
+          <td>Alveolar cell proteinosis</td>
+          <td>Interstitial pneumonia</td>
+          <td>Metastases</td>
+      </tr>
+      <tr>
+          <td>Hemorrhage</td>
+          <td>Sarcoidosis</td>
+          <td>Scleroderma</td>
+          <td>Silicosis</td>
+      </tr>
+      <tr>
+          <td>Aspiration</td>
+          <td>Lymphoma</td>
+          <td>Sarcoid</td>
+          <td>Miliary tuberculosis</td>
+      </tr>
+      <tr>
+          <td>Near-drowning</td>
+          <td></td>
+          <td></td>
+          <td>Sarcoid</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-airspace-disease肺泡性疾病的特性">🔵 Airspace Disease（肺泡性疾病）的特性</h2>
+<p>Airspace disease 的特徵：</p>
+<ul>
+<li><strong>邊緣模糊（indistinct margins）</strong>——無法清楚界定疾病與正常肺組織的界線</li>
+<li><strong>質地鬆軟（fluffy, cloudlike, hazy appearance）</strong>——呈現雲霧狀陰影</li>
+<li><strong>病灶趨於融合（confluent）</strong>——多個病灶互相融合，邊界難以分辨</li>
+<li><strong>可能出現 Air bronchogram 或 Silhouette sign</strong></li>
+</ul>
+<h3 id="fig-41彌漫性-airspace-disease肺水腫">Fig. 4.1｜彌漫性 Airspace Disease——肺水腫</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p050_1.jpeg" alt="Fig. 4.1 彌漫性肺泡性肺水腫"></p>
+<p>雙側肺門周圍 fluffy、confluent 的 airspace disease，有時稱為 <strong>bat-wing 或 angel-wing 分布</strong>，是肺泡性肺水腫的典型表現。心臟擴大。</p>
+<hr>
+<h3 id="fig-42右下葉肺炎">Fig. 4.2｜右下葉肺炎</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p050_2.jpeg" alt="Fig. 4.2 右下葉肺炎"></p>
+<p>右下葉區域之 increased opacification，屬 airspace disease 特性。病灶與右側橫膈中段輪廓相連（silhouette sign），可定位為下葉病變。</p>
+<hr>
+<h3 id="-air-bronchogram支氣管氣像">🔊 Air Bronchogram（支氣管氣像）</h3>
+<p><strong>Air bronchogram = 當支氣管周圍的空氣被液體或軟組織取代時，支氣管內的空氣得以顯影，形成黑色分支狀結構。</strong></p>
+<ul>
+<li>正常：支氣管壁極薄，內含空氣，周圍也是空氣 → 支氣管不可見</li>
+<li>病變時：周圍空氣被流體/軟組織取代 → 支氣管內空氣顯影</li>
+</ul>
+<h3 id="fig-43ct-上的-air-bronchogram">Fig. 4.3｜CT 上的 Air Bronchogram</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p050_3.jpeg" alt="Fig. 4.3 CT 上的 Air Bronchogram"></p>
+<p>CT 影像可見黑色分支狀結構（箭頭），代表因發炎性滲出液充滿周圍肺泡而顯影的支氣管內空氣。本例為支氣管肺癌造成的阻塞性肺炎。</p>
+<blockquote>
+<p><strong>能填充肺泡的非空氣物質包括：</strong></p>
+<ul>
+<li>液體（如肺水腫）</li>
+<li>血液（如肺出血）</li>
+<li>胃酸（如吸入性肺炎）</li>
+<li>發炎性滲出液（如肺炎）</li>
+<li>水（如 near-drowning）</li>
+</ul>
+</blockquote>
+<hr>
+<h3 id="-silhouette-sign輪廓徵">🖼️ Silhouette Sign（輪廓徵）</h3>
+<p><strong>當兩個相同密度的物體（如水分與軟組織）接觸時，彼此之間的邊界會消失——這就是 Silhouette sign。</strong></p>
+<p>此徵象不僅在胸部 X 光中有價值，整個影像醫學都可應用於定位病灶與判斷密度。</p>
+<h3 id="fig-44silhouette-sign右中葉肺炎">Fig. 4.4｜Silhouette Sign——右中葉肺炎</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p051_1.jpeg" alt="Fig. 4.4 Silhouette Sign, 右中葉肺炎"></p>
+<p>(A) 心臟右側可見均質陰影，遮蔽右心邊界（黑色箭頭），代表病變與心臟密度相同（液體或軟組織）。病變未遮蔽右側橫膈（白色實線箭頭），上界為水平裂隙（虛線箭頭），可定位為<strong>右中葉</strong>。</p>
+<p>(B) 確認病變位於前方的右中葉，上界為小裂隙（實線箭頭），下界為大裂隙（虛線箭頭）。</p>
+<hr>
+<h3 id="fig-45右上葉肺炎球菌肺炎">Fig. 4.5｜右上葉肺炎球菌肺炎</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p051_2.jpeg" alt="Fig. 4.5 右上葉肺炎球菌肺炎"></p>
+<p>右上葉可見 fluffy airspace disease（實線箭頭）合併 air bronchogram（虛線箭頭）。痰液培養確認為 <em>Streptococcus pneumoniae</em>。</p>
+<hr>
+<h2 id="-airspace-disease-特徵總整理box-42">📦 Airspace Disease 特徵總整理（Box 4.2）</h2>
+<ul>
+<li>肺部產生 <strong>fluffy、cloudlike、hazy</strong> 的不透射線陰影</li>
+<li>邊緣<strong>模糊、不清楚</strong></li>
+<li>陰影趨於<strong>融合</strong>，相互融合</li>
+<li>可能出現 <strong>air bronchogram</strong> 或 <strong>silhouette sign</strong></li>
+</ul>
+<hr>
+<h2 id="-常見-airspace-disease-病因">🔴 常見 Airspace Disease 病因</h2>
+<h3 id="1-pneumonia肺炎">1. Pneumonia（肺炎）</h3>
+<ul>
+<li>社區性大葉性或節段性肺炎約 <strong>90% 由 Streptococcus pneumoniae 引起</strong></li>
+<li>影像多為 patchy、segmental 或 lobar airspace disease</li>
+<li>可能出現 air bronchogram</li>
+<li><strong>通常在 10 天內消散</strong>（肺炎球菌肺炎可在 48 小時內清除）</li>
+</ul>
+<h3 id="2-pulmonary-alveolar-edema肺泡性肺水腫">2. Pulmonary Alveolar Edema（肺泡性肺水腫）</h3>
+<ul>
+<li><strong>典型表現</strong>：雙側、肺門周圍 airspace disease（bat-wing/angel-wing 分布）</li>
+<li>通常為雙側，但可能不對稱</li>
+<li>心因性肺水腫常伴隨 <strong>pleural effusions</strong> 及裂隙增厚</li>
+<li><strong>肺泡性肺水腫通常不出现 air bronchogram</strong>（因為液體也填充了支氣管內）</li>
+<li><strong>治療後通常在 48 小時內快速消退</strong></li>
+</ul>
+<h3 id="3-aspiration吸入性肺炎">3. Aspiration（吸入性肺炎）</h3>
+<ul>
+<li>病變分布取決於吸入時的<strong>姿勢</strong>與<strong>物質</strong></li>
+<li>臥床患者通常吸入<strong>下葉或上葉後側</strong></li>
+<li><strong>右主支氣管較直較粗</strong>，所以吸入更常見於<strong>右下葉</strong></li>
+<li>良性物質或水吸入後通常 <strong>24-48 小時內消散</strong></li>
+<li>感染性吸入則可能需<strong>數週</strong>才能消散</li>
+</ul>
+<hr>
+<h2 id="-interstitial-lung-disease間質性肺病的特性">🟡 Interstitial Lung Disease（間質性肺病）的特性</h2>
+<p>肺間質包含：<strong>結締組織、淋巴管、血管、支氣管</strong>——這些結構圍繞並支撐肺泡。</p>
+<p>Interstitial lung disease 在 X 光上呈現離散的「顆粒」狀病變，分布於豐富的肺間質網絡中。</p>
+<h3 id="fig-46吸入性肺炎右下葉及左下葉">Fig. 4.6｜吸入性肺炎——右下葉及左下葉</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p053_1.jpeg" alt="Fig. 4.6 吸入性肺炎，雙下葉"></p>
+<p>雙下葉 fluffy 陰影，邊緣模糊，為 airspace disease 特性。雙下葉分布應懷疑吸入。本例患者近期中風，錄影吞嚥檢查確認有吸入。</p>
+<hr>
+<h3 id="-interstitial-lung-disease-特徵總整理box-43">📦 Interstitial Lung Disease 特徵總整理（Box 4.3）</h3>
+<ul>
+<li>呈現**網狀（reticular）、結節狀（nodular）或網結狀（reticulonodular）**模式</li>
+<li>疾病「顆粒」被<strong>正常充氣肺組織</strong>分隔</li>
+<li>邊緣<strong>銳利、離散</strong></li>
+<li>可為局竃性或瀰漫性分布</li>
+<li><strong>通常不出現 air bronchogram</strong></li>
+</ul>
+<h3 id="三種-interstitial-disease-影像模式">三種 Interstitial Disease 影像模式</h3>
+<h3 id="fig-47varicella-肺炎">Fig. 4.7｜Varicella 肺炎</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p053_2.jpeg" alt="Fig. 4.7 Varicella 肺炎"></p>
+<p>無數鈣化肉芽腫，存在於肺間質中，在 X 光上呈現為右肺 small, discrete nodules（圓圈處）。患者有水痘肺炎病史，癒後留下多發小鈣化肉芽腫。</p>
+<h3 id="fig-48三種-interstitial-lung-disease-模式">Fig. 4.8｜三種 Interstitial Lung Disease 模式</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p053_3.jpeg" alt="Fig. 4.8 三種 Interstitial Lung Disease 模式"></p>
+<p>(A) <strong>Reticular interstitial disease</strong>——呈現縱橫交錯的線狀網絡（圓圈），本例為晚期結節病。</p>
+<p>(B) <strong>Nodular interstitial disease</strong>——呈現散在點狀結節（圓圈），本例為甲狀腺癌術後肺轉移。</p>
+<p>(C) <strong>Reticulonodular interstitial disease</strong>——同時包含線狀與點狀混合模式（圓圈），本例為結節病患者右下葉局部特寫。</p>
+<hr>
+<h2 id="-診斷陷阱">⚠️ 診斷陷阱</h2>
+<h3 id="fig-49病變邊緣的判讀">Fig. 4.9｜病變邊緣的判讀</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p054_1.jpeg" alt="Fig. 4.9 病變邊緣的判讀"></p>
+<p>當間質病變過多時，重疊效應可能讓原本的離散顆粒看起來像融合的 airspace disease（黑色圓圈）。<strong>解決方法：觀察病變邊緣地帶</strong>（白色圓圈），可更清楚判斷是否為間質病變。CT 也能提供更精確的鑑別。</p>
+<hr>
+<h2 id="-常見-interstitial-lung-disease-病因">🟣 常見 Interstitial Lung Disease 病因</h2>
+<h3 id="主要-reticular-模式">【主要 Reticular 模式】</h3>
+<h4 id="1-pulmonary-interstitial-edema間質性肺水腫">1. Pulmonary Interstitial Edema（間質性肺水腫）</h4>
+<p>成因：</p>
+<ul>
+<li><strong>毛細血管壓力增加</strong>（充血性心衰竭）</li>
+<li><strong>毛細血管通透性增加</strong>（過敏反應）</li>
+<li><strong>液體吸收減少</strong>（淋巴管癌病變）</li>
+</ul>
+<p>間質性肺水腫被視為肺泡性肺水腫的<strong>前期病變</strong>，經典影像學表現：</p>
+<h3 id="fig-410間質性肺水腫充血性心衰竭">Fig. 4.10｜間質性肺水腫——充血性心衰竭</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p055_1.jpeg" alt="Fig. 4.10 間質性肺水腫，充血性心衰竭"></p>
+<p>右肺局部可見肺間質紋路增粗（黑色圓圈）。多發 <strong>Kerley B lines</strong>（白色圓圈）代表間質增厚中的液體。下副裂隙可見液體增厚（箭頭）。</p>
+<p>四大經典影像學發現：</p>
+<ul>
+<li><strong>裂隙積液</strong>（major &amp; minor fissures）</li>
+<li><strong>支氣管袖套徵（peribronchial cuffing）</strong>——支氣管壁水腫</li>
+<li><strong>肋膜積液（pleural effusions）</strong></li>
+<li><strong>Kerley B lines</strong></li>
+</ul>
+<blockquote>
+<p><strong>重要：患者可能肺部理學檢查發現少（囉音不明顯），但 X 光已顯示明顯間質性肺水腫</strong>——因為液體主要堆積在肺間質而非肺泡。</p>
+</blockquote>
+<h4 id="2-interstitial-pneumonia間質性肺炎">2. Interstitial Pneumonia（間質性肺炎）</h4>
+<p><strong>尋常性間質性肺炎（UIP）</strong></p>
+<ul>
+<li>為特發性肺纖維化的常見表現</li>
+<li>好發於<strong>老年男性</strong>，與抽菸及胃食道逆流相關</li>
+<li>早期：胸片可能正常，僅見<strong>細網狀 pattern</strong>（尤其肺底部）</li>
+<li>進展：pattern 變粗，最後形成<strong>蜂窩狀（honeycombing）</strong></li>
+<li>CT 診斷標準：<strong>蜂窩狀變化、周邊網狀 opacity、牽曳性支氣管擴張</strong>，好發於肺底部</li>
+</ul>
+<h3 id="fig-411uip尋常性間質性肺炎">Fig. 4.11｜UIP（尋常性間質性肺炎）</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p055_2.jpeg" alt="Fig. 4.11 UIP，CT 影像"></p>
+<p>CT 軸位片顯示肺底部、周邊分布的異常，符合 UIP 典型分布。小囊狀空間即蜂窩狀變化（橢圓），伴隨支氣管擴張（支氣管壁增厚，箭頭）。</p>
+<p><strong>非特異性間質性肺炎（NSIP）</strong></p>
+<ul>
+<li>常見於<strong>結締組織疾病</strong>（如硬皮症）患者</li>
+<li>預後比 UIP 好</li>
+<li>CT 表現：<strong>基底部的 ground-glass opacity</strong>，有時伴隨周邊保留（subpleural sparing）</li>
+<li>晚期可見牽曳性支氣管擴張</li>
+</ul>
+<h3 id="fig-412nsip非特異性間質性肺炎">Fig. 4.12｜NSIP（非特異性間質性肺炎）</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p055_3.jpeg" alt="Fig. 4.12 NSIP，CT 影像"></p>
+<p>右側周邊可見 ground-glass opacity（圓圈），肺紋路及支氣管大致完整。Ground-glass opacity 為非特異性術語，指肺部區域密度增加但血管及支氣管輪廓仍可見。雙肺可見支氣管擴張（箭頭）。患者確診硬皮症。</p>
+<hr>
+<h3 id="主要-nodular-模式">【主要 Nodular 模式】</h3>
+<h4 id="3-bronchogenic-carcinoma支氣管肺癌">3. Bronchogenic Carcinoma（支氣管肺癌）</h4>
+<p>四種主要細胞類型：Adenocarcinoma、Squamous cell carcinoma、Small cell carcinoma、Large cell carcinoma</p>
+<ul>
+<li><strong>Adenocarcinoma</strong> 可表現為周邊 solitary pulmonary nodule</li>
+<li>結節邊緣通常比 airspace disease <strong>更銳利、離散</strong></li>
+<li>CT 可顯示<strong>毛刺（spiculation）或邊緣不規則</strong>，傳統 X 光可能看不到</li>
+</ul>
+<h3 id="fig-413adenocarcinoma右上葉">Fig. 4.13｜Adenocarcinoma——右上葉</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p056_1.jpeg" alt="Fig. 4.13 Adenocarcinoma，右上葉"></p>
+<p>右上葉可見腫塊（白色箭頭），上外側緣稍模糊（黑色箭頭）。CT 確認有肺門及氣管旁淋巴結病變。切片確認為原發性肺 adenocarcinoma。</p>
+<h4 id="4-metastases-to-the-lung肺部轉移">4. Metastases to the Lung（肺部轉移）</h4>
+<p>肺部轉移有三種模式：</p>
+<p><strong>a) 血行轉移（Hematogenous metastases）</strong></p>
+<ul>
+<li>經血液擴散</li>
+<li>通常形成<strong>2 個以上結節</strong>，大者稱為「炮彈狀轉移（cannonball metastases）」</li>
+<li>常見原發腫瘤：<strong>乳房、結腸直腸、腎細胞、膀胱、睪丸、頭頸部癌、軟組織肉瘤、黑色素瘤</strong></li>
+</ul>
+<h3 id="fig-414a血行性轉移ct">Fig. 4.14A｜血行性轉移——CT</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p056_2.jpeg" alt="Fig. 4.14A 血行性肺轉移，CT"></p>
+<p>雙肺可見多發離散結節，大小不一（箭頭）。多發結節的鑑別診斷首選為轉移性腫瘤。本例為結腸癌轉移。</p>
+<p><strong>b) 淋巴管擴散（Lymphangitic spread）</strong></p>
+<ul>
+<li>與心衰竭引起的間質性肺水腫表現相似</li>
+<li><strong>關鍵區別：通常侷限於單一肺段、單一葉或單側肺</strong></li>
+<li>表現：Kerley lines、裂隙積液、肋膜積液</li>
+</ul>
+<h3 id="fig-414b淋巴管癌病變">Fig. 4.14B｜淋巴管癌病變</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p056_3.jpeg" alt="Fig. 4.14B 淋巴管癌病變，CT"></p>
+<p>右肺間質紋路增粗（黑色橢圓），間隔線增厚（白色橢圓），裂隙積液（白色箭頭），淋巴結病變（黑色箭頭），為支氣管肺癌引起的淋巴管癌病變。</p>
+<p><strong>c) 直接侵犯（Direct extension）</strong></p>
+<ul>
+<li>最少見</li>
+<li>可能產生局部周邊腫塊，常伴隨<strong>肋骨破壞</strong></li>
+</ul>
+<h3 id="fig-414c直接侵犯">Fig. 4.14C｜直接侵犯</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p057_1.jpeg" alt="Fig. 4.14C 肺癌直接侵犯胸壁"></p>
+<p>肺癌直接侵犯並穿過胸壁（箭頭）。</p>
+<hr>
+<h3 id="mixed-reticular--nodular-模式">【Mixed Reticular &amp; Nodular 模式】</h3>
+<h4 id="5-sarcoidosis結節病">5. Sarcoidosis（結節病）</h4>
+<p>除雙側肺門及右氣管旁淋巴結病變外，約半數胸腔結節病患者也會有<strong>間質性肺病</strong>（通常為 reticular + nodular 混合）。</p>
+<p>疾病進展分期：</p>
+<ul>
+<li><strong>Stage I</strong>：僅有淋巴結病變</li>
+<li><strong>Stage II</strong>：淋巴結病變 + 間質性肺病</li>
+<li><strong>Stage III</strong>：淋巴結病變消退，間質性肺病殘留</li>
+<li><strong>Stage IV</strong>：肺纖維化</li>
+</ul>
+<h3 id="fig-415sarcoidosis">Fig. 4.15｜Sarcoidosis</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p057_2.jpeg" alt="Fig. 4.15 Sarcoidosis"></p>
+<p>胸部正面 X 光顯示雙側肺門（黑色實線箭頭）及右氣管旁淋巴結病變（黑色虛線箭頭），為結節病淋巴結病變的經典型分布。同時可見雙側網結狀間質性肺病（圓圈）。</p>
+<blockquote>
+<p>大多數因結節病引起肺實質病變的患者，疾病會<strong>完全消退</strong>。</p>
+</blockquote>
+<hr>
+<h2 id="-mixed-airspace--interstitial-disease結核病">🟤 Mixed Airspace &amp; Interstitial Disease——結核病</h2>
+<p>並非所有疾病都遵守單一模式的規則，有些疾病同時呈現兩種模式，或先以 airspace 表現，後續演變為 interstitial。**結核病（Tuberculosis, TB）**就是典型的混合型疾病。</p>
+<p>全球約 <strong>1/3 人口</strong>已感染 Mycobacterium tuberculosis。美國結核病發生率下降，但開發中國家仍在上升。大多數感染者無症狀，約 1/10 會發展成活動性結核。</p>
+<hr>
+<h3 id="初級結核primary-tb">初級結核（Primary TB）</h3>
+<p>少數患者有臨床表現。好發於上葉（略多於下葉）。</p>
+<p>典型表現：</p>
+<h3 id="fig-416初級結核">Fig. 4.16｜初級結核</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p057_3.jpeg" alt="Fig. 4.16 初級結核"></p>
+<p>右肺門因淋巴結病變而腫大（黑色箭頭）。單側肺門淋巴結病變可能是<em>結核桿菌</em>初次感染的<strong>唯一表現</strong>（兒童更常見）。若產生肺炎，初級結核影響上葉（白色實線箭頭）略多於下葉（白色虛線箭頭）。</p>
+<ul>
+<li><strong>大葉性肺炎</strong>（尤其伴隨淋巴結病變）</li>
+<li>單側肺門或縱隔淋巴結病變（<strong>無肺實質病變</strong>——兒童更常見）</li>
+<li><strong>大型、無症狀性肋膜積液</strong>（成人更常見）</li>
+<li>空洞極少見</li>
+</ul>
+<h3 id="fig-417結核性肋膜積液">Fig. 4.17｜結核性肋膜積液</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p057_4.jpeg" alt="Fig. 4.17 結核性肋膜積液"></p>
+<p>右側大型肋膜積液（箭頭）。結核性積液為滲出液，可見於初發或再發型結核，但更常見於初發型。通常為單側，且有** loculate（分隔）傾向**。患者可能症狀輕微但積液已大量。</p>
+<hr>
+<h3 id="再發結核postprimary-tb--reactivation-tb">再發結核（Postprimary TB / Reactivation TB）</h3>
+<p>成人結核大多為童年期初次感染的再發。病變主要位於：</p>
+<ul>
+<li><strong>上葉尖段及後段</strong></li>
+<li><strong>下葉背側段</strong></li>
+</ul>
+<p>病理特徵：<strong>乾酪樣壞死</strong>與<strong>結核結節</strong>（單核巨噬細胞團、Langerhans 巨細胞、周圍淋巴球及纖維母細胞）</p>
+<p>癒合後通常產生<strong>纖維化及攣縮</strong>。</p>
+<h3 id="fig-418再發結核空洞">Fig. 4.18｜再發結核空洞</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p057_5.jpeg" alt="Fig. 4.18 再發結核空洞"></p>
+<p>上葉可見薄壁空洞，內緣平滑，無氣液面（箭頭）。空洞活性與否需依臨床症狀判斷。本例有活動性結核的臨床表現。</p>
+<p><strong>分布特徵：</strong></p>
+<ul>
+<li><strong>雙側上葉空洞性疾病很常見</strong>——空洞壁薄、內緣平滑，通常無氣液面</li>
+<li>也可表現為肺炎</li>
+<li><strong>氣管內擴散（Transbronchial spread）</strong>：可從一側上葉擴散至對側下葉或同側其他肺葉</li>
+</ul>
+<h3 id="fig-419再發結核併氣管內擴散">Fig. 4.19｜再發結核併氣管內擴散</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p058_1.jpeg" alt="Fig. 4.19 再發結核伴氣管內擴散"></p>
+<p>雙上葉肺炎（白色實線箭頭）。雙上葉浸潤中可見多發透亮區（空洞，尤其左側黑色箭頭）。<strong>空洞性上葉肺炎應高度懷疑結核</strong>。舌葉也有浸潤（白色虛線箭頭），為氣管內擴散的另一表現。</p>
+<p><strong>後遺症：</strong></p>
+<ul>
+<li><strong>支氣管擴張（Bronchiectasis）</strong>：通常無症狀，可發展（Fig. 4.20）</li>
+<li><strong>支氣管狹窄（Bronchostenosis）</strong>：初始感染後多年因纖維化及攣縮導致慢性肺葉塌陷（中葉症候群）</li>
+<li><strong>結核瘤（Tuberculoma）</strong>：單一肺結節，可見於初發或再發型，常伴隨周邊衛星病灶</li>
+</ul>
+<blockquote>
+<p><strong>再發結核出現肋膜積液幾乎代表疾病直接蔓延至肋膜腔，應視為膿胸，預後比初發型更差。</strong></p>
+</blockquote>
+<h3 id="fig-420結核性支氣管擴張">Fig. 4.20｜結核性支氣管擴張</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p058_2.jpeg" alt="Fig. 4.20 結核性支氣管擴張"></p>
+<p>結核（原發及再發）後遺的支氣管擴張並不少見。可因支氣管內感染或相鄰纖維化（牽曳性支氣管擴張）引起。上葉尖段及後段最常受影響。多發小囊狀結構可形成類似蜂窩外觀（圓圈）。</p>
+<hr>
+<h3 id="粟粒性結核miliary-tb">粟粒性結核（Miliary TB）</h3>
+<ul>
+<li>發病隱襲，發燒、寒顫、盜汗常見</li>
+<li>從散播到 X 光出現可能需<strong>數週</strong></li>
+<li>可為初發或再發型，但臨床表現可能延遲數年</li>
+</ul>
+<p>結節初時約 <strong>1mm</strong>，未治療可長至 <strong>2-3mm</strong>，治療後迅速消退。<strong>粟粒性結核癒後鮮少鈣化。</strong></p>
+<h3 id="fig-421miliary-tuberculosis">Fig. 4.21｜Miliary Tuberculosis</h3>
+<p><img src="/learning_radiology/images/ch4/ch4_p059_1.jpeg" alt="Fig. 4.21 Miliary Tuberculosis，CT"></p>
+<p>CT 軸位片可見無數小圓形結節（圓圈）。疾病初期結節極小，傳統 X 光難以偵測。</p>
+<hr>
+<h3 id="-引起-miliary-lung-disease-的常見原因box-44">📦 引起 Miliary Lung Disease 的常見原因（Box 4.4）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>病因</th>
+          <th>備註</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Miliary tuberculosis</td>
+          <td>粟粒狀結核</td>
+      </tr>
+      <tr>
+          <td>Histoplasmosis</td>
+          <td>組織漿菌病</td>
+      </tr>
+      <tr>
+          <td>Sarcoidosis</td>
+          <td>結節病</td>
+      </tr>
+      <tr>
+          <td>Pneumoconiosis（尤其 Silicosis）</td>
+          <td>塵肺症（矽肺症）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-case-quiz-4-解答">✅ Case Quiz 4 解答</h2>
+<p>左肺上葉可見 <strong>fluffy、confluent 密度</strong>，合併 <strong>air bronchogram（箭頭）</strong>，顯示為 <strong>airspace disease</strong>。結合發燒病史，<strong>肺炎</strong>為最可能診斷。</p>
+<hr>
+<h2 id="-take-home-points重點整理">💡 Take Home Points（重點整理）</h2>
+<ul>
+<li><strong>肺實質疾病可分為 airspace（肺泡）與 interstitial（間質）兩種模式</strong></li>
+<li><strong>辨識模式有助於正確診斷</strong></li>
+<li><strong>Airspace disease 特徵</strong>：fluffy、confluent densities，邊緣模糊，可能出現 air bronchogram</li>
+<li><strong>Air bronchogram</strong>：通常為 airspace disease 的徵象，代表支氣管周圍被液體或軟組織包圍，使支氣管內空氣顯影</li>
+<li><strong>Silhouette sign</strong>：當兩個相同密度的物體接觸時，邊界會消失，可用於定位病灶與判斷密度</li>
+<li><strong>Airspace disease 例子</strong>：肺泡性肺水腫、肺炎、吸入性肺炎</li>
+<li><strong>Interstitial lung disease 特徵</strong>：離散的「顆?」或「封包」狀病變，邊緣銳利，可呈現網狀（reticular）、結節狀（nodular）或兩者混合（reticulonodular）</li>
+<li><strong>Interstitial lung disease 例子</strong>：間質性肺水腫、間質性肺炎、支氣管肺癌、肺轉移、肺纖維化、結節病</li>
+<li><strong>結核病</strong>可同時呈現 airspace 與 interstitial 兩種模式</li>
+</ul>
+<hr>
+<p><em>原文出處：Learning Radiology, Chapter 4 — Recognizing Airspace Versus Interstitial Lung Disease, William Herring, MD, FACR</em></p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

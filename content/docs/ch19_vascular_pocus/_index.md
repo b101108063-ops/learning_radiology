@@ -4,7 +4,7 @@ description: "Learning Radiology Chapter 19 學習指南"
 weight: 19
 ---
 
-![CH19 超聲波學習](/learning_radiology/images/ch19/ch19_p246_1.jpeg)
+![嚴重动脉狹窄都卜勒血流波形——PSV 535 cm/s](/learning_radiology/images/ch19/ch19_p246_1.jpeg)
 
 # CH19 血管、小兒與床邊超聲波檢查（Vascular, Pediatric, and Point-of-Care Ultrasound）
 
@@ -65,7 +65,7 @@ weight: 19
 
 ### 假性动脉瘤（ Pseudoaneurysm）
 
-![假性动脉瘤都卜勒影像](/learning_radiology/images/ch19/ch19_p247_1.jpeg)
+![假性动脉瘤都卜勒影像——陰陽符號雙向血流](/learning_radiology/images/ch19/ch19_p247_1.jpeg)
 
 
 
@@ -115,7 +115,7 @@ weight: 19
 
 ### 腦室膜下出血（Germinal Matrix Hemorrhage, GMH）
 
-![Germinal Matrix Hemorrhage 超聲波](/learning_radiology/images/ch19/ch19_p249_1.jpeg)
+![Germinal Matrix Hemorrhage 超聲波——尾狀核-丘腦溝高迴音](/learning_radiology/images/ch19/ch19_p249_1.jpeg)
 
 
 
@@ -133,7 +133,7 @@ weight: 19
 
 ### 發育性髖關節發育不良（Developmental Dysplasia of the Hip, DDH）
 
-![DDH 超聲波評估](/learning_radiology/images/ch19/ch19_p250_1.jpeg)
+![DDH 超聲波——嬰兒髖關節 Graf 分類測量](/learning_radiology/images/ch19/ch19_p250_1.jpeg)
 
 
 
@@ -150,7 +150,7 @@ weight: 19
 
 ### 壞死性結腸炎（Necrotizing Enterocolitis, NEC）
 
-![腸壁積氣與門靜脈氣體](/learning_radiology/images/ch19/ch19_p252_1.jpeg)
+![腹水超聲波——Morrison's pouch 游離液體](/learning_radiology/images/ch19/ch19_p252_1.jpeg)
 
 
 
@@ -167,7 +167,7 @@ weight: 19
 
 ### 腸套疊（Intussusception）
 
-![腸套疊超聲波表現](/learning_radiology/images/ch19/ch19_p254_1.jpeg)
+![闌尾炎超聲波——闌尾腫大與糞石](/learning_radiology/images/ch19/ch19_p254_1.jpeg)
 
 
 
@@ -186,7 +186,7 @@ weight: 19
 
 ### 肥厚性幽門狹窄（Hypertrophic Pyloric Stenosis, HPS）
 
-![肥厚性幽門狹窄超聲波](/learning_radiology/images/ch19/ch19_p255_1.jpeg)
+![肥厚性幽門狹窄超聲波——肥厚的幽門肌](/learning_radiology/images/ch19/ch19_p255_1.jpeg)
 
 
 
@@ -208,7 +208,7 @@ POCUS 是高度聚焦的超聲波檢查，快速確定特定病理狀況是否�
 
 ### 創傷超聲波重點評估（FAST Examination）
 
-![Morrison's pouch 腹水](/learning_radiology/images/ch19/ch19_p251_1.jpeg)
+![肥厚性幽門狹窄超聲波——幽門肌肥厚與延長](/learning_radiology/images/ch19/ch19_p251_1.jpeg)
 
 
 
@@ -236,7 +236,7 @@ FAST 是創傷高級生命支持（ATLS）的一部分，與其他復甦措施�
 
 ### 氣胸（Pneumothorax）
 
-![正常胸膜線超聲波](/learning_radiology/images/ch19/ch19_p253_1.jpeg)
+![腹部與眼部超聲波——肝臟與眼內結構](/learning_radiology/images/ch19/ch19_p253_1.jpeg)
 
 
 
@@ -278,7 +278,7 @@ FAST 是創傷高級生命支持（ATLS）的一部分，與其他復甦措施�
 
 ### 中心靜脈壓（Central Venous Pressure, CVP）
 
-![IVC 評估中心靜脈壓](/learning_radiology/images/ch19/ch19_p245_1.jpeg)
+![IVC 評估中心靜脈壓——下腔靜脈超聲波](/learning_radiology/images/ch19/ch19_p245_1.jpeg)
 
 
 

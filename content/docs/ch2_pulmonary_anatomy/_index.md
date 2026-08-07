@@ -31,6 +31,7 @@ weight: 2
 | **Angulation（角度）** | 鎖骨內側端與第一前肋骨重叠 | 角度不對會造成鎖骨與肋骨關係異常 |
 
 ![技術品質示意](/images/ch2/ch2_p026_1.jpeg)
+![Fig. 2.2](/images/ch2/ch2_p026_1.jpeg)
 ### Fig. 2.2 技術品質示意
 
 > **辨識要點：**
@@ -65,6 +66,7 @@ weight: 2
 ### 肺血管 (Pulmonary Vasculature)
 
 ![正常肺血管分佈](/images/ch2/ch2_p027_1.jpeg)
+![Fig. 2.3](/images/ch2/ch2_p027_1.jpeg)
 ### Fig. 2.3 正常肺血管分佈
 
 > **解剖重點：**
@@ -88,6 +90,7 @@ weight: 2
 ### 肋膜 (Pleura)
 
 ![肋膜腔示意](/images/ch2/ch2_p028_1.jpeg)
+![Fig. 2.4](/images/ch2/ch2_p028_1.jpeg)
 ### Fig. 2.4 肋膜腔示意
 
 > **解剖重點：**
@@ -110,6 +113,7 @@ weight: 2
 3. 發現正面片上看不見的病變
 
 ![正常左側位胸片結構](/images/ch2/ch2_p029_1.jpeg)
+![Fig. 2.5](/images/ch2/ch2_p029_1.jpeg)
 ### Fig. 2.5 正常左側位胸片結構
 
 > **五個關鍵區域（見 Fig. 2.5）：**
@@ -127,6 +131,7 @@ weight: 2
 > **異常**：軟組織密度填滿此空間，見於**前縱隔腔淋巴結病變（anterior mediastinal adenopathy）**（見 Fig. 2.7）
 
 ![前縱隔腔淋巴結病變](/images/ch2/ch2_p031_1.jpeg)
+![Fig. 2.7](/images/ch2/ch2_p031_1.jpeg)
 ### Fig. 2.7 前縱隔腔淋巴結病變
 
 > **診斷陷阱 ⚠️：**
@@ -134,6 +139,7 @@ weight: 2
 > 解決方法：找出**肱骨（humerus）**的位置來確認是否為手臂陰影（見 Fig. 2.8）
 
 ![手臂陰影覆蓋胸骨後空間](/images/ch2/ch2_p032_1.jpeg)
+![Fig. 2.8](/images/ch2/ch2_p032_1.jpeg)
 ### Fig. 2.8 手臂陰影覆蓋胸骨後空間
 
 #### 2. 肺門區 (Hilar Region)
@@ -141,11 +147,14 @@ weight: 2
 > **正常**：肺門陰影主要由**肺动脉（pulmonary arteries）**構成；側位片上肺門區**不應有明確的腫塊陰影**（見 Fig. 2.9）
 
 ![正常肺門結構（側位）](/images/ch2/ch2_p033_1.jpeg)
+![Fig. 2.9](/images/ch2/ch2_p033_1.jpeg)
 ### Fig. 2.9 正常肺門結構（側位）
 
 > **異常**：當肺門有腫塊（如淋巴結腫大）時，側位片會顯示**多發、分葉狀的軟組織陰影**（見 Fig. 2.10）
 
 ![肺門腫塊（側位）— 結節病（sarcoidosis）導致雙側肺門淋巴結病變](/images/ch2/ch2_p034_1.jpeg)
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
+![Fig. 2.10](/images/ch2/ch2_p034_1.jpeg)
 ### Fig. 2.10 肺門腫塊（側位）— 結節病（sarcoidosis）導致雙側肺門淋巴結病變
 
 #### 3. 裂隙 (Fissures)
@@ -156,6 +165,8 @@ weight: 2
 > - 正常時，裂隙呈**光滑、細白線**，均勻厚度（約 1-2 mm）
 
 ![大裂隙積液](/images/ch2/ch2_p035_1.jpeg)
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
+![Fig. 2.11](/images/ch2/ch2_p035_1.jpeg)
 ### Fig. 2.11 大裂隙積液
 
 > **異常：**
@@ -166,6 +177,7 @@ weight: 2
 
 > **正常**：胸椎椎體呈矩形，各椎體終板與上下椎體終板**平行**，椎間盤高度由上往下**相同或略增**
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.12 骨質疏鬆壓迫性骨折與退化性椎間盤疾病
 
 > **異常徵象：**
@@ -195,6 +207,7 @@ weight: 2
 > - CT 掃描慣例：患者**右側在影像左側，左側在影像右側**
 > - **仰臥（supine）**掃描時：影像上方為**前（anterior）**，下方為**後（posterior）**
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.13 CT 軸向、冠狀與矢狀圖
 
 > **三種標準平面：**
@@ -218,6 +231,7 @@ weight: 2
 > - 通常呈橢圓形，直徑約 **2 公分**
 > - 分叉處稱為**氣管叉（carina）**
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.17 冠狀與軸向 CT（氣管叉層級）
 
 > **主支氣管（Main Bronchi）：**
@@ -226,10 +240,12 @@ weight: 2
 > - **支氣管肺中（Bronchus Intermedius）**：右肺上葉支氣管發出後的短支氣管段，繼續分為中葉與下葉支氣管
 > - **正常**：僅見通氣肺組織在支氣管肺中**後方**；此處出現軟組織需懷疑腫瘤或淋巴結病變（見 Fig. 2.18）
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.18 支氣管肺中
 
 ### 肺血管的 CT 表現
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.14 MIP 肺血管顯像
 
 > **MIP（Maximum Intensity Projection）：**
@@ -240,10 +256,12 @@ weight: 2
 > - CT 可區分**肺动脉（pulmonary arteries）**與**肺靜脈（pulmonary veins）**
 > - 支氣管與其伴行的肺动脉**口徑相同或略小**；在支氣管擴張症時，此關係會逆轉（支氣管大於动脉）
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.15 支氣管-动脉關係
 
 ### 主肺動脈窗 (Aortopulmonary Window)
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.16 主肺動脈窗
 
 > **定位：** 主動脈弓下方、肺动脉左側、氣管內側、左肺外側之間的空間
@@ -251,6 +269,7 @@ weight: 2
 
 ### 裂隙的 CT 表現
 
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.19 軸向與冠狀重建可見裂隙
 
 > **CT 上的裂隙：**
@@ -259,6 +278,7 @@ weight: 2
 >   - **無血管帶（avascular band）**，可達 2 公分厚
 > - **小裂隙**與軸向 CT 平面平行，因此**軸向像通常看不見**，需在矢狀或冠狀重建影像上觀察
 
+![Fig. 2.2](/images/ch2/ch2_p026_1.jpeg)
 ### Fig. 2.20 左右肺葉與裂隙（矢狀重建）
 
 > **裂隙與肺葉對應關係：**
@@ -374,6 +394,7 @@ weight: 2
 ---
 
 ![~ Fig. 2.20 圖說摘要](/images/ch2/ch2_p025_1.jpeg)
+![Fig. 2.1](/images/ch2/ch2_p025_1.jpeg)
 ### Fig. 2.1 ~ Fig. 2.20 圖說摘要
 
 | 圖號 | 主題 |

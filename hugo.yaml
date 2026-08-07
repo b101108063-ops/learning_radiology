@@ -1,0 +1,21 @@
+baseURL: "https://b101108063-ops.github.io/learning_radiology/"
+languageCode: "zh-TW"
+title: "Learning Radiology 學習放射科"
+paginate: 20
+
+languages:
+  zh-TW:
+    languageName: "繁體中文"
+    weight: 1
+
+outputs:
+  home: [HTML]
+  section: [HTML]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  description: "Learning Radiology 繁體中文學習指南"

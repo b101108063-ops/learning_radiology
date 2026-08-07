@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH24 辨識胸部創傷的影像學表現 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch24-辨識胸部創傷的影像學表現">CH24 辨識胸部創傷的影像學表現</h1>
+<p><strong>Recognizing the Imaging Findings of Trauma to the Chest</strong></p>
+<hr>
+<h2 id="-章節摘要">📖 章節摘要</h2>
+<p>創傷是美國 1-45 歲人口<strong>死亡、住院和殘障的首要原因</strong>。胸部創傷佔所有創傷相關死亡的 <strong>1/4</strong>。本章從胸廓外圍（胸壁）向中心（主動脈）討論各種胸部創傷的影像學表現。</p>
+<hr>
+<h2 id="-創傷的兩大機轉">🔬 創傷的兩大機轉</h2>
+<table>
+  <thead>
+      <tr>
+          <th>機轉</th>
+          <th>常見原因</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Blunt Trauma（鈍挫傷）</strong></td>
+          <td>摩托車事故（最常見）</td>
+      </tr>
+      <tr>
+          <td><strong>Penetrating Trauma（穿透傷）</strong></td>
+          <td>刺傷、槍傷</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="table-241-其他創傷表現於其他章節討論">Table 24.1 其他創傷表現（於其他章節討論）</h2>
+<table>
+  <thead>
+      <tr>
+          <th>創傷</th>
+          <th>討論章節</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>肋膜積液 / 血胸</td>
+          <td>CH7</td>
+      </tr>
+      <tr>
+          <td>吸入</td>
+          <td>CH8</td>
+      </tr>
+      <tr>
+          <td>骨折與脫位</td>
+          <td>CH23</td>
+      </tr>
+      <tr>
+          <td>脊椎創傷</td>
+          <td>CH23</td>
+      </tr>
+      <tr>
+          <td>腹部與骨盆腔創傷</td>
+          <td>CH25</td>
+      </tr>
+      <tr>
+          <td>頭部創傷</td>
+          <td>CH26</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-胸壁創傷chest-wall-trauma">🫁 胸壁創傷（Chest Wall Trauma）</h2>
+<h3 id="肋骨骨折rib-fractures">肋骨骨折（Rib Fractures）</h3>
+<ul>
+<li>鈍挫傷的常見結果</li>
+<li><strong>肋骨骨折數量越多</strong>，相關的發病率和死亡率越高</li>
+<li>肋骨骨折可能預示更嚴重的內臟損傷（如肝臟或脾臟撕裂傷、氣胸）</li>
+<li>大多數肋骨骨折發生在 <strong>第 4-9 肋</strong></li>
+</ul>
+<hr>
+<h2 id="-氣胸與胸壁創傷pneumothorax">🫁 氣胸與胸壁創傷（Pneumothorax）</h2>
+<h3 id="正常胸膜解剖">正常胸膜解剖</h3>
+<ul>
+<li>正常時，肋膜腔充滿負壓</li>
+<li>壁層肋膜（parietal pleura）附著於胸壁內面</li>
+<li>臟層肋膜（visceral pleura）隨肺臟向肺門收縮</li>
+<li>臟層肋膜在氣胸時變得可見</li>
+</ul>
+<blockquote>
+<p>⚠️ **必須能夠識別臟層肋膜線（visceral pleural line）**才能做出氣胸的確定診斷</p>
+</blockquote>
+<h3 id="辨識氣胸的關鍵徵象box-242">辨識氣胸的關鍵徵象（Box 24.2）</h3>
+<ol>
+<li><strong>臟層肋膜線可見</strong>——診斷必備</li>
+<li>臟層肋膜線的<strong>曲度平行於胸廓輪廓</strong>（凸向外）</li>
+<li>臟層肋膜線<strong>外側通常沒有肺紋路</strong></li>
+<li><strong>Deep sulcus sign</strong>：仰臥位時，外側肋膜竇向下移位</li>
+<li>肋膜腔內<strong>空氣-液體界面</strong>的存在</li>
+</ol>
+<h3 id="氣胸的大小box-241">氣胸的大小（Box 24.1）</h3>
+<blockquote>
+<p>⚠️ <strong>2 公分法則</strong>：肺緣與胸壁間的距離若 <strong>&lt; 2 公分</strong>，通常不需要引流；若 <strong>&gt; 2 公分</strong>，通常需要引流</p>
+</blockquote>
+<ul>
+<li>傳統 X 光的氣胸大小測量與 CT 實際大小<strong>相關性很差</strong></li>
+<li>最重要的決定因素是<strong>患者的臨床狀態</strong></li>
+</ul>
+<h3 id="tension-pneumothorax張力性氣胸">Tension Pneumothorax（張力性氣胸）</h3>
+<ul>
+<li>由<strong>單向閥門機轉</strong>造成：空氣可進入但無法離開肋膜腔</li>
+<li><strong>縱隔結構向對側移位</strong></li>
+<li>可造成<strong>心肺衰竭</strong>（妨礙靜脈回流）</li>
+<li>可能出現<strong>橫膈膜內翻</strong>（左側較常見）</li>
+</ul>
+<h3 id="氣胸的診斷陷阱">氣胸的診斷陷阱</h3>
+<h4 id="陷阱-1缺乏肺紋路--氣胸">陷阱 1：缺乏肺紋路 ≠ 氣胸</h4>
+<ul>
+<li><strong>Bullous disease（肺大皰）</strong>、大囊腫、肺栓塞（Westermark sign）也會導致局部缺乏肺紋路</li>
+<li><strong>解決方案</strong>：觀察輪廓——大皰邊緣<strong>凹向</strong>胸壁；氣胸臟層肋膜線<strong>凸向</strong>胸壁</li>
+</ul>
+<h4 id="陷阱-2skin-fold皮膚皺褶誤認為氣胸">陷阱 2：Skin fold（皮膚皺褶）誤認為氣胸</h4>
+<ul>
+<li>仰臥位時，皮膚可能產生與氣胸相似的邊緣</li>
+<li><strong>解決方案</strong>：皮膚皺褶產生<strong>較粗厚的緻密帶</strong>；臟層肋膜是<strong>纖薄的離散白線</strong></li>
+</ul>
+<h4 id="陷阱-3肩胛骨內側緣誤認為氣胸">陷阱 3：肩胛骨內側緣誤認為氣胸</h4>
+<ul>
+<li>仰臥位時，肩胛骨內側緣可能重疊於上肺野</li>
+<li><strong>解決方案</strong>：確認肩胛骨輪廓與疑似氣胸邊緣分開</li>
+</ul>
+<hr>
+<h2 id="-肺部創傷parenchymal-abnormalities">🫶 肺部創傷（Parenchymal Abnormalities）</h2>
+<h3 id="pulmonary-contusion肺部挫傷">Pulmonary Contusion（肺部挫傷）</h3>
+<ul>
+<li><strong>鈍挫傷最常見的肺部併發症</strong></li>
+<li>代表肺組織的<strong>出血</strong></li>
+<li>通常發生在<strong>撞擊點</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>辨識要點</strong>：</p>
+<ul>
+<li>挫傷通常是<strong>周邊分布</strong>，常見於撞擊最大處</li>
+<li>通常<strong>不包含空氣支氣管徵象（air bronchograms）</strong>（因為血液同時充滿支氣管）</li>
+<li>通常在創傷後 <strong>6 小時內</strong>出現</li>
+<li>通常在 <strong>72 小時內</strong>消失（更快也不罕見）</li>
+<li>超過 72 小時未消失的浸潤應懷疑其他病程（如吸入、肺炎、或肺部撕裂傷）</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch24/ch24_p328_1.jpeg" alt="Pulmonary Contusions"></p>
+<h4 id="fig-2415-pulmonary-contusions">Fig. 24.15 Pulmonary Contusions</h4>
+<h3 id="pulmonary-laceration肺部撕裂傷">Pulmonary Laceration（肺部撕裂傷）</h3>
+<ul>
+<li>肺實質的<strong>撕裂</strong></li>
+<li>可伴隨更嚴重的鈍挫傷或穿透性胸部創傷</li>
+<li>又稱：<strong>創傷性肺囊腫（traumatic pneumatocele）</strong>（主要含空氣）或 <strong>肺血腫（pulmonary hematoma）</strong>（主要含血液）</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>辨識要點</strong>：</p>
+<ul>
+<li>完全充滿血液：呈現為<strong>實心橢圓形團塊</strong></li>
+<li>部分血液 + 部分空氣：可見<strong>空氣-液體界面</strong>或<strong>新月徵（crescent sign）</strong></li>
+<li>完全充滿空氣：呈現為<strong>含空氣的囊腫樣結構</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch24/ch24_p329_1.jpeg" alt="Pulmonary Lacerations"></p>
+<h4 id="fig-2416-pulmonary-lacerations">Fig. 24.16 Pulmonary Lacerations</h4>
+<h3 id="pulmonary-interstitial-emphysema肺間質性氣腫">Pulmonary Interstitial Emphysema（肺間質性氣腫）</h3>
+<ul>
+<li>當肺泡內壓力或容量過高時，肺泡可能破裂</li>
+<li>空氣可沿<strong>支氣管血管束</strong>向後走向肺門</li>
+<li>也可進入<strong>肋膜腔</strong>造成<strong>氣胸</strong></li>
+<li><strong>CT</strong> 比傳統 X 光更敏感</li>
+</ul>
+<p><img src="/learning_radiology/images/ch24/ch24_p330_1.jpeg" alt="Pulmonary Interstitial Emphysema"></p>
+<h4 id="fig-2417-pulmonary-interstitial-emphysema">Fig. 24.17 Pulmonary Interstitial Emphysema</h4>
+<hr>
+<h2 id="-縱隔氣腫pneumomediastinum">📡 縱隔氣腫（Pneumomediastinum）</h2>
+<ul>
+<li>約 <strong>1/3</strong> 的肺間質性氣腫患者會發展成縱隔氣腫</li>
+<li>可由氣管支氣管樹或食道破裂造成</li>
+</ul>
+<h3 id="放射學表現">放射學表現：</h3>
+<ul>
+<li>沿左心緣的<strong>線狀、條紋狀透射線 + 伴隨的細白線</strong></li>
+<li>勾勒出大血管（主動脈、上腔靜脈、頸动脉）的<strong>條紋狀空氣</strong></li>
+<li>沿脊柱上方的線狀條紋，延伸到頸部並包繞食道和氣管</li>
+<li><strong>連續膈膜徵象（Continuous diaphragm sign）</strong>：氣體勾勒出心臟下方中央部分的橫膈</li>
+</ul>
+<p><img src="/learning_radiology/images/ch24/ch24_p330_2.jpeg" alt="Pneumomediastinum and Subcutaneous Emphysema"></p>
+<h4 id="fig-2418-pneumomediastinum-and-subcutaneous-emphysema">Fig. 24.18 Pneumomediastinum and Subcutaneous Emphysema</h4>
+<hr>
+<h2 id="-心包膜積氣pneumopericardium">💨 心包膜積氣（Pneumopericardium）</h2>
+<ul>
+<li>通常由<strong>直接穿透傷</strong>造成</li>
+<li>影像學關鍵：<strong>心包膜積氣不延伸到主血管根部以上</strong></li>
+<li><strong>CT</strong> 通常是必要的</li>
+</ul>
+<p><img src="/learning_radiology/images/ch24/ch24_p331_1.jpeg" alt="Pneumopericardium"></p>
+<h4 id="fig-2420-pneumopericardium">Fig. 24.20 Pneumopericardium</h4>
+<hr>
+<h2 id="-主動脈創傷aortic-trauma">🔬 主動脈創傷（Aortic Trauma）</h2>
+<ul>
+<li>最常見於<strong>摩托車事故中的減速傷害</strong></li>
+<li>大多數主動脈損傷患者在送達醫院前就死亡</li>
+<li><strong>未治療</strong>，約 <strong>50%</strong> 的主動脈損傷患者在首 <strong>24 小時</strong>內死亡</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>最常見的損傷部位</strong>：主動脈峽部（isthmus）——左鎖骨下动脉起源遠端的主动脉部分</p>
+</blockquote>
+<h3 id="傳統-x-光表現">傳統 X 光表現：</h3>
+<ul>
+<li>主動脈弓輪廓<strong>消失</strong></li>
+<li>左肺尖胸膜帽（fluid or blood）</li>
+<li>左側肋膜積液</li>
+<li>氣管或食道<strong>向右</strong>偏移</li>
+</ul>
+<h3 id="對比增強-ct-表現">對比增強 CT 表現：</h3>
+<ul>
+<li><strong>主動脈內膜瓣（intimal flap）</strong>：對比柱中的線狀透射線缺陷</li>
+<li><strong>輪廓或口徑異常</strong>：主動脈在損傷處平滑輪廓或大小的突然改變</li>
+<li><strong>主動脈周血腫</strong>：主動脈外出現對比劑填充的集合（假性動脈瘤或外滲）</li>
+<li><strong>縱隔血腫</strong></li>
+<li><strong>心包膜積血</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch24/ch24_p332_2.jpeg" alt="Aortic Trauma, Three Different Patients"></p>
+<h4 id="fig-2422-aortic-trauma-three-different-patients">Fig. 24.22 Aortic Trauma, Three Different Patients</h4>
+<hr>
+<h2 id="-case-quiz-24-解答">📝 Case Quiz 24 解答</h2>
+<p><strong>題目</strong>：31 歲男性，右側胸部鈍挫傷，有咳血。圖中顯示兩種肺創傷表現。</p>
+<p><strong>解答</strong>：圖中可見<strong>肺部撕裂傷（pulmonary laceration）</strong>（白箭頭）和周圍的<strong>肺部挫傷（pulmonary contusion）</strong>（黑箭頭）。肺部挫傷常在初期掩蓋肺部撕裂傷的存在。</p>
+<hr>
+<h2 id="-take-home-points">🎯 Take Home Points</h2>
+<ul>
+<li>創傷分為<strong>鈍挫傷</strong>和<strong>穿透傷</strong>；摩托車事故佔大多數</li>
+<li><strong>肋骨骨折</strong>可能預示更嚴重的內臟損傷</li>
+<li><strong>氣胸</strong>的診斷必備：<strong>識別臟層肋膜線</strong></li>
+<li>氣胸大小與臨床狀態的相關性比與影像測量更好</li>
+<li><strong>張力性氣胸</strong>：縱隔結構向對側移位</li>
+<li><strong>肺部挫傷</strong>：鈍挫傷最常見；通常在 72 小時內消失</li>
+<li><strong>肺部撕裂傷</strong>：可含血液和/或空氣；比挫傷消失更慢</li>
+<li><strong>肺間質性氣腫</strong>：肺泡破裂後空氣沿支氣管血管束向後擴散</li>
+<li><strong>縱隔氣腫</strong>：可由肺部破裂或食道/氣管穿孔造成；可見連續膈膜徵象</li>
+<li><strong>心包膜積氣</strong>：不延伸到主血管根部以上</li>
+<li><strong>主動脈損傷</strong>：通常在峽部；CT 血管攝影是首選</li>
+</ul>
+<hr>
+<h2 id="-專有名詞對照表">📖 專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Blunt trauma</td>
+          <td>鈍挫傷</td>
+      </tr>
+      <tr>
+          <td>Penetrating trauma</td>
+          <td>穿透傷</td>
+      </tr>
+      <tr>
+          <td>Rib fracture</td>
+          <td>肋骨骨折</td>
+      </tr>
+      <tr>
+          <td>Flail chest</td>
+          <td>連枷胸</td>
+      </tr>
+      <tr>
+          <td>Subcutaneous emphysema</td>
+          <td>皮下氣腫</td>
+      </tr>
+      <tr>
+          <td>Pneumothorax</td>
+          <td>氣胸</td>
+      </tr>
+      <tr>
+          <td>Visceral pleural line</td>
+          <td>臟層肋膜線</td>
+      </tr>
+      <tr>
+          <td>Tension pneumothorax</td>
+          <td>張力性氣胸</td>
+      </tr>
+      <tr>
+          <td>Deep sulcus sign</td>
+          <td>深溝徵象</td>
+      </tr>
+      <tr>
+          <td>Bullous disease</td>
+          <td>肺大皰疾病</td>
+      </tr>
+      <tr>
+          <td>Skin fold</td>
+          <td>皮膚皺褶</td>
+      </tr>
+      <tr>
+          <td>Pulmonary contusion</td>
+          <td>肺部挫傷</td>
+      </tr>
+      <tr>
+          <td>Air bronchogram</td>
+          <td>空氣支氣管徵象</td>
+      </tr>
+      <tr>
+          <td>Pulmonary laceration</td>
+          <td>肺部撕裂傷</td>
+      </tr>
+      <tr>
+          <td>Traumatic pneumatocele</td>
+          <td>創傷性肺囊腫</td>
+      </tr>
+      <tr>
+          <td>Pulmonary hematoma</td>
+          <td>肺血腫</td>
+      </tr>
+      <tr>
+          <td>Pulmonary interstitial emphysema (PIE)</td>
+          <td>肺間質性氣腫</td>
+      </tr>
+      <tr>
+          <td>Pneumomediastinum</td>
+          <td>縱隔氣腫</td>
+      </tr>
+      <tr>
+          <td>Continuous diaphragm sign</td>
+          <td>連續膈膜徵象</td>
+      </tr>
+      <tr>
+          <td>Pneumopericardium</td>
+          <td>心包膜積氣</td>
+      </tr>
+      <tr>
+          <td>Aortic trauma</td>
+          <td>主動脈創傷</td>
+      </tr>
+      <tr>
+          <td>Aortic isthmus</td>
+          <td>主動脈峽部</td>
+      </tr>
+      <tr>
+          <td>Intimal flap</td>
+          <td>主動脈內膜瓣</td>
+      </tr>
+      <tr>
+          <td>Pseudoaneurysm</td>
+          <td>假性動脈瘤</td>
+      </tr>
+      <tr>
+          <td>Mediastinal hematoma</td>
+          <td>縱隔血腫</td>
+      </tr>
+      <tr>
+          <td>Hemopericardium</td>
+          <td>心包膜積血</td>
+      </tr>
+      <tr>
+          <td>CT angiography (CTA)</td>
+          <td>電腦斷層血管攝影</td>
+      </tr>
+      <tr>
+          <td>FAST scan</td>
+          <td>創傷超聲快速評估</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

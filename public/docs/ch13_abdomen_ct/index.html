@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH13 腹部與骨盆的正常辨識：電腦斷層掃描 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h2 id="篇章摘要">篇章摘要</h2>
+<p>本章介紹腹部和骨盆 CT 的基本原理、對比劑的使用，以及主要器官的正常 CT 表現。美國約 90% 的急診就診與非創傷性腹痛相關，其中許多患者接受腹部和骨盆 CT 檢查。</p>
+<hr>
+<h2 id="靜脈注射對比劑iv-contrast">靜脈注射對比劑（IV Contrast）</h2>
+<h3 id="為什麼使用對比劑">為什麼使用對比劑</h3>
+<p>CT 可在有或無靜脈注射碘對比劑的情況下進行，但通常使用對比劑可產生更多診斷資訊且更容易偵測。</p>
+<p>CT 掃描時使用的參數會根據患者的特定臨床問題進行優化——例如，不同的對比劑注射速率和掃描時間可優化肝血管與肝實質的顯影。</p>
+<hr>
+<h2 id="box-131-對比劑反應">BOX 13.1 對比劑反應</h2>
+<ul>
+<li>現今靜脈注射對比劑為<strong>非離子性、低滲透壓</strong>溶液，含高濃度碘</li>
+<li>碘對比劑有時可能產生輕微副作用：溫熱感、噁心嘔吐、注射部位局部刺激</li>
+<li><strong>過敏樣反應</strong>可能包括：搔癢、蕁麻疹、喉部刺激</li>
+<li><strong>嚴重反應</strong>（0.01-0.04%）可能產生劇烈支氣管痙攣、喉部水腫、循環衰竭，非常罕見導致死亡（1/200,000-300,000）</li>
+</ul>
+<p><strong>⚠️ 注意：</strong> 有過敏史、氣喘或先前對比劑反應史的患者有較高風險，但整體風險仍然非常低。可使用類固醇、diphenhydramine（Benadryl）和 cimetidine（Tagamet）進行預防。</p>
+<p><strong>⚠️ 重要事實：</strong> 先前海鮮過敏與碘對比劑反應<strong>絕對無關聯</strong>。</p>
+<hr>
+<h2 id="table-131-ct-掃描何時使用對比劑">TABLE 13.1 CT 掃描：何時使用對比劑</h2>
+<h3 id="胸部">胸部</h3>
+<ul>
+<li>CT-肺血管造影（CT-PA）檢測肺栓塞</li>
+<li>評估縱隔或肺門團塊或腺病</li>
+<li>偵測主動脈瘤或剝離</li>
+<li>評估鈍性或穿透性創傷</li>
+<li>表征肋膜疾病</li>
+<li>冠狀动脉評估</li>
+<li>肺部浸潤性疾病的 HRCT 評估</li>
+<li>確認傳統 X 光疑似的肺結節</li>
+<li>冠狀动脉鈣化評分</li>
+</ul>
+<h3 id="腹部和骨盆">腹部和骨盆</h3>
+<ul>
+<li>評估團塊的存在和/或表征，腫瘤分期或追蹤</li>
+<li>創傷</li>
+<li>腹痛（如闌尾炎）</li>
+<li>偵測主動脈瘤或剝離</li>
+<li>CT 大腸攝影（除非是正在進行大腸鏡檢查發現的疑似癌症分期）</li>
+<li>搜尋輸尿管結石</li>
+</ul>
+<hr>
+<h2 id="口對比劑在-ct-掃描的應用">口對比劑在 CT 掃描的應用</h2>
+<h3 id="何時使用">何時使用</h3>
+<p>腹部和骨盆 CT 成像可能也會給予口服對比劑來界定腸道，儘管隨著 CT 影像品質提升，其使用已減少。</p>
+<h3 id="兩種類型">兩種類型</h3>
+<ol>
+<li><strong>稀釋硫酸鋇溶液</strong>：最廣泛使用</li>
+<li><strong>碘基水溶性對比劑</strong>（如 Gastrografin）：若擔心腸道穿孔，對比劑可能從腸道漏出時使用</li>
+</ol>
+<hr>
+<h2 id="table-132-影像檢查的準備">TABLE 13.2 影像檢查的準備</h2>
+<table>
+  <thead>
+      <tr>
+          <th>檢查</th>
+          <th>預約前</th>
+          <th>檢查前</th>
+          <th>檢查後</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CT 腹部（無對比劑）</td>
+          <td>Nothing</td>
+          <td>無需準備</td>
+          <td>Nothing</td>
+      </tr>
+      <tr>
+          <td>CT 腹部（口服和/或 IV 對比劑）</td>
+          <td>詢問先前對比劑反應史；可能需要評估腎功能</td>
+          <td>口服對比劑在檢查前不久給予</td>
+          <td>Nothing</td>
+      </tr>
+      <tr>
+          <td>超聲（膽囊、胰臟、腎臟）</td>
+          <td>Nothing</td>
+          <td>檢查前數小時禁食</td>
+          <td>Nothing</td>
+      </tr>
+      <tr>
+          <td>MRI（無對比劑）</td>
+          <td>詢問金屬接觸史、心臟節律器等</td>
+          <td>無需準備</td>
+          <td>Nothing</td>
+      </tr>
+      <tr>
+          <td>MRI（有對比劑）</td>
+          <td>詢問上述所有項目</td>
+          <td>可能需要評估腎功能</td>
+          <td>Nothing</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="腹部-ct一般考量">腹部 CT：一般考量</h2>
+<h3 id="各模態比較">各模態比較</h3>
+<table>
+  <thead>
+      <tr>
+          <th>模態</th>
+          <th>用途</th>
+          <th>優點</th>
+          <th>缺點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>傳統 X 光</td>
+          <td>腹痛篩檢</td>
+          <td>可及性高、價格低、可攜帶</td>
+          <td>敏感度低</td>
+      </tr>
+      <tr>
+          <td>超聲（US）</td>
+          <td>膽囊膽道首選；主動脈瘤篩檢</td>
+          <td>無輻射、患者接受度高</td>
+          <td>操作者依賴</td>
+      </tr>
+      <tr>
+          <td>CT</td>
+          <td>大多數腹部異常首選診斷模態</td>
+          <td>高空間解析、可同時評估多器官系統</td>
+          <td>價格高、有輻射</td>
+      </tr>
+      <tr>
+          <td>MRI</td>
+          <td>困難診斷的問題解決；血管</td>
+          <td>高軟組織對比、無輻射、可任意平面成像</td>
+          <td>價格最高、可用性低、掃描時間長</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="肝臟liver">肝臟（Liver）</h2>
+<h3 id="解剖">解剖</h3>
+<ul>
+<li>肝臟由肝臟arteries和門靜脈供血，經肝靜脈排入下腔靜脈</li>
+<li>正常肝實質 80% 由門靜脈供血，20% 由肝臟artery供血，因此在門脈期顯影為主</li>
+</ul>
+<h3 id="分葉">分葉</h3>
+<ul>
+<li>依外觀分為<strong>右葉、左葉、尾狀葉</strong></li>
+<li>右葉再分為前段和後段</li>
+<li>左葉再分為內段和外段</li>
+<li><strong>功能上分為 8 個獨立段（Couinaud 分類）</strong>，各有自己的門靜脈、肝臟artery、膽管和肝靜脈引流</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p164_1.jpeg" alt="Normal Liver Anatomy"></p>
+<h3 id="fig-131-正常肝臟解剖">Fig. 13.1 正常肝臟解剖</h3>
+<p>肝圓韌帶（虛線黑箭頭）將肝臟左葉分為內段（M）和外段（L），較大的右葉（R）位於更後方。門靜脈（PV）位於肝臟artery（實心黑箭頭）正後方。脾臟artery（白箭頭）沿著胰臟（P）路徑通向脾臟（S）。下腔靜脈（IVC）位於主動脈（A）右側。</p>
+<p><img src="/learning_radiology/images/ch13/ch13_p164_1.jpeg" alt="Couinaud Classification"></p>
+<h3 id="fig-132-肝臟分段的功能分類">Fig. 13.2 肝臟分段的功能分類</h3>
+<p>Couinaud 分類將肝臟分為 8 個功能獨立段，便於手術切除一個或多個病變段同時保留正常段。分段由右、中、左肝靜脈分開。</p>
+<h3 id="重點">重點</h3>
+<ul>
+<li>肝臟外表面正常平滑</li>
+<li>正常肝臟在 CT 上密度均勻，在非增強掃描上密度應等於或高於脾臟</li>
+<li>成人肝臟冠狀掃描最大高度通常 ≤15 cm，最大橫徑 20-26 cm</li>
+<li>肝臟體積約 1500 cm³</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p165_1.jpeg" alt="Bare Area of Liver"></p>
+<h3 id="fig-133-肝臟的裸區">Fig. 13.3 肝臟的「裸區」</h3>
+<p>肝臟裸區（箭頭）無腹膜覆蓋，但直接連接於橫膈下面。因此，腹膜腔中的腹水不可能插入肝臟和肺之間，這對區分肋膜積液和腹水很重要。</p>
+<hr>
+<h2 id="脾臟spleen">脾臟（Spleen）</h2>
+<ul>
+<li>在早期對比增強掃描上，脾臟可能不均勻顯影（應在隨後數分鐘內消失）</li>
+<li>正常成人脾臟可有分葉狀（不要與裂傷混淆）</li>
+<li>脾臟通常約 12 cm 長，不突出到第 12 肋緣以下</li>
+<li>大小約等於左腎</li>
+</ul>
+<hr>
+<h2 id="胰臟pancreas">胰臟（Pancreas）</h2>
+<ul>
+<li>胰臟是位於腹膜後的器官，斜向走行，因此在單一軸位圖像上看不到整個器官</li>
+<li>胰管可能可見，直徑約 3-4 mm</li>
+<li>胰臟各部大小：
+<ul>
+<li><strong>Head</strong>：最大徑 3 cm</li>
+<li><strong>Body</strong>：2.5 cm</li>
+<li><strong>Tail</strong>：2 cm</li>
+</ul>
+</li>
+<li>整個腺體約 12-15 cm 長</li>
+<li>隨年齡增長，腺體可能發生脂肪浸潤，呈現「羽毛狀」外觀</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p165_1.jpeg" alt="Pancreatic Anatomy"></p>
+<h3 id="fig-134-胰臟解剖">Fig. 13.4 胰臟解剖</h3>
+<p>胰臟尾部位於脾門上方。胰體位於更下方，胰頸位於腸繫膜上血管前方。胰頭位於十二指腸曲內。鉤突是胰頭的一部分，繞著腸繫膜上靜脈彎曲。脾靜脈沿胰臟後緣引流至腸繫膜上靜脈。</p>
+<p><img src="/learning_radiology/images/ch13/ch13_p166_1.jpeg" alt="Normal Pancreas CT"></p>
+<h3 id="fig-135-正常胰臟-ct">Fig. 13.5 正常胰臟 CT</h3>
+<p>(A) 胰體（實心白箭頭）和脾臟artery（雙白箭頭）。還可見兩側腎上腺（虛線白箭頭）和膽囊（實心黑箭頭）。
+(B) 正常胰頭（箭頭）。</p>
+<hr>
+<h2 id="腎臟kidneys">腎臟（Kidneys）</h2>
+<ul>
+<li>腎臟是腹膜後器官，環繞不同程度的脂肪並包於纖維囊內</li>
+<li>左腎通常略大於右腎，每個腎臟約 11 cm</li>
+<li>右腎artery經過下腔靜脈（IVC）後方；腎靜脈位於arteries前方；左腎靜脈較長，在排入 IVC 前經過主動脈前方</li>
+<li>腎門包含腎盂、腎artery和腎靜脈</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p166_1.jpeg" alt="Normal Kidneys"></p>
+<h3 id="fig-136-正常腎臟">Fig. 13.6 正常腎臟</h3>
+<p>腎臟（K）位於兩側腎窩。正常腎竇，含有脂肪，佔據腎臟中央部分（虛線黑箭頭）。右腎artery（實心黑箭頭）走於下腔靜脈（IVC）後方。左腎靜脈（虛線白箭頭）位於左腎artery（實心白箭頭）前方。</p>
+<h3 id="多期-ctmultiphasic-ct">多期 CT（Multiphasic CT）</h3>
+<p>專門腎臟 CT 掃描通常包括：</p>
+<ol>
+<li><strong>皮質髓質期</strong>（注射後約 30-70 秒）：顯示皮質和髓質之間的對比</li>
+<li><strong>腎臟期</strong>（注射後約 80-100 秒）：腎臟均勻顯影，用於評估腎實質、腫瘤、疤痕</li>
+<li><strong>排泄期</strong>（注射後約 5-10 分鐘）：泌尿道上皮異常、腎盂、乳頭壞死、輸尿管狹窄</li>
+</ol>
+<p><img src="/learning_radiology/images/ch13/ch13_p167_1.jpeg" alt="Multiphasic CT Kidney"></p>
+<h3 id="fig-137-多期-ct正常左腎臟">Fig. 13.7 多期 CT，正常左腎臟</h3>
+<p>(A) <strong>皮質髓質期</strong>顯示皮質（白箭頭）和內側較淡的髓質（黑箭頭）之間的皮質髓質連接。
+(B) <strong>腎臟期</strong>顯示腎臟均勻顯影（箭頭）。
+(C) <strong>排泄期</strong>顯示腎內收集系統（虛線箭頭）和輸尿管（實心箭頭）顯影。</p>
+<hr>
+<h2 id="小腸和大腸">小腸和大腸</h2>
+<h3 id="小腸">小腸</h3>
+<ul>
+<li>正常直徑 ≤2.5 cm</li>
+<li>腸壁厚度通常 &lt;3 mm</li>
+<li>口服對比劑可協助識別</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p167_1.jpeg" alt="Normal Small Bowel"></p>
+<h3 id="fig-138-正常小腸">Fig. 13.8 正常小腸</h3>
+<p>對比劑充滿非擴張的管腔（&lt;2.5 cm）。小腸壁非常薄，正常時幾乎不可見（白箭頭）。迴腸末端可通過迴盲瓣中含脂肪的「唇」（黑箭頭）來識別。</p>
+<h3 id="大腸">大腸</h3>
+<ul>
+<li>結腸壁厚度：擴張時 &lt;3 mm，塌陷時 &lt;5 mm</li>
+<li>盲腸可通過末段迴腸和迴盲瓣識別</li>
+<li>橫結腸和乙狀結腸位置可變異</li>
+</ul>
+<hr>
+<h2 id="膀胱urinary-bladder">膀胱（Urinary Bladder）</h2>
+<ul>
+<li>膀胱是腹膜外器官</li>
+<li>男性：膀胱位於攝護腺上方和直腸前方</li>
+<li>女性：膀胱位於陰道前方和子宫下方</li>
+<li>膀胱壁厚度：擴張時 ≤5 mm</li>
+</ul>
+<p><img src="/learning_radiology/images/ch13/ch13_p167_1.jpeg" alt="Normal Bladder"></p>
+<h3 id="fig-139-正常膀胱">Fig. 13.9 正常膀胱</h3>
+<p>膀胱（B）在這個早期對比增強 CT 掃描圖像中含未顯影的尿液。膀胱壁薄且均勻（實心箭頭）。直腸位於膀胱後方（虛線箭頭）。</p>
+<hr>
+<h2 id="take-home-points">TAKE HOME POINTS</h2>
+<ol>
+<li>CT 掃描廣泛使用靜脈注射和口服對比劑，以最大化結構之間的密度差異來最好地展示其獨特解剖</li>
+<li>一般來說，靜脈注射對比增強 CT 掃描可產生更多診斷資訊且更容易識別</li>
+<li>碘對比劑可能偶爾產生副作用，如溫熱感或噁心嘔吐；罕見有過敏樣反應導致更嚴重症狀和死亡</li>
+<li>口服和/或直腸對比劑可用於界定腸道，幫助區分腸道與相鄰淋巴結或病理性液性病灶</li>
+<li>在許多臨床環境中，碘化和/或口服對比劑可提高 CT 掃描的診斷準確性</li>
+<li><strong>提供適當的病史對確定最佳影像檢查至關重要</strong></li>
+<li>CT 技術的進步帶來更好的診斷研究，但也可能帶來更高的輻射劑量；劑量降低措施正在實施中</li>
+<li>肝臟、脾臟、胰臟、腎臟、腸道和膀胱的正常 CT 表現在本章中描述</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Contrast Enhanced CT</td>
+          <td>對比增強 CT</td>
+      </tr>
+      <tr>
+          <td>Intravenous (IV) Contrast</td>
+          <td>靜脈注射對比劑</td>
+      </tr>
+      <tr>
+          <td>Oral Contrast</td>
+          <td>口服對比劑</td>
+      </tr>
+      <tr>
+          <td>Iodinated Contrast</td>
+          <td>碘對比劑</td>
+      </tr>
+      <tr>
+          <td>Nonionic Contrast</td>
+          <td>非離子性對比劑</td>
+      </tr>
+      <tr>
+          <td>Corticomedullary Phase</td>
+          <td>皮質髓質期</td>
+      </tr>
+      <tr>
+          <td>Nephrographic Phase</td>
+          <td>腎臟期</td>
+      </tr>
+      <tr>
+          <td>Excretory Phase</td>
+          <td>排泄期</td>
+      </tr>
+      <tr>
+          <td>Couinaud Classification</td>
+          <td>Couinaud 分類</td>
+      </tr>
+      <tr>
+          <td>Bare Area</td>
+          <td>裸區</td>
+      </tr>
+      <tr>
+          <td>Pancreatic Duct</td>
+          <td>胰管</td>
+      </tr>
+      <tr>
+          <td>Retroperitoneal</td>
+          <td>腹膜後</td>
+      </tr>
+      <tr>
+          <td>Perirenal Fat</td>
+          <td>腎周脂肪</td>
+      </tr>
+      <tr>
+          <td>Renal Hilum</td>
+          <td>腎門</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="case-quiz-13">Case Quiz 13</h2>
+<p><strong>問題：</strong> 一位 66 歲男性，出現可能是搏動性腹部腫塊。作為初始篩檢，最適當的影像檢查是什麼？</p>
+<ol>
+<li>腹部 MRI</li>
+<li>腹部傳統 X 光片</li>
+<li>腹部血管造影</li>
+<li>腹部超聲</li>
+</ol>
+<p><strong>答案：</strong> <strong>腹部主動脈超聲檢查（#4）</strong> 是疑似腹主動脈瘤時的首選初始影像模態。在不適合超聲的患者（如病態肥胖），可用非對比 CT。對於明確診斷和介入前成像，建議 CT-血管造影或 MR-血管造影。</p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

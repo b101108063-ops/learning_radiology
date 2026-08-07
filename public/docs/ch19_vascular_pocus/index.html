@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH19 血管、小兒與床邊超聲波檢查 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<p><img src="/learning_radiology/images/ch19/ch19_p246_1.jpeg" alt="CH19 超聲波學習"></p>
+<h1 id="ch19-血管小兒與床邊超聲波檢查vascular-pediatric-and-point-of-care-ultrasound">CH19 血管、小兒與床邊超聲波檢查（Vascular, Pediatric, and Point-of-Care Ultrasound）</h1>
+<h2 id="章節摘要">章節摘要</h2>
+<p>本章節涵蓋三大領域：</p>
+<ol>
+<li><strong>血管超聲波</strong>（Vascular Ultrasound）—— 利用都卜勒（Doppler）技術評估頸動脈、周邊血管、靜脈血栓、假性动脉瘤</li>
+<li><strong>小兒超聲波</strong>（Pediatric Ultrasound）—— 適用於嬰幼兒的無輻射成像，包括腦室出血、髖關節發育不良、壞死性結腸炎、腸套疊、幽門狹窄</li>
+<li><strong>床邊超聲波</strong>（Point-of-Care Ultrasound, POCUS）—— 創傷FAST檢查、胸水、氣胸、心包積液、心臟功能、中心靜脈壓、眼部超聲波</li>
+</ol>
+<hr>
+<h2 id="1-血管超聲波vascular-ultrasound">1. 血管超聲波（Vascular Ultrasound）</h2>
+<h3 id="都卜勒原理doppler-principle">都卜勒原理（Doppler Principle）</h3>
+<p>超聲波訊號從** stationary（靜止）<strong>物體反射時，返回訊號頻率理論上與發射頻率相同。當訊號從</strong> moving（移動）<strong>物體（如血液細胞）反射時，頻率會根據目標速度而改變——這就是</strong>都卜勒效應（Doppler effect）**。</p>
+<p><strong>臨床應用：</strong></p>
+<ul>
+<li>當血管狹窄時，血流速度必須增加才能通過較小的管腔</li>
+<li>可用於評估血管是否狹窄或阻塞</li>
+</ul>
+<hr>
+<h3 id="頸動脈疾病carotid-arteries">頸動脈疾病（Carotid Arteries）</h3>
+<ul>
+<li>**Carotid ultrasonography（頸動脈超聲波）**是非侵入性評估顱外 atherosclerotic disease（粥狀硬化疾病）的首選檢查</li>
+<li>也用於評估頸部雜音、術前篩檢、以及術後血管通暢性評估</li>
+<li><strong>當狹窄超過 50% 時，血流速度會升高</strong></li>
+<li>超聲波可評估：
+<ul>
+<li>血管壁厚度（ atherosclerosis 使壁增厚）</li>
+<li>斑塊（plaque）的存在與性質</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="周邊血管疾病peripheral-artery-disease-pad">周邊血管疾病（Peripheral Artery Disease, PAD）</h3>
+<ul>
+<li>主因為 atherosclerotic plaques（粥狀硬化斑塊）沉積在四肢血管</li>
+<li>導致**間歇性跛行（claudication）**或休息時疼痛</li>
+</ul>
+<p><strong>風險因子：</strong></p>
+<ul>
+<li>吸煙、糖尿病、高血壓、高血脂、男性、黑人種族</li>
+</ul>
+<p><strong>正常週邊血管的都卜勒波形：高阻力波形（high-resistance waveform）</strong></p>
+<hr>
+<h3 id="踝臂血壓比ankle-brachial-index-abi">踝臂血壓比（Ankle-Brachial Index, ABI）</h3>
+<p><strong>ABI = 踝部收縮壓 ÷ 手臂收縮壓</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>ABI 數值</th>
+          <th>意義</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>1.0</td>
+          <td>正常</td>
+      </tr>
+      <tr>
+          <td>≤ 0.5</td>
+          <td>嚴重動脈疾病</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="假性动脉瘤-pseudoaneurysm">假性动脉瘤（ Pseudoaneurysm）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p247_1.jpeg" alt="假性动脉瘤都卜勒影像"></p>
+<ul>
+<li>心導管術後常見併發症（通常在股动脉或肱动脉）</li>
+<li>當动脉壁破裂或受傷，血液被困在薄層动脉壁或周圍組織中</li>
+<li>超聲波特徵：
+<ul>
+<li><strong>低迴音（hypoechoic）外突結構</strong></li>
+<li>Color Doppler 出現「陰陽」符號（yin-yang pattern）</li>
+<li>狹窄頸部（neck）連接动脉</li>
+</ul>
+</li>
+</ul>
+<p><strong>治療：</strong></p>
+<ul>
+<li>超聲波引導直接壓迫</li>
+<li>超聲波引導 thrombin（凝血酶）注射</li>
+</ul>
+<hr>
+<h3 id="深層靜脈血栓deep-vein-thrombosis-dvt">深層靜脈血栓（Deep Vein Thrombosis, DVT）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p248_1.jpeg" alt="DVT 超聲波：正常與血栓靜脈"></p>
+<p><strong>超聲波是懷疑 DVT 時的首選檢查</strong></p>
+<p><strong>最重要的超聲波檢查位置：膝上局部癥狀患者</strong></p>
+<p><strong>檢查技術：</strong>
+使用探頭沿解剖標誌系統性按壓深層靜脈，包括：</p>
+<ul>
+<li><strong>腿部：</strong> 股總靜脈、近端股深靜脈、大隱靜脈、股靜脈、膕靜脈、脛後靜脈、腓靜脈</li>
+<li><strong>手臂：</strong> 內頸靜脈、鎖骨下靜脈、腋靜脈、肱靜脈</li>
+</ul>
+<p><strong>診斷關鍵：</strong></p>
+<ul>
+<li><strong>正常靜脈壁有彈性，按壓時會完全塌陷</strong></li>
+<li><strong>含有血栓的靜脈不會完全塌陷</strong></li>
+<li>血栓本身可在灰階影像上看到（高迴音）</li>
+</ul>
+<hr>
+<h2 id="2-小兒超聲波pediatric-ultrasound">2. 小兒超聲波（Pediatric Ultrasound）</h2>
+<p>小兒超聲波的優勢：</p>
+<ul>
+<li><strong>無電離輻射</strong>——對發育中的嬰幼兒特別重要</li>
+<li>身體較小，訊號穿透更好</li>
+<li>可使用更高頻率探頭，獲得更高解析度影像</li>
+</ul>
+<hr>
+<h3 id="腦室膜下出血germinal-matrix-hemorrhage-gmh">腦室膜下出血（Germinal Matrix Hemorrhage, GMH）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p249_1.jpeg" alt="Germinal Matrix Hemorrhage 超聲波"></p>
+<ul>
+<li><strong>新生兒顱內出血</strong>常見於早產兒，尤其是妊娠&lt;34週</li>
+<li>**Germinal matrix（腦室膜）**位於尾狀核與丘腦之間的室管膜下區，是胎兒發育中神經細胞的來源</li>
+<li>出血在此處發生，因為此處血管豐富但脆弱</li>
+</ul>
+<p><strong>超聲波表現：</strong></p>
+<ul>
+<li>尾狀核-丘腦溝（caudothalamic groove）出現<strong>高迴音物質</strong></li>
+<li>可擴展至腦室和腦實質</li>
+</ul>
+<p><strong>分級：</strong> 腦室膜下出血分為四級，分級越高，死亡率越高</p>
+<hr>
+<h3 id="發育性髖關節發育不良developmental-dysplasia-of-the-hip-ddh">發育性髖關節發育不良（Developmental Dysplasia of the Hip, DDH）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p250_1.jpeg" alt="DDH 超聲波評估"></p>
+<ul>
+<li>新生兒常見疾病，可導致髖關節脫位或半脫位</li>
+<li><strong>好發於：</strong> 女性、第一胎、臀位產、父母有 DDH 病史、左髖更常見</li>
+</ul>
+<p><strong>理學檢查：</strong></p>
+<ul>
+<li><strong>Ortolani 測試：</strong> 外旋並外展髖關節，若感到點頭或喀嚓聲表示脫位或半脫位的髖關節已復位</li>
+<li><strong>Barlow 測試：</strong> 屈髖、內旋、內收並向後壓迫股骨頭，若感到喀嚓聲表示髖關節脫位</li>
+</ul>
+<p><strong>超聲波評估時機：4-6週大（股骨頭骨骺仍是軟骨）</strong></p>
+<hr>
+<h3 id="壞死性結腸炎necrotizing-enterocolitis-nec">壞死性結腸炎（Necrotizing Enterocolitis, NEC）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p252_1.jpeg" alt="腸壁積氣與門靜脈氣體"></p>
+<ul>
+<li>主要影響早產兒，可危及生命</li>
+<li>病理機轉：腸道黏膜屏障破壞 → 腸道細菌移位 → 發炎反應 → 氣體擴散至腸壁</li>
+</ul>
+<p><strong>超聲波可見：</strong></p>
+<ul>
+<li>腸壁內氣體（intramural gas / pneumatosis intestinalis）</li>
+<li>游離腹腔氣體</li>
+<li><strong>門靜脈氣體（portal venous gas）</strong></li>
+<li>腸壁增厚</li>
+</ul>
+<hr>
+<h3 id="腸套疊intussusception">腸套疊（Intussusception）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p254_1.jpeg" alt="腸套疊超聲波表現"></p>
+<ul>
+<li>腸段向前套入相鄰腸腔，導致腸阻塞</li>
+<li><strong>好發年齡：6個月至2歲</strong></li>
+<li><strong>最常見類型：迴腸-結腸型（ileocolic）</strong></li>
+</ul>
+<p><strong>臨床三聯徵：</strong> 嘔吐、間歇性絞痛、血便（經典三聯徵僅見於約1/3患者）</p>
+<p><strong>超聲波特徵：</strong></p>
+<ul>
+<li><strong>橫切面：靶徵（target sign）或甜甜圈徵（donut sign）</strong></li>
+<li><strong>矢狀面：腸內腸徵象（bowel-within-bowel appearance）</strong></li>
+<li>可能見到<strong>假腎臟徵（pseudokidney sign）</strong></li>
+</ul>
+<hr>
+<h3 id="肥厚性幽門狹窄hypertrophic-pyloric-stenosis-hps">肥厚性幽門狹窄（Hypertrophic Pyloric Stenosis, HPS）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p255_1.jpeg" alt="肥厚性幽門狹窄超聲波"></p>
+<ul>
+<li>胃幽門肌肉肥厚導致胃出口阻塞</li>
+<li><strong>典型發病年齡：4-6週</strong></li>
+<li>典型症狀：非膽汁性嘔吐（逐漸加重、噴射狀）</li>
+</ul>
+<p><strong>超聲波診斷標準：</strong></p>
+<ul>
+<li>幽門肌肉厚度 <strong>&gt; 3 mm</strong>（異常）</li>
+<li>幽門通道長度 <strong>&gt; 15 mm</strong>（異常）</li>
+</ul>
+<hr>
+<h2 id="3-床邊超聲波point-of-care-ultrasound-pocus">3. 床邊超聲波（Point-of-Care Ultrasound, POCUS）</h2>
+<p>POCUS 是高度聚焦的超聲波檢查，快速確定特定病理狀況是否存在，但不能取代詳細的常規超聲波檢查。</p>
+<hr>
+<h3 id="創傷超聲波重點評估fast-examination">創傷超聲波重點評估（FAST Examination）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p251_1.jpeg" alt="Morrison’s pouch 腹水"></p>
+<p>FAST 是創傷高級生命支持（ATLS）的一部分，與其他復甦措施同時進行。</p>
+<p><strong>主要目標：</strong> 識別腹腔內出血（hemoperitoneum）</p>
+<p><strong>檢查範圍：</strong></p>
+<ul>
+<li>心包</li>
+<li>腹腔（重點區域）：
+<ul>
+<li><strong>肝臟與右腎之間（Morrison&rsquo;s pouch）</strong>——仰臥時右上腹最依賴區</li>
+<li><strong>直腸與膀胱（男性）或直腸、子宮（女性）之間的骨盆腔</strong></li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="胸腔積液pleural-effusion">胸腔積液（Pleural Effusion）</h3>
+<p><strong>超聲波可檢測少量積液</strong>，是X光和CT的重要輔助工具</p>
+<p><strong>積液表現：</strong></p>
+<ul>
+<li><strong>Simple effusion（單純積液）：</strong> 超聲波下<strong>無迴音（anechoic）</strong></li>
+<li><strong>有迴音的積液：</strong> 可能是滲出液（exudative），可能含有膿或血液</li>
+</ul>
+<hr>
+<h3 id="氣胸pneumothorax">氣胸（Pneumothorax）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p253_1.jpeg" alt="正常胸膜線超聲波"></p>
+<ul>
+<li>超聲波對<strong>小型氣胸的診斷比X光更敏感</strong></li>
+<li>仰臥患者，空氣上升至胸前部（第2-4肋間隙、鎖骨中線附近）</li>
+</ul>
+<p><strong>正常表現：</strong> 肋骨之間可見<strong>高迴音線（pleural line）</strong>，呼吸時可見壁層與臟層胸膜相互滑動</p>
+<p><strong>氣胸表現：</strong></p>
+<ul>
+<li>胸膜滑動（pleural sliding）<strong>消失</strong></li>
+<li>pleural line 呈現靜止的高迴音線</li>
+</ul>
+<hr>
+<h3 id="心包積液pericardial-effusion">心包積液（Pericardial Effusion）</h3>
+<ul>
+<li>超聲波是床邊診斷心包積液和心臟填塞的首選工具</li>
+</ul>
+<p><strong>表現：心臟周圍無迴音液體聚集</strong></p>
+<p><strong>心臟填塞（Cardiac Tamponade）：</strong></p>
+<ul>
+<li>心包積液阻止右心房和右心室在舒張期填充血液</li>
+<li>可能由僅 <strong>50 mL</strong> 液體引起</li>
+<li>超聲波可見：右心房或右心室在舒張期<strong>完全塌陷</strong>、右心房或心室壁在舒張期<strong>變平或凹陷</strong></li>
+</ul>
+<hr>
+<h3 id="心臟功能評估cardiac-function">心臟功能評估（Cardiac Function）</h3>
+<p><strong>左心室射出分率（Left Ventricular Ejection Fraction, LVEF）：</strong></p>
+<ul>
+<li>正常：<strong>&gt; 50%</strong></li>
+<li>嚴重功能下降：舒張末期與收縮末期大小差異 <strong>&lt; 30%</strong></li>
+</ul>
+<p><strong>右心應變（Right Heart Strain）：</strong></p>
+<ul>
+<li>右心室擴大至與左心室相同或更大</li>
+<li>可能見於肺栓塞、肺高壓、慢性阻塞性肺病</li>
+</ul>
+<hr>
+<h3 id="中心靜脈壓central-venous-pressure-cvp">中心靜脈壓（Central Venous Pressure, CVP）</h3>
+<p><img src="/learning_radiology/images/ch19/ch19_p245_1.jpeg" alt="IVC 評估中心靜脈壓"></p>
+<ul>
+<li>由超聲波評估下腔靜脈（IVC）直徑</li>
+</ul>
+<p><strong>正常 IVC 直徑：約 2 cm</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>情況</th>
+          <th>IVC 特徵</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>CVP升高</strong></td>
+          <td>整個呼吸週期中直徑 <strong>&gt; 2 cm</strong>，吸氣末端塌陷 <strong>&lt; 50%</strong></td>
+      </tr>
+      <tr>
+          <td><strong>CVP降低</strong></td>
+          <td>整個呼吸週期中直徑 <strong>&lt; 2 cm</strong>，吸氣末端塌陷 <strong>&gt; 50%</strong></td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>病因：</strong></p>
+<ul>
+<li><strong>升高：</strong> 心衰竭、高血容量、肺栓塞、心臟填塞、張力性氣胸、大量胸水、機械通氣</li>
+<li><strong>降低：</strong> 低血容量、休克</li>
+</ul>
+<hr>
+<h3 id="眼部超聲波ocular-ultrasound">眼部超聲波（Ocular Ultrasound）</h3>
+<ul>
+<li>眼部是淺層、充滿液體的結構，特別適合超聲波評估</li>
+<li>常用適應症：眼部創傷、視力突然下降、眼部疼痛、疑似異物</li>
+</ul>
+<p><strong>可見正常結構：</strong> 角膜、前房、虹膜、睫狀體、水晶體、玻璃體腔、視網膜、視神經</p>
+<p><strong>可診斷病理狀況：</strong></p>
+<ul>
+<li>眼球穿孔（globe perforation）</li>
+<li>視網膜剝離（retinal detachment）</li>
+<li>水晶體脫位（lens dislocation）</li>
+<li>玻璃體出血（vitreous hemorrhage）</li>
+<li>眼內異物（intraocular foreign body）</li>
+<li>球後血腫（retrobulbar hematoma）</li>
+</ul>
+<hr>
+<h2 id="case-quiz-19-解答">Case Quiz 19 解答</h2>
+<p>右側橫膈膜可見一條高迴音白線（箭頭）。肝臟（L）位於其下方，主動脈裂孔上方可見<strong>無迴音液體（星號）</strong>——這是仰臥患者胸膜腔後肋膈角的積液位置。</p>
+<hr>
+<h2 id="take-home-points">Take Home Points</h2>
+<ul>
+<li><strong>血管超聲波結合灰階和都卜勒超聲波</strong>，同時顯示血管形態和血流方向/速度</li>
+<li><strong>顯著动脉狹窄通常導致血流速度升高</strong>——用於評估頸动脉狹窄和周邊血管疾病</li>
+<li><strong>假性动脉瘤</strong>：动脉壁受損但血液被困在薄層外膜或周圍組織中，有高度破裂風險</li>
+<li><strong>DVT 超聲波評估基於靜脈壁有彈性易於按壓塌陷的原理</strong>——血栓存在時靜脈無法完全塌陷</li>
+<li><strong>Germinal matrix hemorrhage</strong> 常見於早產兒，表现为尾狀核-丘腦溝高迴音物質</li>
+<li><strong>DDH</strong> 可在4-6週大時用超聲波評估（股骨頭骨骺仍為軟骨），骨化後需用X光</li>
+<li><strong>NEC</strong> 超聲波可見腸壁積氣、游離氣體、門靜脈氣體</li>
+<li><strong>腸套疊</strong> 超聲波可見「腸內腸」或「靶徵」表現</li>
+<li><strong>HPS</strong> 超聲波可見肥厚的幽門肌肉和延長的幽門通道</li>
+<li><strong>FAST檢查</strong> 用於創傷患者檢測腹腔出血</li>
+<li><strong>POCUS</strong> 可快速檢測胸水、氣胸（胸膜滑動消失）、心包積液</li>
+<li><strong>心包積液可見心臟周圍無迴音液體，心臟填塞時右心塌陷</strong></li>
+<li><strong>LVEF正常 &gt; 50%</strong></li>
+<li><strong>IVC直徑正常約2cm</strong>，可用於評估CVP</li>
+<li><strong>眼部超聲波</strong> 可診斷眼球穿孔、視網膜剝離、玻璃體出血等</li>
+</ul>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Doppler ultrasound</td>
+          <td>都卜勒超聲波</td>
+      </tr>
+      <tr>
+          <td>Carotid stenosis</td>
+          <td>頸动脉狹窄</td>
+      </tr>
+      <tr>
+          <td>Peripheral artery disease (PAD)</td>
+          <td>周邊血管疾病</td>
+      </tr>
+      <tr>
+          <td>Ankle-brachial index (ABI)</td>
+          <td>踝臂血壓比</td>
+      </tr>
+      <tr>
+          <td>Pseudoaneurysm</td>
+          <td>假性动脉瘤</td>
+      </tr>
+      <tr>
+          <td>Deep vein thrombosis (DVT)</td>
+          <td>深層靜脈血栓</td>
+      </tr>
+      <tr>
+          <td>Germinal matrix hemorrhage</td>
+          <td>腦室膜下出血</td>
+      </tr>
+      <tr>
+          <td>Developmental dysplasia of the hip (DDH)</td>
+          <td>發育性髖關節發育不良</td>
+      </tr>
+      <tr>
+          <td>Necrotizing enterocolitis (NEC)</td>
+          <td>壞死性結腸炎</td>
+      </tr>
+      <tr>
+          <td>Intussusception</td>
+          <td>腸套疊</td>
+      </tr>
+      <tr>
+          <td>Hypertrophic pyloric stenosis (HPS)</td>
+          <td>肥厚性幽門狹窄</td>
+      </tr>
+      <tr>
+          <td>Point-of-care ultrasound (POCUS)</td>
+          <td>床邊超聲波</td>
+      </tr>
+      <tr>
+          <td>FAST examination</td>
+          <td>創傷超聲波重點評估</td>
+      </tr>
+      <tr>
+          <td>Pleural effusion</td>
+          <td>胸腔積液</td>
+      </tr>
+      <tr>
+          <td>Pneumothorax</td>
+          <td>氣胸</td>
+      </tr>
+      <tr>
+          <td>Pericardial effusion</td>
+          <td>心包積液</td>
+      </tr>
+      <tr>
+          <td>Cardiac tamponade</td>
+          <td>心臟填塞</td>
+      </tr>
+      <tr>
+          <td>Ejection fraction</td>
+          <td>射出分率</td>
+      </tr>
+      <tr>
+          <td>Central venous pressure (CVP)</td>
+          <td>中心靜脈壓</td>
+      </tr>
+      <tr>
+          <td>Inferior vena cava (IVC)</td>
+          <td>下腔靜脈</td>
+      </tr>
+      <tr>
+          <td>Hypoechoic</td>
+          <td>低迴音</td>
+      </tr>
+      <tr>
+          <td>Anechoic</td>
+          <td>無迴音</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

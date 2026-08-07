@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH29 Recognizing the Findings in Breast Imaging - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch29-recognizing-the-findings-in-breast-imaging">CH29 Recognizing the Findings in Breast Imaging</h1>
+<h2 id="乳房影像判讀">乳房影像判讀</h2>
+<p><img src="/learning_radiology/images/ch29/ch29_p405_1.jpeg" alt="CH29 封面"></p>
+<hr>
+<h2 id="章節摘要">章節摘要</h2>
+<p>乳房影像學是專注於<strong>乳房異常，特別是乳癌的偵測與管理</strong>的放射學領域。乳癌是女性僅次於皮膚癌的最常見癌症，也是僅次於肺癌的第二大癌症死因。本章節系統介紹乳房影像的三種主要工具：<strong>乳房攝影（Mammography）</strong>、<strong>超聲（Ultrasound）<strong>與</strong>MRI</strong>，以及各種乳房病變的影像學表現與管理原則。</p>
+<hr>
+<h2 id="重點速覽">重點速覽</h2>
+<ul>
+<li><strong>乳癌篩檢</strong>：40 歲起每年一次乳房攝影（ACR 建議）</li>
+<li><strong>BI-RADS</strong>：標準化乳房影像報告系統</li>
+<li><strong>四大徵象</strong>：腫塊（mass）、不對稱（asymmetry）、結構扭曲（architectural distortion）、鈣化（calcifications）</li>
+<li><strong>高敏感度</strong>：MRI 是所有乳房影像工具中最敏感的</li>
+</ul>
+<hr>
+<h2 id="1-乳癌風險因素risk-factors-for-breast-cancer">1. 乳癌風險因素（Risk Factors for Breast Cancer）</h2>
+<h3 id="終身風險分類">終身風險分類</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類別</th>
+          <th>終身風險</th>
+          <th>風險因素</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Average（平均）</strong></td>
+          <td>&lt;15%</td>
+          <td>無已知風險因素</td>
+      </tr>
+      <tr>
+          <td><strong>Intermediate（中度）</strong></td>
+          <td>15-25%</td>
+          <td>乳癌家族史（無 BRCA 突變）；CHEK2 突變；最高乳房密度類別；LCIS 或非典型增生</td>
+      </tr>
+      <tr>
+          <td><strong>High（高）</strong></td>
+          <td>&gt;20%</td>
+          <td>BRCA 突變攜帶者及其一等親；10-30 歲接受胸部放療者；有侵襲性乳癌或 DCIS 病史</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="box-291-brca1-與-brca2-基因">BOX 29.1 BRCA1 與 BRCA2 基因</h3>
+<ul>
+<li><strong>BRCA</strong> = BReast CAncer</li>
+<li>BRCA1/BRCA2 是<strong>腫瘤抑制基因</strong>，修復受損 DNA</li>
+<li>突變携带者：<strong>90 歲前高達 80%</strong> 乳癌風險</li>
+<li>BRCA1：卵巢癌風險約 55%；BRCA2：卵巢癌風險約 25%</li>
+<li><strong>CHEK2</strong>：另一種與乳癌相關的腫瘤抑制基因</li>
+</ul>
+<hr>
+<h2 id="2-乳房影像模態breast-imaging-modalities">2. 乳房影像模態（Breast Imaging Modalities）</h2>
+<h3 id="mri-適應症">MRI 適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>高風險篩檢</td>
+          <td>BRCA 突變攜帶者等</td>
+      </tr>
+      <tr>
+          <td>淋巴結陽性、原發灶不明</td>
+          <td>尋找原發腫瘤</td>
+      </tr>
+      <tr>
+          <td>新輔助化療療效評估</td>
+          <td>評估腫瘤對化療的反應</td>
+      </tr>
+      <tr>
+          <td>新確診乳癌</td>
+          <td>評估腫瘤範圍、對側疾病、多發性癌症</td>
+      </tr>
+      <tr>
+          <td>乳房植入物完整性評估</td>
+          <td>MRI 是金標準</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>禁忌</strong>：幽閉恐懼症、心律調節器、磁性異物</p>
+</blockquote>
+<hr>
+<h2 id="3-乳房攝影篩檢-vs-診斷screening-vs-diagnostic-mammography">3. 乳房攝影：篩檢 vs. 診斷（Screening vs. Diagnostic Mammography）</h2>
+<h3 id="篩檢乳房攝影screening-mammography">篩檢乳房攝影（Screening Mammography）</h3>
+<h4 id="標準常規體位">標準常規體位</h4>
+<table>
+  <thead>
+      <tr>
+          <th>體位</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>CC（Craniocaudal）</strong></td>
+          <td>頭尾向，垂直由上往下</td>
+      </tr>
+      <tr>
+          <td><strong>MLO（Mediolateral Oblique）</strong></td>
+          <td>內外斜位，覆蓋最多乳房組織</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch29/ch29_p406_1.jpeg" alt="Fig. 29.6 篩檢乳房攝影標準體位"></p>
+<h3 id="fig-296-routine-views-for-screening-mammography">Fig. 29.6 Routine Views for Screening Mammography</h3>
+<p>篩檢乳房攝影的常規體位。篩檢檢查包含每側乳房兩個體位：craniocaudal（CC）體位和 mediolateral oblique（MLO）體位。CC 體位提高特異性和定位準確性。MLO 體位包含的乳房組織比任何單一體位都多。兩個體位彼此非正交（90 度）。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p407_1.jpeg" alt="Fig. 29.7 乳房攝影影像"></p>
+<h3 id="fig-297-routine-mammographic-images">Fig. 29.7 Routine Mammographic Images</h3>
+<p>常規乳房攝影影像。（A）CC 體位顯示右側在左側（LCC）、左側在右側（RCC），與大多數放射學影像一致。（B）右側和左側 MLO 體位。正常結構包括脂肪區（實線箭頭）、纖維腺體組織（虛線箭頭）和 Cooper 韌帶（圓圈）。</p>
+<h4 id="乳房密度breast-density">乳房密度（Breast Density）</h4>
+<p>乳房密度越高（組織越白），<strong>敏感度越低</strong>——在緻密乳房中找癌症如同「在暴風雪中找北極熊」。</p>
+<p><strong>密度分級</strong>（由低到高）：</p>
+<ol>
+<li>Almost entirely fatty（幾乎全脂肪）</li>
+<li>Scattered fibroglandular（分散纖維腺體）</li>
+<li>Heterogeneously dense（異質性緻密）</li>
+<li>Extremely dense（極度緻密）</li>
+</ol>
+<blockquote>
+<p><strong>緻密乳房</strong>：約 50% 的女性有異質性緻密或極度緻密乳房，挑戰乳癌診斷</p>
+</blockquote>
+<h3 id="篩檢建議">篩檢建議</h3>
+<table>
+  <thead>
+      <tr>
+          <th>風險類別</th>
+          <th>建議開始年齡</th>
+          <th>頻率</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>平均風險</td>
+          <td><strong>40 歲</strong></td>
+          <td><strong>每年一次</strong></td>
+      </tr>
+      <tr>
+          <td>BRCA 突變或一等親有 BRCA 突變</td>
+          <td>30 歲</td>
+          <td>每年一次</td>
+      </tr>
+      <tr>
+          <td>10-30 歲接受過 mantle radiation（Hodgkin 病）</td>
+          <td>放療後 8 年，但不早於 25 歲</td>
+          <td>每年一次</td>
+      </tr>
+      <tr>
+          <td>家族史終身風險 ≥20%</td>
+          <td>30 歲前或家族最年輕發病者年齡 -10 年</td>
+          <td>每年一次</td>
+      </tr>
+      <tr>
+          <td>母親或姊妹有停經前乳癌</td>
+          <td>30 歲前或家族最年輕發病者年齡 -10 年</td>
+          <td>每年一次</td>
+      </tr>
+      <tr>
+          <td>LCIS、非典型增生、DCIS、侵襲性乳癌、卵巢癌</td>
+          <td>確診時（不限年齡）</td>
+          <td>每年一次</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>ACR 立場</strong>：隨機對照試驗顯示篩檢可使乳癌死亡率降低至少 22-38%。40 歲起每年篩檢有 level-one 實證支持。</p>
+</blockquote>
+<h3 id="診斷乳房攝影diagnostic-mammography">診斷乳房攝影（Diagnostic Mammography）</h3>
+<h4 id="box-292-診斷乳房攝影適應症">BOX 29.2 診斷乳房攝影適應症</h4>
+<ul>
+<li>乳房症狀（疼痛、腫塊、乳頭分泌物）</li>
+<li>篩檢發現異常需更廣泛檢查</li>
+<li>乳癌病史或乳房植入物患者</li>
+</ul>
+<h4 id="診斷檢查流程">診斷檢查流程</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p408_1.jpeg" alt="Fig. 29.8 診斷乳房攝影流程圖"></p>
+<h3 id="fig-298-flowchart-for-diagnostic-mammography-in-patients-with-breast-symptoms">Fig. 29.8 Flowchart for Diagnostic Mammography in Patients with Breast Symptoms</h3>
+<p>有乳房症狀患者診斷乳房攝影流程圖。任何 30 歲以上有乳房症狀的患者，首先以常規乳房攝影體位評估。30 歲以下有相關病史（乳房症狀）者，先行超聲檢查再考慮乳房攝影。若有局部症狀（如單點疼痛），成像前在乳房表面放置不透射線金屬標記。發現任何非明確良性結果時，局部症狀患者需接受乳房超聲。瀰漫性症狀（如非局部疼痛）患者乳房攝影後不需進一步成像。</p>
+<hr>
+<h2 id="4-乳癌類型types-of-breast-cancer">4. 乳癌類型（Types of Breast Cancer）</h2>
+<h3 id="table-293-乳癌類型">TABLE 29.3 乳癌類型</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>特點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>非侵襲性（Noninvasive）</strong></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>导管原位癌（DCIS）</td>
+          <td>限於基底膜內；通過导管蔓延；通常以鈣化表現；通常不產生可觸及的腫塊</td>
+      </tr>
+      <tr>
+          <td><strong>侵襲性（Invasive）</strong></td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>侵襲性导管癌（IDC）</td>
+          <td>最常見（70-80%）；突破基底膜；通過淋巴結轉移</td>
+      </tr>
+      <tr>
+          <td>侵襲性小葉癌（ILC）</td>
+          <td>單層細胞排列；常見不對稱/扭曲/腫塊；可轉移至 GI 道、卵巢、子宮</td>
+      </tr>
+      <tr>
+          <td>炎性乳癌</td>
+          <td>乳房腫脹、發紅；類似乳腺炎；預後差</td>
+      </tr>
+      <tr>
+          <td>髓質癌</td>
+          <td>常見於 &lt;50 歲女性；可觸及腫塊；預後較好</td>
+      </tr>
+      <tr>
+          <td>管狀癌</td>
+          <td>約 1-4%；常見於 &gt;50 歲；最小的毛刺狀腫塊；預後非常好</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="5-四大乳房攝影徵象">5. 四大乳房攝影徵象</h2>
+<h3 id="51-皮膚變化與淋巴結">5.1 皮膚變化與淋巴結</h3>
+<p><img src="/learning_radiology/images/ch29/ch29_p409_1.jpeg" alt="Fig. 29.9 皮膚增厚與異常淋巴結"></p>
+<h3 id="fig-299-skin-thickening-and-abnormal-lymph-nodes">Fig. 29.9 Skin Thickening and Abnormal Lymph Nodes</h3>
+<p>皮膚增厚與異常淋巴結。（A）乳癌患者皮膚增厚（箭頭），與正常皮膚厚度相比（見圖 29.7）。（B）異常腋窩淋巴結（黑箭頭）與正常淋巴結相鄰（白箭頭）。正常淋巴結的脂肪門（hilum）可見。</p>
+<hr>
+<h3 id="52-腫塊masses">5.2 腫塊（Masses）</h3>
+<p><strong>定義</strong>：至少在兩個不同投射位置可見的佔位性病灶</p>
+<table>
+  <thead>
+      <tr>
+          <th>描述特徵</th>
+          <th>良性傾向</th>
+          <th>惡性傾向</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>形狀</td>
+          <td>橢圓形、圓形</td>
+          <td>不規則</td>
+      </tr>
+      <tr>
+          <td>邊緣</td>
+          <td>界限清晰（circumscribed）</td>
+          <td><strong>毛刺狀（spiculated）</strong></td>
+      </tr>
+      <tr>
+          <td>密度</td>
+          <td>低密度、含脂肪</td>
+          <td>高密度</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>任何含脂肪的腫塊通常為良性</strong>（如：錯構瘤 Hamartoma）</p>
+</blockquote>
+<h4 id="良性腫塊囊腫">良性腫塊（囊腫）</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p409_2.jpeg" alt="Fig. 29.11 囊腫"></p>
+<h3 id="fig-2911-cyst-mammogram">Fig. 29.11 Cyst: Mammogram</h3>
+<p>囊腫：乳房攝影。CC 和 MLO 體位顯示左乳房小橢圓形低密度腫塊（A 中箭頭，B 中圓圈）。囊腫為良性，可為單發或多發，大小會隨時間變化。常見於 30-40 歲停經前女性。</p>
+<h4 id="錯構瘤hamartoma">錯構瘤（Hamartoma）</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p410_1.jpeg" alt="Fig. 29.12 錯構瘤"></p>
+<h3 id="fig-2912-hamartoma">Fig. 29.12 Hamartoma</h3>
+<p>錯構瘤。該腫塊（實線箭頭）<strong>內含脂肪</strong>（虛線箭頭），為典型良性表現。錯構瘤由良性發育不良的乳房組織組成，通常包含脂肪，可含鈣化。</p>
+<h4 id="惡性腫塊侵襲性导管癌">惡性腫塊（侵襲性导管癌）</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p409_3.jpeg" alt="Fig. 29.10 毛刺狀腫塊"></p>
+<h3 id="fig-2910-spiculated-mass-invasive-ductal-carcinoma">Fig. 29.10 Spiculated Mass: Invasive Ductal Carcinoma</h3>
+<p>毛刺狀腫塊：侵襲性导管癌。有著毛刺狀邊緣的緻密腫塊（箭頭）。毛刺狀腫塊是侵襲性导管癌（最常見的乳癌）最常見的表現。常見於 50-60 歲女性。</p>
+<hr>
+<h3 id="53-不對稱asymmetry">5.3 不對稱（Asymmetry）</h3>
+<p><strong>定義</strong>：單側纖維腺體組織沉積，與對側無對應結構</p>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>瀰漫性（Global）</td>
+          <td>整個乳房的不對稱</td>
+      </tr>
+      <tr>
+          <td>局灶性（Focal）</td>
+          <td>侷限區域</td>
+      </tr>
+      <tr>
+          <td>發育性（Developing）</td>
+          <td>逐漸進展</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>大多數不對稱為良性</strong>，但也可能是乳癌的表現</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p410_2.jpeg" alt="Fig. 29.13 不對稱作為癌症徵象"></p>
+<h3 id="fig-2913-asymmetry-as-a-sign-of-cancer">Fig. 29.13 Asymmetry as a Sign of Cancer</h3>
+<p>不對稱作為癌症徵象。（A）雙側乳房攝影顯示右乳房局灶性不對稱（箭頭）。（B）對該區域進行局部加壓體位再次確認。（C）超聲顯示相應的可疑腫塊（箭頭）。</p>
+<hr>
+<h3 id="54-結構扭曲architectural-distortion">5.4 結構扭曲（Architectural Distortion）</h3>
+<p><strong>定義</strong>：乳房預期結構的改變，無明確腫塊可見
+<strong>特點</strong>：可理解為「無腫塊的毛刺」或組織的「內部牽扯」</p>
+<blockquote>
+<p><strong>結構扭曲是乳癌最隱蔽的徵象之一</strong></p>
+</blockquote>
+<p>數位乳房斷層攝影（DBT）在偵測結構扭曲方面特別有幫助。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p411_1.jpeg" alt="Fig. 29.14 結構扭曲"></p>
+<h3 id="fig-2914-architectural-distortion-as-a-sign-of-cancer">Fig. 29.14 Architectural Distortion as a Sign of Cancer</h3>
+<p>結構扭曲作為癌症徵象。結構扭曲可能是乳癌的表現。它是由於腫瘤引起的纖維或結締組織生長（desmoplastic reaction）所導致。（A）CC 體位顯示此類扭曲（實線箭頭），描述為「內部牽扯」並伴乳頭凹陷（虛線箭頭）。（B）超聲顯示相應的扭曲（箭頭）。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p411_2.jpeg" alt="Fig. 29.15 DBT 揭示結構扭曲"></p>
+<h3 id="fig-2915-digital-breast-tomosynthesis-dbt-revealing-distortion">Fig. 29.15 Digital Breast Tomosynthesis (DBT) Revealing Distortion</h3>
+<p>DBT 揭示結構扭曲。在 DBT 中，X 光源在弧形路徑上移動時獲取多個視角。獲取的圖像重建為乳房的多個切面/切片，可薄至 1mm。（A）二維 MLO 乳房攝影顯示緻密纖維腺體組織，但無異常。（B）DBT 單一切片顯示一個區域結構扭曲（箭頭），手術證實為侵襲性癌。</p>
+<hr>
+<h3 id="55-鈣化calcifications">5.5 鈣化（Calcifications）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>分類</th>
+          <th>形態</th>
+          <th>分布</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>通常良性</strong></td>
+          <td>皮膚、血管、粗或爆米花樣、大桿狀、圓形、邊緣、營養不良性、牛奶樣鈣、縫線</td>
+          <td>瀰漫性或區域性</td>
+      </tr>
+      <tr>
+          <td><strong>可疑（Suspicious）</strong></td>
+          <td>無定型、粗大異質性、細微多形性、細微線性或分支線性</td>
+          <td>成組、線性、段性</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>瀰漫性鈣化比成組鈣化惡性可能性低</strong></p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p412_1.jpeg" alt="Fig. 29.16 乳房鈣化"></p>
+<h3 id="fig-2916-breast-calcifications">Fig. 29.16 Breast Calcifications</h3>
+<p>乳房鈣化。同一乳房內兩個退化纖維腺瘤中的鈣化示例。一個鈣化較粗（實線箭頭），另一個較細（虛線箭頭）。纖維腺瘤是青春期形成的常見良性腫瘤，懷孕和哺乳期可能增大，停經後常退化並發生鈣化。</p>
+<hr>
+<h2 id="6-超聲ultrasound">6. 超聲（Ultrasound）</h2>
+<p><strong>核心價值</strong>：區分囊性與實性腫塊</p>
+<h3 id="良性囊腫的超聲標準">良性囊腫的超聲標準</h3>
+<table>
+  <thead>
+      <tr>
+          <th>標準</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>無回聲（anechoic）</td>
+          <td>無回波</td>
+      </tr>
+      <tr>
+          <td>後方增強（enhanced through transmission）</td>
+          <td>囊腫後方超聲增強</td>
+      </tr>
+      <tr>
+          <td>薄後壁（thin back wall）</td>
+          <td></td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>不符合這些標準的囊腫或實性腫塊</strong>：仍可能良性，但有惡性可能</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p412_2.jpeg" alt="Fig. 29.17 良性囊腫"></p>
+<h3 id="fig-2917-benign-cyst-ultrasound">Fig. 29.17 Benign Cyst: Ultrasound</h3>
+<p>良性囊腫：超聲。囊腫（C)）本身無回聲（無回波），有銳利的後壁（白箭頭），並有後方增強，黑箭頭所示囊腫後方強回聲。囊腫是 35-55 歲女性乳房腫塊的最常見原因。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p413_1.jpeg" alt="Fig. 29.18 實性腫塊超聲"></p>
+<h3 id="fig-2918-sonograms-of-solid-masses">Fig. 29.18 Sonograms of Solid Masses</h3>
+<p>實性腫塊超聲。（A）腫塊邊緣清晰（實線箭頭），為纖維腺瘤。（B）另一位患者有兩個相鄰的惡性腫塊，邊緣同時有清晰和毛刺狀邊緣（虛線箭頭）。惡性病變在超聲上通常為低回聲，邊界不清。惡性腫塊通常有毛刺狀邊緣，可能有微小鈣化。與圖 29.17 囊腫比較。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p413_2.jpeg" alt="Fig. 29.19 纖維腺體脊"></p>
+<h3 id="fig-2919-fibroglandular-ridge">Fig. 29.19 Fibroglandular Ridge</h3>
+<p>纖維腺體脊。乳房纖維腺體變化可產生患者感擔憂的腫塊和脊。該超聲顯示正常纖維腺體組織的脊（箭頭），解釋了患者的腫塊感。</p>
+<hr>
+<h2 id="7-磁振造影mri">7. 磁振造影（MRI）</h2>
+<p><strong>特點</strong>：</p>
+<ul>
+<li>所有乳房影像工具中<strong>敏感度最高</strong></li>
+<li>最<strong>昂貴</strong></li>
+<li>使用含釓（Gadolinium）靜脈對比劑</li>
+<li><strong>乳癌典型表現</strong>：早期強化（注射後 2 分鐘內）並快速 wash-out</li>
+</ul>
+<blockquote>
+<p><strong>90 秒後信號強度通常增加 90%</strong></p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p414_1.jpeg" alt="Fig. 29.21 乳癌 MRI"></p>
+<h3 id="fig-2921-breast-cancer-mri">Fig. 29.21 Breast Cancer: MRI</h3>
+<p>乳癌：MRI。（A）該軸向圖像顯示含釓強化腫塊（圓圈）。患者有 BRCA1 突變，是乳癌。（B）另一位患者有更大腫塊（實線箭頭）向前延伸侵犯乳頭（虛線箭頭）。大多數乳癌在含釓注射後 90 秒顯示 90% 的信號強度增加。使用脂肪抑制技術減少脂肪組織信號，提高腫塊可視性。</p>
+<hr>
+<h2 id="8-乳房異常的管理management-of-breast-abnormalities">8. 乳房異常的管理（Management of Breast Abnormalities）</h2>
+<h3 id="81-囊腫抽吸cyst-aspiration">8.1 囊腫抽吸（Cyst Aspiration）</h3>
+<ul>
+<li>不符合嚴格囊腫標準者需抽吸</li>
+<li>可緩解疼痛等症狀</li>
+<li>超聲導引下進行</li>
+<li>液體顏色多樣：藍、綠、黃</li>
+<li>血性液體送細胞學檢查（排除創傷性穿刺）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch29/ch29_p415_1.jpeg" alt="Fig. 29.22 囊腫抽吸"></p>
+<h3 id="fig-2922-cyst-aspiration">Fig. 29.22 Cyst Aspiration</h3>
+<p>囊腫抽吸。患者左乳房有壓痛腫塊。（A）左乳房 CC 體位顯示圓形腫塊（箭頭）。（B）超聲顯示囊腫（箭頭）。（C）超聲導引抽吸過程中，抽吸針（實線箭頭）進入囊腫（虛線箭頭）。（D）術後乳房攝影顯示腫塊已消退。</p>
+<hr>
+<h3 id="82-超聲導引切片ultrasound-guided-biopsy">8.2 超聲導引切片（Ultrasound-Guided Biopsy）</h3>
+<ul>
+<li><strong>大多數切片</strong>首選超聲導引（對實性腫塊和其他軟組織異常）</li>
+<li>術後通常放置<strong>標記夾（clip）</strong></li>
+<li>術後乳房攝影確認夾子位置正確</li>
+</ul>
+<p><img src="/learning_radiology/images/ch29/ch29_p415_2.jpeg" alt="Fig. 29.20 超聲導引切片"></p>
+<h3 id="fig-2920-ultrasound-guided-biopsy">Fig. 29.20 Ultrasound-Guided Biopsy</h3>
+<p>超聲導引切片。（A）超聲顯示輪廓不規則、內部回聲的可疑腫塊（白實線箭頭）。（B）切片前先局部麻醉。切片在實時監控下進行，確保切片針（虛線箭頭）處於正確位置（即平行於胸壁）。（C）切片針（實線箭頭）穿過腫塊。（D）術後乳房攝影顯示不透射線標記夾在位（圓圈）位於腫塊內（虛線箭頭）。</p>
+<hr>
+<h3 id="83-立體定位切片stereotactic-biopsy">8.3 立體定位切片（Stereotactic Biopsy）</h3>
+<ul>
+<li><strong>主要用於</strong>乳房攝影可見的鈣化</li>
+<li>使用 X 光從 30 度角的兩個圖像計算病灶位置和深度</li>
+<li><strong>非常適合</strong>：乳腺攝影可見的微小鈣化或不可觸及的病變</li>
+</ul>
+<p><img src="/learning_radiology/images/ch29/ch29_p416_1.jpeg" alt="Fig. 29.23 立體定位切片"></p>
+<h3 id="fig-2923-stereotactic-biopsy-of-calcifications">Fig. 29.23 Stereotactic Biopsy of Calcifications</h3>
+<p>立體定位切片。（A、B）穿刺前圖像對，以 30 度角拍攝，顯示針尖位於多個鈣化（圓圈）旁。（C）切除標本的 X 光確認含有大量鈣化的組織（白圓圈）已被取得。切片結果為導管原位癌。立體定位乳房切片特別適用於乳腺攝影可見的微小鈣化或非觸及性病變。</p>
+<hr>
+<h3 id="box-293-一致性-vs-不一致性concordant-vs-discordant">BOX 29.3 一致性 vs. 不一致性（Concordant vs. Discordant）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>定義</th>
+          <th>後續處理</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>一致（Concordant）</strong></td>
+          <td>影像以為是纖維腺瘤，切片結果也是纖維腺瘤</td>
+          <td>返回常規篩檢</td>
+      </tr>
+      <tr>
+          <td><strong>不一致（Discordant）</strong></td>
+          <td>影像懷疑是癌，但切片結果為良性</td>
+          <td>重新切片或切除切片</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="84-外科切除needle-localization">8.4 外科切除（Needle Localization）</h3>
+<h4 id="box-294-需要外科切除的乳房病變">BOX 29.4 需要外科切除的乳房病變</h4>
+<ul>
+<li>侵襲性癌</li>
+<li>導管原位癌（DCIS）</li>
+<li>非典型导管增生（ADH）</li>
+<li>扁平上皮非典型（Flat epithelial atypia）</li>
+<li>細胞性纖維腺瘤</li>
+<li>纖維上皮病變</li>
+</ul>
+<p><img src="/learning_radiology/images/ch29/ch29_p416_2.jpeg" alt="Fig. 29.24 鋼線定位"></p>
+<h3 id="fig-2924-needle-localization-for-surgical-excision">Fig. 29.24 Needle Localization for Surgical Excision</h3>
+<p>鋼線定位外科切除。患者先前因鈣化接受立體定位切片，結果為 DCIS。（A）特殊字母數字斜板圖像顯示先前切片的標記夾（圓圈）。（B）穿刺針置入後，針座可見（圓圈）。（C）正交（90 度）體位顯示穿刺針（虛線箭頭）通過夾旁，鉤線尖端展開（實線箭頭）。鉤線保持位置不移動，引導外科醫師移除正確組織。（D）標本 X 光顯示移除組織中的鉤線（白箭頭）、外科標記夾（箭頭）和多個鈣化（圓圈）。</p>
+<hr>
+<h2 id="9-特殊考量special-considerations">9. 特殊考量（Special Considerations）</h2>
+<h3 id="91-懷孕期間的腫塊">9.1 懷孕期間的腫塊</h3>
+<ul>
+<li>30 歲以上：先做乳房攝影</li>
+<li>30 歲以下：先做超聲</li>
+<li>良性可能：正常乳房組織、囊腫、纖維腺瘤（對激素敏感，可能增大）、<strong>囊腫（Galactocele）</strong></li>
+</ul>
+<blockquote>
+<p><strong>Galactocele</strong>：哺乳期可觸及腫塊，乳房攝影顯示<strong>含脂肪</strong>的腫塊</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p417_1.jpeg" alt="Fig. 29.25 Galactocele"></p>
+<h3 id="fig-2925-galactocele">Fig. 29.25 Galactocele</h3>
+<p>Galactocele（乳腺囊腫）。該患者正在哺乳，左乳房有可觸及腫塊。Galactocele 通常發生在哺乳期，也可見於懷孕。（A、B）CC 和 MLO 體位顯示含有脂肪的腫塊（實線箭頭）。Galactocele 含有脂肪，因囊性導管擴張區域滯留脂肪所致。</p>
+<hr>
+<h3 id="92-乳頭分泌物nipple-discharge">9.2 乳頭分泌物（Nipple Discharge）</h3>
+<p><strong>臨床評估要點</strong>：</p>
+<ul>
+<li>自發性？單側或雙側？</li>
+<li>單一管道或多管道？</li>
+<li>顏色？</li>
+</ul>
+<p><strong>病理性分泌物</strong>：自發性、單側、澄清/漿液性或血性
+<strong>血性分泌物最常見原因</strong>：孤立性乳頭狀瘤</p>
+<p><strong>檢查流程</strong>：30 歲以上先乳房攝影 + 乳暈區超聲</p>
+<hr>
+<h3 id="93-乳腺炎與乳房膿瘡mastitis-and-breast-abscess">9.3 乳腺炎與乳房膿瘡（Mastitis and Breast Abscess）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>特點</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>原因</strong></td>
+          <td>感染性或非感染性；最常見原因為 <em>Staphylococcus aureus</em></td>
+      </tr>
+      <tr>
+          <td><strong>類型</strong></td>
+          <td>產後（puerperal）或非產後</td>
+      </tr>
+      <tr>
+          <td><strong>風險因子</strong></td>
+          <td>吸煙、糖尿病、肥胖（非產後）</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>乳腺炎與炎性乳癌</strong>臨床和乳房攝影表現可完全相同！若抗生素治療無完全反應，需做乳房攝影</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p417_2.jpeg" alt="Fig. 29.26 乳房膿瘡"></p>
+<h3 id="fig-2926-breast-abscess">Fig. 29.26 Breast Abscess</h3>
+<p>乳房膿瘡。膿瘡幾乎總是乳腺炎的併發症，通常為非哺乳性。那些乳腺炎或蜂窩組織炎對抗生素治療無反應者會形成膿瘡。（A、B）MLO 和 CC 體位顯示伴有皮膚增厚的腫塊（實線箭頭）。</p>
+<hr>
+<h3 id="94-乳房創傷breast-trauma">9.4 乳房創傷（Breast Trauma）</h3>
+<ul>
+<li>可導致<strong>血腫</strong>和/或<strong>脂肪壞死</strong></li>
+<li>初期可不明顯，癒合後典型地形成<strong>油囊腫（oil cysts）</strong>（纖維壁包繞的局灶性脂肪壞死）</li>
+</ul>
+<h4 id="安全帶損傷seatbelt-injury">安全帶損傷（Seatbelt Injury）</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p418_1.jpeg" alt="Fig. 29.27 安全帶損傷示意圖"></p>
+<h3 id="fig-2927-seatbelt-injury">Fig. 29.27 Seatbelt Injury</h3>
+<p>安全帶損傷示意圖。這些損傷來自安全帶（三點式）在車禍時對乳房內側造成的特定創傷模式。三點式安全帶可造成沿肩帶經過區域的疼痛、慢性脂肪壞死，通常為一側乳房的上內側象限和對側的下內側象限。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p418_2.jpeg" alt="Fig. 29.28 安全帶損傷乳房攝影"></p>
+<h3 id="fig-2928-seatbelt-injuries-mammograms">Fig. 29.28 Seatbelt Injuries: Mammograms</h3>
+<p>安全帶損傷：乳房攝影。（A、B）另一位患者 CC 和 MLO 體位顯示沿乳房內側多個薄壁油囊腫（箭頭）。另一患者（C、D）CC 和 MLO 體位顯示沿乳房內側鈣化（實線箭頭）和非鈣化（虛線箭頭）油囊腫的類似模式。</p>
+<hr>
+<h3 id="95-術後乳房postoperative-breast">9.5 術後乳房（Postoperative Breast）</h3>
+<h4 id="縮胸術reduction-mammoplasty">縮胸術（Reduction Mammoplasty）</h4>
+<p><img src="/learning_radiology/images/ch29/ch29_p419_1.jpeg" alt="Fig. 29.29 縮胸術前後"></p>
+<h3 id="fig-2929-reduction-mammoplasty-before-and-after">Fig. 29.29 Reduction Mammoplasty, Before and After</h3>
+<p>縮胸術，前後。（A、B）縮胸前的脂肪乳房。（C、D）縮胸後乳房變小，有手術後變化（箭頭）。術後變化和脂肪壞死可在術後乳房攝影中看到，特別是在乳房下半部。</p>
+<h4 id="乳房植入物breast-implants">乳房植入物（Breast Implants）</h4>
+<p><strong>位置</strong>：胸肌後（subpectoral）或胸肌前（subglandular）</p>
+<p><strong>填充物</strong>：生理食鹽水或矽膠</p>
+<p><strong>破裂類型</strong>：</p>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>囊內破裂（Intracapsular）</strong></td>
+          <td>矽膠從植入物外殼漏出但被纖維囊包圍</td>
+      </tr>
+      <tr>
+          <td><strong>囊外破裂（Extracapsular）</strong></td>
+          <td>矽膠漏出纖維囊，進入乳房組織和/或腋淋巴結</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>MRI 是評估矽膠乳房植入物完整性的金標準</strong></p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch29/ch29_p419_2.jpeg" alt="Fig. 29.30 囊內/囊外破裂示意圖"></p>
+<h3 id="fig-2930-intracapsular-and-extracapsular-ruptures-of-breast-implants">Fig. 29.30 Intracapsular and Extracapsular Ruptures of Breast Implants</h3>
+<p>乳房植入物囊內和囊外破裂示意圖。矽膠植入物外殼周圍通常形成纖維囊。（A）囊內破裂時，矽膠從植入物外殼漏出但被囊包圍。囊內破裂的乳房攝影表現可能不明顯。植入物外殼本身可向內塌陷。（B）囊外破裂時，矽膠漏出囊外，進入乳房組織和/或腋窩淋巴結，淋巴結看起來比正常更緻密。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p420_1.jpeg" alt="Fig. 29.31 囊內破裂 MRI"></p>
+<h3 id="fig-2931-intracapsular-breast-implant-rupture-mri">Fig. 29.31 Intracapsular Breast Implant Rupture: MRI</h3>
+<p>囊內乳房植入物破裂：MRI。植入物的矢狀圖像（周圍乳房組織在 MRI 上呈暗色）顯示植入物內的低信號波浪線（箭頭），為游離漂浮的塌陷植入物外殼（envelope）碎片。這被稱為「義大利麵條徵（linguine sign）」。</p>
+<p><img src="/learning_radiology/images/ch29/ch29_p420_2.jpeg" alt="Fig. 29.32 囊外矽膠植入物破裂"></p>
+<h3 id="fig-2932-extracapsular-silicone-implant-rupture">Fig. 29.32 Extracapsular Silicone Implant Rupture</h3>
+<p>囊外矽膠植入物破裂。（A）含植入物的 MLO 體位顯示矽膠乳腺下植入物（箭頭）。（B）特殊植入物位移體位有助於顯示更多乳房組織，本例顯示緻密白色物質（箭頭），表明有游離矽膠。（C）超聲圖像顯示所謂的「暴風雪」表現，來自游離矽膠的強回聲區域，前緣銳利而後緣不清（箭頭）。</p>
+<hr>
+<h2 id="case-quiz-29-解答">Case Quiz 29 解答</h2>
+<p><img src="/learning_radiology/images/ch29/ch29_p419_1.jpeg" alt="Case Quiz 29 解答"></p>
+<h3 id="case-quiz-29-answer">Case Quiz 29 Answer</h3>
+<p>雙側乳房 CC 體位顯示右乳房有 predominantly spiculated, partially circumscribed, dense mass（circle）。所見符合癌症，活檢確認為侵襲性导管细胞癌。侵襲性导管癌約佔所有乳癌的 70-80%。</p>
+<hr>
+<h2 id="take-home-points--重點整理">Take Home Points | 重點整理</h2>
+<ol>
+<li><strong>乳房影像三大工具</strong>：乳房攝影、超聲、MRI</li>
+<li><strong>BI-RADS</strong> 是 ACR 標準化報告系統，幫助描述病灶和引導活檢/追蹤建議</li>
+<li><strong>四大乳房攝影徵象</strong>：腫塊、不對稱（asymmetry）、結構扭曲（architectural distortion）、鈣化（calcifications）</li>
+<li>**侵襲性导管癌（IDC）**是最常見乳癌（70-80%）</li>
+<li>**毛刺狀（spiculated）**邊緣是高惡性風險指標</li>
+<li><strong>含脂肪的腫塊</strong>通常為良性</li>
+<li><strong>超聲</strong>是區分囊性與實性腫塊的首選工具</li>
+<li><strong>MRI</strong> 是最敏感的乳房影像工具，也用於高風險篩檢和植入物評估</li>
+<li><strong>立體定位切片</strong>主要用於乳房攝影可見的鈣化</li>
+<li><strong>Galactocele</strong> 發生在哺乳期/懷孕，典型含脂肪</li>
+<li><strong>乳腺炎</strong>與<strong>炎性乳癌</strong>可表現相似</li>
+<li><strong>安全帶損傷</strong>有特徵性的油囊腫分布模式</li>
+<li><strong>MRI 是評估矽膠植入物的金標準</strong></li>
+<li><strong>植入物破裂</strong>：囊內（矽膠被囊包圍）vs. 囊外（矽膠漏出至周圍組織）</li>
+<li><strong>篩檢建議</strong>：ACR 建議<strong>40 歲起每年一次</strong>乳房攝影</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Mammography</td>
+          <td>乳房攝影</td>
+      </tr>
+      <tr>
+          <td>Screening Mammography</td>
+          <td>篩檢乳房攝影</td>
+      </tr>
+      <tr>
+          <td>Diagnostic Mammography</td>
+          <td>診斷乳房攝影</td>
+      </tr>
+      <tr>
+          <td>Craniocaudal (CC) view</td>
+          <td>頭尾向體位</td>
+      </tr>
+      <tr>
+          <td>Mediolateral Oblique (MLO) view</td>
+          <td>內外斜位</td>
+      </tr>
+      <tr>
+          <td>Breast Density</td>
+          <td>乳房密度</td>
+      </tr>
+      <tr>
+          <td>BI-RADS</td>
+          <td>乳房影像報告與資料系統</td>
+      </tr>
+      <tr>
+          <td>Mass</td>
+          <td>腫塊</td>
+      </tr>
+      <tr>
+          <td>Asymmetry</td>
+          <td>不對稱</td>
+      </tr>
+      <tr>
+          <td>Architectural Distortion</td>
+          <td>結構扭曲</td>
+      </tr>
+      <tr>
+          <td>Calcifications</td>
+          <td>鈣化</td>
+      </tr>
+      <tr>
+          <td>Spiculated Mass</td>
+          <td>毛刺狀腫塊</td>
+      </tr>
+      <tr>
+          <td>Invasive Ductal Carcinoma (IDC)</td>
+          <td>侵襲性导管癌</td>
+      </tr>
+      <tr>
+          <td>Invasive Lobular Carcinoma (ILC)</td>
+          <td>侵襲性小葉癌</td>
+      </tr>
+      <tr>
+          <td>Ductal Carcinoma In Situ (DCIS)</td>
+          <td>導管原位癌</td>
+      </tr>
+      <tr>
+          <td>Ultrasonography (US)</td>
+          <td>超聲檢查</td>
+      </tr>
+      <tr>
+          <td>Cyst</td>
+          <td>囊腫</td>
+      </tr>
+      <tr>
+          <td>Fibroadenoma</td>
+          <td>纖維腺瘤</td>
+      </tr>
+      <tr>
+          <td>Hamartoma</td>
+          <td>錯構瘤</td>
+      </tr>
+      <tr>
+          <td>Galactocele</td>
+          <td>乳腺囊腫</td>
+      </tr>
+      <tr>
+          <td>Breast MRI</td>
+          <td>乳房磁振造影</td>
+      </tr>
+      <tr>
+          <td>Gadolinium</td>
+          <td>含釓對比劑</td>
+      </tr>
+      <tr>
+          <td>Stereotactic Biopsy</td>
+          <td>立體定位切片</td>
+      </tr>
+      <tr>
+          <td>Needle Localization</td>
+          <td>鋼線定位</td>
+      </tr>
+      <tr>
+          <td>Breast Abscess</td>
+          <td>乳房膿瘡</td>
+      </tr>
+      <tr>
+          <td>Mastitis</td>
+          <td>乳腺炎</td>
+      </tr>
+      <tr>
+          <td>Fat Necrosis</td>
+          <td>脂肪壞死</td>
+      </tr>
+      <tr>
+          <td>Oil Cyst</td>
+          <td>油囊腫</td>
+      </tr>
+      <tr>
+          <td>Breast Implant</td>
+          <td>乳房植入物</td>
+      </tr>
+      <tr>
+          <td>Intracapsular Rupture</td>
+          <td>囊內破裂</td>
+      </tr>
+      <tr>
+          <td>Extracapsular Rupture</td>
+          <td>囊外破裂</td>
+      </tr>
+      <tr>
+          <td>Silicone Implant</td>
+          <td>矽膠植入物</td>
+      </tr>
+      <tr>
+          <td>Digital Breast Tomosynthesis (DBT)</td>
+          <td>數位乳房斷層攝影</td>
+      </tr>
+      <tr>
+          <td>BRCA1/BRCA2</td>
+          <td>乳癌基因 1/2</td>
+      </tr>
+      <tr>
+          <td>Nipple Discharge</td>
+          <td>乳頭分泌物</td>
+      </tr>
+      <tr>
+          <td>Reduction Mammoplasty</td>
+          <td>縮胸術</td>
+      </tr>
+      <tr>
+          <td>Triple Negative Breast Cancer</td>
+          <td>三陰性乳癌</td>
+      </tr>
+      <tr>
+          <td>Concordant/Discordant</td>
+          <td>一致性/不一致性</td>
+      </tr>
+      <tr>
+          <td>FNA (Fine Needle Aspiration)</td>
+          <td>細針抽吸</td>
+      </tr>
+      <tr>
+          <td>Core Biopsy</td>
+          <td>核心切片</td>
+      </tr>
+      <tr>
+          <td>Cyst Aspiration</td>
+          <td>囊腫抽吸</td>
+      </tr>
+      <tr>
+          <td>Clip Marker</td>
+          <td>標記夾</td>
+      </tr>
+      <tr>
+          <td>Lateral Mammogram</td>
+          <td>外側乳房攝影體位</td>
+      </tr>
+      <tr>
+          <td>Cleavage View</td>
+          <td>乳溝體位</td>
+      </tr>
+      <tr>
+          <td>Spot Compression</td>
+          <td>局部加壓體位</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH14 腸道阻塞和腸麻痺的辨識 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h2 id="篇章摘要">篇章摘要</h2>
+<p>本章說明如何辨識和分類四種最常見的異常腸道氣體模式及其病因。不論是傳統 X 光片還是 CT 掃描，這些異常腸道氣體模式看起來都相同。CT 在顯示阻塞的位置、程度、原因以及減少腸道活力跡象方面更優越。</p>
+<hr>
+<h2 id="異常腸道氣體模式分類">異常腸道氣體模式分類</h2>
+<h3 id="兩大類">兩大類</h3>
+<ol>
+<li><strong>功能性腸麻痺（Functional Ileus）</strong>：腸道失去推送蠕動波的能力</li>
+<li><strong>機械性阻塞（Mechanical Obstruction）</strong>：有物理性、有機性的阻塞病變</li>
+</ol>
+<h3 id="四個子類">四個子類</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>特點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>局部性腸麻痺（Localized Ileus）</strong></td>
+          <td>又稱 Sentinel loops，僅影響 1-2 環，通常是小腸</td>
+      </tr>
+      <tr>
+          <td><strong>全身性無力性腸麻痺（Generalized Adynamic Ileus）</strong></td>
+          <td>影響大、小腸，通常也影響胃</td>
+      </tr>
+      <tr>
+          <td><strong>小腸阻塞（Small Bowel Obstruction, SBO）</strong></td>
+          <td>小腸機械性阻塞</td>
+      </tr>
+      <tr>
+          <td><strong>大腸阻塞（Large Bowel Obstruction, LBO）</strong></td>
+          <td>大腸機械性阻塞</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="box-141-異常腸道氣體模式">BOX 14.1 異常腸道氣體模式</h2>
+<p><strong>功能性腸麻痺</strong></p>
+<ul>
+<li>局部性腸麻痺（哨兵環）</li>
+<li>全身性無力性腸麻痺</li>
+</ul>
+<p><strong>機械性阻塞</strong></p>
+<ul>
+<li>小腸阻塞（SBO）</li>
+<li>大腸阻塞（LBO）</li>
+</ul>
+<hr>
+<h2 id="腸道定律laws-of-the-gut">腸道定律（LAWS OF THE GUT）</h2>
+<p><strong>重要原則：</strong></p>
+<ul>
+<li>阻塞發生後，蠕動持續（功能性腸麻痺除外），試圖將腸道內容物推送通過腸道</li>
+<li>阻塞點近端的腸環很快充滿吞下的空氣和/或分泌的液體</li>
+<li>這可能在完全性小腸阻塞後數小時內發生</li>
+<li>阻塞點遠端的腸環最終會排空或塌陷</li>
+<li>擴張最明顯的通常是<strong>阻塞點最近端或原始直徑最大的腸環</strong>（通常是大腸的盲腸）</li>
+<li><strong>轉換點（Transition Point）</strong>——腸道口徑從擴張變為塌陷的位置——可能在 CT 上可見</li>
+</ul>
+<p><strong>⚠️ 長期警告：</strong> 長時間阻塞伴有持續升高的腔內壓力可導致血管受損、壞死和穿孔。</p>
+<hr>
+<h2 id="功能性腸麻痺局部性localized-ileus--sentinel-loops">功能性腸麻痺：局部性（Localized Ileus / Sentinel Loops）</h2>
+<h3 id="病生理">病生理</h3>
+<ul>
+<li>局部性腸道刺激最常見於鄰近臟器炎症（如胰臟炎、左上象限；憩室炎、左下象限）</li>
+<li>幾乎總是小腸環受影響，稱為 <strong>sentinel loops</strong></li>
+<li>刺激導致這些腸環失去正常功能、蠕動停止，繼而導致這些腸環擴張</li>
+</ul>
+<h3 id="成因與位置對照">成因與位置對照</h3>
+<table>
+  <thead>
+      <tr>
+          <th>位置</th>
+          <th>可能原因</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>右上象限（RUQ）</td>
+          <td>膽囊炎</td>
+      </tr>
+      <tr>
+          <td>左上象限（LUQ）</td>
+          <td>胰臟炎</td>
+      </tr>
+      <tr>
+          <td>右下象限（RLQ）</td>
+          <td>闌尾炎</td>
+      </tr>
+      <tr>
+          <td>左下象限（LLQ）</td>
+          <td>憩室炎</td>
+      </tr>
+      <tr>
+          <td>中腹部</td>
+          <td>潰瘍或腎/輸尿管結石</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="影像特徵">影像特徵</h3>
+<ul>
+<li>傳統 X 光片：1-2 環持續擴張的小腸</li>
+<li>擴張 = 小腸環持續 &gt;2.5 cm</li>
+<li><strong>持續性</strong>：這些腸環在多個視圖（仰臥、俯臥、Upright）上保持擴張</li>
+<li>Sentinel loops 中常見氣液水平</li>
+<li><strong>直腸或乙狀結腸通常有空氣</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p170_1.jpeg" alt="Sentinel Loops From Pancreatitis"></p>
+<h3 id="fig-141-胰臟炎引起的-sentinel-loops">Fig. 14.1 胰臟炎引起的 Sentinel Loops</h3>
+<p>在仰臥位（A）和俯臥位（B）腹部 X 光片上，左上象限都可見單一持續擴張的小腸環（箭頭），代表哨兵環或局部性腸麻痺。</p>
+<p><img src="/learning_radiology/images/ch14/ch14_p171_1.jpeg" alt="CT of Pancreatitis"></p>
+<h3 id="fig-142-胰臟炎產生局部腸道擴張">Fig. 14.2 胰臟炎產生局部腸道擴張</h3>
+<p>CT 掃描可顯示引起腸道刺激的潛在異常。胰臟發炎、腫大和水腫，胰周脂肪模糊（箭頭）。</p>
+<hr>
+<h2 id="診斷陷阱局部性腸麻痺與早期-sbo-的鑑別">診斷陷阱：局部性腸麻痺與早期 SBO 的鑑別</h2>
+<p>兩者在 X 光片上可能相似（有少量擴張小腸環、結腸有空氣）。CT 掃描應可協助鑑別。</p>
+<hr>
+<h2 id="功能性腸麻痺全身性generalized-adynamic-ileus">功能性腸麻痺：全身性（Generalized Adynamic Ileus）</h2>
+<h3 id="病生理-1">病生理</h3>
+<ul>
+<li>整個腸道無蠕動或蠕動不足</li>
+<li>吞下的空氣擴張，液體填充大、小腸的大多數腸環</li>
+<li>幾乎總是腹部或骨盆<strong>手術後</strong>發生（術中腸道操作）</li>
+</ul>
+<h3 id="成因">成因</h3>
+<table>
+  <thead>
+      <tr>
+          <th>成因</th>
+          <th>備註</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>術後</td>
+          <td>通常為腹部手術</td>
+      </tr>
+      <tr>
+          <td>電解質不平衡</td>
+          <td>特別是糖尿病酮症酸中毒患者</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="影像特徵-1">影像特徵</h3>
+<ul>
+<li><strong>整個腸道</strong>通常充氣且擴張，包括大、小腸，有時胃也擴張</li>
+<li>因為無蠕動，會產生許多長的氣液水平</li>
+<li><strong>直腸或乙狀結腸通常有空氣</strong>（區別於機械性阻塞）</li>
+<li>CT 上<strong>無轉換點</strong></li>
+<li>腸音通常消失或減弱</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p172_1.jpeg" alt="Generalized Adynamic Ileus"></p>
+<h3 id="fig-143-全身性無力性腸麻痺仰臥位a和直立位b">Fig. 14.3 全身性無力性腸麻痺，仰臥位（A）和直立位（B）</h3>
+<p>兩張圖像都有擴張的大腸（實心白箭頭）和小腸（虛線白箭頭和黑箭頭），氣體可見直到並包括直腸（實心黑箭頭）。</p>
+<hr>
+<h2 id="機械性阻塞小腸small-bowel-obstruction-sbo">機械性阻塞：小腸（Small Bowel Obstruction, SBO）</h2>
+<h3 id="病生理-2">病生理</h3>
+<ul>
+<li>病變（小腸內或外）阻塞腸腔</li>
+<li>若阻塞完全，通常<strong>直腸和乙狀結腸沒有空氣</strong></li>
+<li>阻塞點近端腸道因持續吞下的空氣和腸液而擴張</li>
+<li>蠕動持續並可能增強以克服阻塞</li>
+<li>可能導致高調腸音</li>
+</ul>
+<h3 id="成因-1">成因</h3>
+<table>
+  <thead>
+      <tr>
+          <th>成因</th>
+          <th>備註</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>術後粘連</strong></td>
+          <td>SBO 最常見原因；常見於闌尾切除術、大腸手術、骨盆手術後</td>
+      </tr>
+      <tr>
+          <td>惡性腫瘤</td>
+          <td>小腸原發性腫瘤罕見；胃癌、結腸癌、卵巢癌可侵犯</td>
+      </tr>
+      <tr>
+          <td>疝氣</td>
+          <td>腹股溝疝可能可見</td>
+      </tr>
+      <tr>
+          <td>膽石性腸阻塞</td>
+          <td>可能可見膽道系統中的空氣</td>
+      </tr>
+      <tr>
+          <td>腸套疊</td>
+          <td>迴結腸型最常見</td>
+      </tr>
+      <tr>
+          <td>發炎性腸道疾病</td>
+          <td>克隆氏症（通常在末段迴腸）</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch14/ch14_p173_1.jpeg" alt="SBO From Inguinal Hernia"></p>
+<h3 id="fig-144-腹股溝疝引起的-sbo">Fig. 14.4 腹股溝疝引起的 SBO</h3>
+<p>(A) CT scout film 可見因左腹股溝疝（圓圈）引起的擴張小腸環（箭頭）。腸道不應該出現在陰囊中。
+(B) 冠狀重組 CT 顯示因腹股溝疝（白圓圈）含另一擴張小腸環（虛線箭頭）導致的多個液體充盈和擴張小腸環（實心箭頭）。</p>
+<hr>
+<h3 id="影像特徵-2">影像特徵</h3>
+<p><strong>傳統 X 光片：</strong></p>
+<ul>
+<li>多個擴張小腸環（&gt;2.5 cm）在阻塞點近端</li>
+<li>小腸環可能堆疊在一起，形成<strong>階梯狀外觀（step-ladder appearance）</strong>，通常從左上象限開始，向右下象限進展</li>
+<li><strong>⚠️ 關鍵</strong>：小腸與塌陷的大腸不成比例地擴張</li>
+<li>Upright 或 decubitus X 光片通常有許多氣液水平</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p174_1.jpeg" alt="Step-Ladder Appearance"></p>
+<h3 id="fig-145-阻塞小腸的階梯狀外觀">Fig. 14.5 阻塞小腸的階梯狀外觀</h3>
+<p>Upright 腹部 X 光片可見 fluid-filled 和擴張小腸環排列成階梯狀配置（箭頭）。這是由於擴張小腸環從左上象限的空腸到右下象限的迴腸的位置排列。</p>
+<p><img src="/learning_radiology/images/ch14/ch14_p174_1.jpeg" alt="Mechanical SBO"></p>
+<h3 id="fig-146-機械性小腸阻塞">Fig. 14.6 機械性小腸阻塞</h3>
+<p>有多個擴張的小腸環（白箭頭），直腸乙狀結腸沒有氣體（黑箭頭），符合機械性小腸阻塞。阻塞是由粘連引起。</p>
+<p><strong>CT 特徵：</strong></p>
+<ul>
+<li>擴張小腸環（&gt;2.5 cm）充滿液體，在阻塞點近端</li>
+<li><strong>轉換點識別</strong>：腸道口徑從擴張變為正常的點，指示阻塞部位</li>
+<li>轉換點沒有團塊或其他阻塞原因 → 幾乎肯定是粘連</li>
+<li>塌陷的小腸和/或大腸在阻塞點遠端</li>
+<li><strong>小腸糞便徵（Small Bowel Feces Sign）</strong>：阻塞點近端腸道碎屑和液體積累，呈現類似糞便外觀</li>
+<li><strong>閉環性阻塞（Closed-Loop Obstruction）</strong>：同一腸環兩點在同一位點受阻，形成 U 或 C 形結構，絞窄風險高</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p176_1.jpeg" alt="SBO CT"></p>
+<h3 id="fig-1410-小腸阻塞iv-對比-ct">Fig. 14.10 小腸阻塞，IV 對比 CT</h3>
+<p>有多個擴張 fluid-filled 小腸環（S），大腸塌陷（虛線箭頭），表示小腸阻塞。</p>
+<p><img src="/learning_radiology/images/ch14/ch14_p176_1.jpeg" alt="Small Bowel Feces Sign"></p>
+<h3 id="fig-1411-小腸糞便徵">Fig. 14.11 小腸糞便徵</h3>
+<p>擴張小腸環中有空氣混合碎屑和舊口服對比劑（實心箭頭）。近端有 fluid-filled 擴張小腸環（虛線箭頭）。</p>
+<p><img src="/learning_radiology/images/ch14/ch14_p176_1.jpeg" alt="Closed-Loop Obstruction"></p>
+<h3 id="fig-1412-閉環性阻塞下腹部-ct">Fig. 14.12 閉環性阻塞，下腹部 CT</h3>
+<p>一小腸環（CL）在同一粘連點（實心箭頭）受阻兩次，形成閉環。口服對比劑未進入閉環，但出現在更近端的擴張小腸環中（虛線箭頭）。</p>
+<p><strong>腸道壞死（Strangulation）：</strong></p>
+<ul>
+<li>血管受損可通過腸道壁環形增厚辨識</li>
+<li>通常伴隨靜脈注射對比劑後腸道壁正常顯影減少或缺失</li>
+<li>可能伴隨腸繫膜水腫和腹水</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p177_1.jpeg" alt="Bowel Necrosis"></p>
+<h3 id="fig-1413-腸道壞死對比增強-ct">Fig. 14.13 腸道壞死，對比增強 CT</h3>
+<p>擴張小腸環在冠狀重組上顯示壁微弱但正常顯影（箭頭），而更遠端的擴張小腸環無壁顯影（圓圈）。腸道壁正常應隨 IV 對比顯影。缺乏顯影是遠端腸環血管受損和腸道壞死的跡象。</p>
+<hr>
+<h2 id="機械性阻塞大腸large-bowel-obstruction-lbo">機械性阻塞：大腸（Large Bowel Obstruction, LBO）</h2>
+<h3 id="病生理-3">病生理</h3>
+<ul>
+<li>病變（結腸內或外）導致腸腔阻塞</li>
+<li>隨著時間，從阻塞點向後，結腸擴張，<strong>盲腸通常達到最大直徑</strong></li>
+<li>大腸正常功能是重吸收水分，因此阻塞結腸中<strong>通常沒有或很少氣液水平</strong></li>
+<li>隨著時間，持續蠕動將阻塞點遠端的結腸排空</li>
+<li><strong>直腸通常很少或沒有空氣</strong></li>
+</ul>
+<h3 id="成因-2">成因</h3>
+<table>
+  <thead>
+      <tr>
+          <th>成因</th>
+          <th>備註</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>腫瘤（癌）</strong></td>
+          <td>LBO 最常見原因；左結腸更常阻塞</td>
+      </tr>
+      <tr>
+          <td>疝氣</td>
+          <td>可能可見氣體在閉孔上方</td>
+      </tr>
+      <tr>
+          <td>扭轉（Volvulus）</td>
+          <td>乙狀結腸（更常見）或盲腸可繞其軸扭轉</td>
+      </tr>
+      <tr>
+          <td>憩室炎</td>
+          <td>結腸阻塞的罕見原因</td>
+      </tr>
+      <tr>
+          <td>腸套疊</td>
+          <td>通常因腫瘤作為 lead point</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="影像特徵-3">影像特徵</h3>
+<ul>
+<li>結腸擴張至阻塞點</li>
+<li>盲腸通常是擴張最明顯的部分</li>
+<li><strong>⚠️ 當盲腸直徑超過 12-15 cm，有破裂危險</strong></li>
+<li>小腸<strong>不擴張</strong>（除非迴盲瓣變得無功能）</li>
+<li>直腸通常沒有或很少空氣</li>
+<li>大腸功能是重吸收水分，因此<strong>通常沒有氣液水平</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p178_1.jpeg" alt="Mechanical LBO"></p>
+<h3 id="fig-1414-機械性大腸阻塞">Fig. 14.14 機械性大腸阻塞</h3>
+<p>整個結腸擴張（虛線白箭頭）直到遠端降結腸的切斷點（實心白箭頭），這是此患者阻塞性結腸癌的位置。一些氣體通過無功能的迴盲瓣向後通過，勾勒出擴張的迴腸（實心黑箭頭）。</p>
+<p><strong>診斷陷阱：</strong></p>
+<ul>
+<li>若結腸內壓力升高到使迴盲瓣打開（稱為無功能瓣），LBO 可能類似 SBO</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p178_1.jpeg" alt="LBO Masquerading as SBO"></p>
+<h3 id="fig-1415-模擬小腸阻塞的大腸阻塞">Fig. 14.15 模擬小腸阻塞的大腸阻塞</h3>
+<p>此患者實際有來自中段降結腸癌的機械性大腸阻塞。結腸中的壓力足以打開迴盲瓣，讓結腸中的大部分氣體向後進入小腸。升結腸和降結腸擴張且仍有空氣（虛線箭頭），這是實際為遠端大腸阻塞的線索。</p>
+<hr>
+<h2 id="結腸扭轉volvulus-of-the-colon">結腸扭轉（Volvulus of the Colon）</h2>
+<h3 id="概述">概述</h3>
+<ul>
+<li>乙狀結腸扭轉比盲腸扭轉更常見，傾向於發生在老年男性</li>
+<li>扭轉的乙狀結腸可能變得巨大，呈<strong>咖啡豆形（coffee-bean）</strong></li>
+<li>扭轉的盲腸通常移到左上方，形成一條指向右下到左上的線</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p179_1.jpeg" alt="Sigmoid Volvulus"></p>
+<h3 id="fig-1417-乙狀結腸扭轉仰臥腹部">Fig. 14.17 乙狀結腸扭轉，仰臥腹部</h3>
+<p>有巨大擴張的乙狀結腸（實心箭頭），在骨盆某處扭轉自身。擴張的乙狀結腸呈咖啡豆形（橢圓）。</p>
+<hr>
+<h2 id="box-142-扭轉大腸阻塞的一種原因">BOX 14.2 扭轉：大腸阻塞的一種原因</h2>
+<ul>
+<li>盲腸或乙狀結腸可繞其腸繫膜扭轉，產生稱為扭轉的機械性阻塞</li>
+<li><strong>乙狀結腸扭轉更常見</strong>，傾向於發生在老年男性</li>
+<li>扭轉的乙狀結腸可呈現巨大尺寸，形成從左下指向右上的線</li>
+<li>擴張的乙狀結腸呈咖啡豆形</li>
+<li><strong>盲腸扭轉</strong>：通常移到左上方</li>
+<li>內視鏡減壓是乙狀結腸扭轉的通常治療方法</li>
+</ul>
+<hr>
+<h2 id="結腸假性阻塞ogilvie-症候群">結腸假性阻塞（Ogilvie 症候群）</h2>
+<ul>
+<li>一種不常見的疾病，通常發生在老年、已住院或長期臥床患者</li>
+<li>特徵為急性、有時巨大的右結腸或整個結腸擴張，類似大腸阻塞</li>
+<li><strong>與機械性阻塞不同</strong>：CT 上無阻塞性病變</li>
+<li><strong>與全身性無力性腸麻痺不同</strong>：腹脹更明顯，腸音可能正常或過強（約一半患者）</li>
+<li>可能導致穿孔和腹膜炎，整體死亡率高</li>
+</ul>
+<p><img src="/learning_radiology/images/ch14/ch14_p179_1.jpeg" alt="Ogilvie Syndrome"></p>
+<h3 id="fig-1418-ogilvie-症候群">Fig. 14.18 Ogilvie 症候群</h3>
+<p>此症候群最常發生在已嚴重疾病的老年和臥床患者，導致整個結腸，特別是右結腸和盲腸的急性巨大擴張，無機械性阻塞。可導致穿孔和腹膜炎，整體死亡率高。</p>
+<hr>
+<h2 id="table-141-異常氣體模式總結">TABLE 14.1 異常氣體模式總結</h2>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>直腸/乙狀結腸有空氣</th>
+          <th>小腸有空氣</th>
+          <th>大腸有空氣</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>正常</strong></td>
+          <td>是</td>
+          <td>是，1-2 環</td>
+          <td>直腸和/或乙狀結腸</td>
+      </tr>
+      <tr>
+          <td><strong>局部性腸麻痺</strong></td>
+          <td>是</td>
+          <td>2-3 環擴張</td>
+          <td>直腸和/或乙狀結腸</td>
+      </tr>
+      <tr>
+          <td><strong>全身性腸麻痺</strong></td>
+          <td>是</td>
+          <td>多個擴張環</td>
+          <td>是，擴張</td>
+      </tr>
+      <tr>
+          <td><strong>小腸阻塞</strong></td>
+          <td><strong>否</strong></td>
+          <td>多個擴張環</td>
+          <td>否</td>
+      </tr>
+      <tr>
+          <td><strong>大腸阻塞</strong></td>
+          <td><strong>否</strong></td>
+          <td>無（除非迴盲瓣無功能）</td>
+          <td>是，擴張</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="take-home-points">TAKE HOME POINTS</h2>
+<ol>
+<li>
+<p>異常腸道氣體模式可分為兩大類：<strong>功能性腸麻痺</strong>和<strong>機械性阻塞</strong></p>
+</li>
+<li>
+<p>功能性腸麻痺有兩種：局部性（哨兵環）和全身性無力性。機械性阻塞有兩種：小腸阻塞（SBO）和大腸阻塞（LBO）</p>
+</li>
+<li>
+<p>機械性阻塞中，腸道以可預測的方式反應：阻塞點近端腸環擴張、蠕動試圖推送內容物通過、阻塞點遠端腸環最終被排空</p>
+</li>
+<li>
+<p>局部性腸麻痺的關鍵發現：<strong>2-3 環擴張小腸（哨兵環）</strong>、直腸乙狀結腸有空氣、潛在刺激性過程</p>
+</li>
+<li>
+<p>哨兵環的一些成因：胰臟炎（LUQ）、膽囊炎（RUQ）、憩室炎（LLQ）、闌尾炎（RLQ）</p>
+</li>
+<li>
+<p>全身性無力性腸麻痺的關鍵發現：大小腸擴張、直腸乙狀結腸有空氣、長氣液水平。術後患者會發生全身性無力性腸麻痺</p>
+</li>
+<li>
+<p>機械性 SBO 的關鍵影像發現：<strong>不成比例地擴張 fluid-filled 小腸環，直腸乙狀結腸很少或沒有氣體</strong>。CT 是識別阻塞原因和位置的最佳工具</p>
+</li>
+<li>
+<p>SBO 最常見原因是<strong>粘連</strong>；其他包括疝氣、腸套疊、膽石性腸阻塞、惡性腫瘤、發炎性腸道疾病</p>
+</li>
+<li>
+<p><strong>閉環性阻塞</strong>：同一腸環兩點在同一位點受阻。小腸閉環性阻塞絞窄風險高；大腸閉環性阻塞稱為扭轉</p>
+</li>
+<li>
+<p>機械性 LBO 的關鍵發現：結腸擴張至阻塞點、直腸沒有氣體、小腸不擴張（只要迴盲瓣仍有功能）</p>
+</li>
+<li>
+<p>機械性 LBO 的原因包括：<strong>惡性腫瘤、疝氣、憩室炎、腸套疊</strong></p>
+</li>
+<li>
+<p>Ogilvie 症候群特徵為整個結腸急性且常為巨大的擴張，類似大腸阻塞但無明顯阻塞點</p>
+</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Functional Ileus</td>
+          <td>功能性腸麻痺</td>
+      </tr>
+      <tr>
+          <td>Mechanical Obstruction</td>
+          <td>機械性阻塞</td>
+      </tr>
+      <tr>
+          <td>Localized Ileus</td>
+          <td>局部性腸麻痺</td>
+      </tr>
+      <tr>
+          <td>Sentinel Loop</td>
+          <td>哨兵環</td>
+      </tr>
+      <tr>
+          <td>Generalized Adynamic Ileus</td>
+          <td>全身性無力性腸麻痺</td>
+      </tr>
+      <tr>
+          <td>Small Bowel Obstruction (SBO)</td>
+          <td>小腸阻塞</td>
+      </tr>
+      <tr>
+          <td>Large Bowel Obstruction (LBO)</td>
+          <td>大腸阻塞</td>
+      </tr>
+      <tr>
+          <td>Transition Point</td>
+          <td>轉換點</td>
+      </tr>
+      <tr>
+          <td>Closed-Loop Obstruction</td>
+          <td>閉環性阻塞</td>
+      </tr>
+      <tr>
+          <td>Strangulation</td>
+          <td>絞窄/腸道壞死</td>
+      </tr>
+      <tr>
+          <td>Volvulus</td>
+          <td>扭轉</td>
+      </tr>
+      <tr>
+          <td>Small Bowel Feces Sign</td>
+          <td>小腸糞便徵</td>
+      </tr>
+      <tr>
+          <td>Step-Ladder Appearance</td>
+          <td>階梯狀外觀</td>
+      </tr>
+      <tr>
+          <td>Adhesions</td>
+          <td>粘連</td>
+      </tr>
+      <tr>
+          <td>Hernia</td>
+          <td>疝氣</td>
+      </tr>
+      <tr>
+          <td>Intussusception</td>
+          <td>腸套疊</td>
+      </tr>
+      <tr>
+          <td>Ogilvie Syndrome</td>
+          <td>Ogilvie 症候群（急性結腸假性阻塞）</td>
+      </tr>
+      <tr>
+          <td>Cecum</td>
+          <td>盲腸</td>
+      </tr>
+      <tr>
+          <td>Ileocecal Valve</td>
+          <td>迴盲瓣</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="case-quiz-14">Case Quiz 14</h2>
+<p><strong>問題：</strong> 這是一位 57 歲、持續數小時腹部絞痛患者的仰臥腹部 X 光片。這種外觀提示什麼診斷？</p>
+<p><strong>答案：</strong> 有多個擴張的小腸環（實心箭頭），胃（S）也擴張。直腸沒有腸道氣體（虛線箭頭）。這些發現的組合提示<strong>機械性阻塞</strong>，位於中遠端小腸。阻塞是由先前的粘連引起。</p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

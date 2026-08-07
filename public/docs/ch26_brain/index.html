@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH26 辨識腦腫瘤與創傷性損傷 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch26-辨識腦腫瘤與創傷性損傷">CH26 辨識腦腫瘤與創傷性損傷</h1>
+<p><strong>Recognizing Brain Tumors and Traumatic Injuries</strong></p>
+<hr>
+<h2 id="-章節摘要">📖 章節摘要</h2>
+<p>神經影像學的進步對神經疾病的診斷和治療帶來了顯著影響。本章涵蓋頭部創傷（包括顱骨骨折、顱內出血、瀰漫性軸索損傷）以及常見腦腫瘤（神經膠質瘤、轉移性腫瘤、腦膜瘤、前庭神經鞘瘤）和脫髓鞘疾病（多發性硬化症）。</p>
+<hr>
+<h2 id="-ct-vs-mri腦部首選檢查">🔬 CT vs MRI：腦部首選檢查</h2>
+<table>
+  <thead>
+      <tr>
+          <th>疾病</th>
+          <th>首選檢查</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>急性中風</td>
+          <td>擴散加權影像（DWI）；非對比 CT 可區分出血與缺血性中風</td>
+      </tr>
+      <tr>
+          <td>急性嚴重頭痛</td>
+          <td>非對比 CT（檢測蛛網膜下腔出血）</td>
+      </tr>
+      <tr>
+          <td>慢性頭痛（新特徵）</td>
+          <td>MRI（有/無對比）</td>
+      </tr>
+      <tr>
+          <td>癲癇</td>
+          <td>MRI（有/無對比）</td>
+      </tr>
+      <tr>
+          <td>頭部創傷</td>
+          <td><strong>非對比 CT</strong>（立即可用，是首選）</td>
+      </tr>
+      <tr>
+          <td>顱內腫塊</td>
+          <td>MRI（有/無對比）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-頭部創傷head-trauma">🧠 頭部創傷（Head Trauma）</h2>
+<ul>
+<li>在美國，<strong>摩托車事故</strong>佔近一半的創傷性腦損傷</li>
+<li><strong>非對比 CT 是急性頭部創傷的首選檢查</strong></li>
+<li>初期 CT 評估重點：(1) <strong>Mass effect（佔位效應）</strong> (2) <strong>Blood（血液）</strong></li>
+</ul>
+<hr>
+<h2 id="-顱骨骨折skull-fractures">💀 顱骨骨折（Skull Fractures）</h2>
+<h3 id="線性顱骨骨折linear-skull-fractures">線性顱骨骨折（Linear Skull Fractures）</h3>
+<ul>
+<li>最常見</li>
+<li>主要重要性在於可能同時發生的顱內異常（如：硬膜外血腫）</li>
+</ul>
+<h3 id="凹陷性顱骨骨折depressed-skull-fractures">凹陷性顱骨骨折（Depressed Skull Fractures）</h3>
+<ul>
+<li>更可能伴隨潛在腦損傷</li>
+<li>可能需要手術抬起凹陷碎片</li>
+</ul>
+<h3 id="顱底骨折basilar-skull-fractures">顱底骨折（Basilar Skull Fractures）</h3>
+<ul>
+<li><strong>最嚴重</strong></li>
+<li>可伴隨<strong>腦脊髓液漏（CSF leak）</strong>——鼻漏或耳漏</li>
+<li>可見<strong>創傷性氣顱（pneumocephalus）<strong>或</strong>乳突氣房積液</strong></li>
+</ul>
+<hr>
+<h2 id="-面部骨折facial-fractures">🫁 面部骨折（Facial Fractures）</h2>
+<ul>
+<li><strong>CT 是評估面部骨折的首選檢查</strong></li>
+<li>多排掃描器可重建矢狀面和冠狀面圖像</li>
+</ul>
+<h3 id="blow-out-fracture眼眶爆裂骨折">Blow-out Fracture（眼眶爆裂骨折）</h3>
+<ul>
+<li>直接撞擊眼眶造成（如球撞擊眼睛）</li>
+<li><strong>眼眶氣腫</strong>：眼眶中有空氣</li>
+<li><strong>眼眶底或內壁骨折</strong>：骨頭碎片或軟組織陷入上頜竇</li>
+</ul>
+<h3 id="tripod-fracture">Tripod Fracture</h3>
+<ul>
+<li>由臉頰正面鈍力造成</li>
+<li>涉及：顴額縫分離 + 眼眶底骨折 + 同側上頜竇外壁骨折</li>
+</ul>
+<hr>
+<h2 id="-顱內出血intracranial-hemorrhage">🩸 顱內出血（Intracranial Hemorrhage）</h2>
+<h3 id="四種顱內出血類型">四種顱內出血類型：</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>位置</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Epidural hematoma</td>
+          <td>硬膜外</td>
+      </tr>
+      <tr>
+          <td>Subdural hematoma</td>
+          <td>硬膜下</td>
+      </tr>
+      <tr>
+          <td>Intracerebral hemorrhage</td>
+          <td>腦實質內</td>
+      </tr>
+      <tr>
+          <td>Subarachnoid hemorrhage</td>
+          <td>蛛網膜下腔</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="epidural-hematoma硬膜外血腫">Epidural Hematoma（硬膜外血腫）</h3>
+<ul>
+<li>出血進入<strong>硬膜與顱骨內板之間</strong>的潛在空間</li>
+<li>大多數由<strong>中腦膜动脉或靜脈</strong>受傷造成</li>
+<li>約 <strong>95%</strong> 有相關顱骨骨折（通常在顳骨）</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>辨識要點</strong>：</p>
+<ul>
+<li>呈現為<strong>高密度、軸外、雙凸形、豆狀</strong>的密度</li>
+<li>最常見於<strong>顳顱區</strong></li>
+<li><strong>無法跨越顱縫</strong>（硬膜正常融合於顱縫處）</li>
+<li>可以跨越小腦幕</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p348_1.jpeg" alt="Epidural Hematoma"></p>
+<h4 id="fig-269-epidural-hematoma">Fig. 26.9 Epidural Hematoma</h4>
+<hr>
+<h3 id="subdural-hematoma-sdh硬膜下血腫">Subdural Hematoma, SDH（硬膜下血腫）</h3>
+<ul>
+<li>比 Epidural hematoma <strong>更常見</strong></li>
+<li>通常<strong>不伴隨顱骨骨折</strong></li>
+<li>通常由**穿越靜脈（bridging veins）**受損造成</li>
+<li>出血進入<strong>硬膜與蛛網膜之間</strong>的潛在空間</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>急性硬膜下血腫</strong>：</p>
+<ul>
+<li>常預示更嚴重的腦實質損傷和顱內壓增高</li>
+<li>CT 表現為<strong>新月形、高衰減值</strong>的腦外條帶</li>
+<li><strong>可跨越顱縫</strong>，進入縱裂</li>
+<li><strong>凹向腦部</strong>（Epidural 為凸向）</li>
+</ul>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>亞急性 / 等衰減值血腫</strong>：</p>
+<ul>
+<li>可與正常腦組織等密度</li>
+<li>可表現為<strong>同側腦溝消失或移位</strong></li>
+</ul>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>慢性硬膜下血腫</strong>：</p>
+<ul>
+<li>受傷後 <strong>3 週以上</strong></li>
+<li>通常比正常腦組織<strong>低密度</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p349_1.jpeg" alt="Acute, Isodense, and Chronic Subdural Hematomas"></p>
+<h4 id="fig-2610-acute-isodense-and-chronic-subdural-hematomas">Fig. 26.10 Acute, Isodense, and Chronic Subdural Hematomas</h4>
+<hr>
+<h3 id="intracerebral-hematoma腦內血腫">Intracerebral Hematoma（腦內血腫）</h3>
+<ul>
+<li>可由創傷、動脈瘤破裂、高血壓、血管炎等造成</li>
+<li><strong>Coup injury</strong>：撞擊點的損傷</li>
+<li><strong>Contrecoup injury</strong>：對側的損傷（由加速/減速造成）</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>CT 表現</strong>：</p>
+<ul>
+<li>多發性小高衰減區域（代表<strong>出血性挫傷</strong>）</li>
+<li>周圍可能有低衰減環（代表水腫）</li>
+<li>可能可見<strong>腦室內血液</strong></li>
+<li>常有<strong>佔位效應</strong>——可能導致<strong>腦疝脫（herniation）</strong></li>
+</ul>
+</blockquote>
+<hr>
+<h3 id="腦疝脫類型types-of-brain-herniation">腦疝脫類型（Types of Brain Herniation）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Subfalcine herniation（鐮下疝脫）</strong></td>
+          <td>大腦鐮下方的腦組織移位，最常見</td>
+      </tr>
+      <tr>
+          <td><strong>Transtentorial herniation（小腦幕裂孔疝脫）</strong></td>
+          <td>顳葉內側（鉤迴）向下通過小腦幕裂孔</td>
+      </tr>
+      <tr>
+          <td><strong>Tonsillar herniation（扁桃體疝脫）</strong></td>
+          <td>幕下腦組織向下通過枕骨大孔</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch26/ch26_p351_1.jpeg" alt="Brain Herniations"></p>
+<h4 id="fig-2613-brain-herniations">Fig. 26.13 Brain Herniations</h4>
+<hr>
+<h2 id="-瀰漫性軸索損傷diffuse-axonal-injury-dai">🧠 瀰漫性軸索損傷（Diffuse Axonal Injury, DAI）</h2>
+<ul>
+<li><strong>頭部創傷後長期昏迷的主要原因</strong>，預後最差</li>
+<li>由<strong>加速/減速力</strong>造成</li>
+<li>**胼胝體（Corpus callosum）**最常受影響</li>
+<li><strong>MRI 是識別 DAI 的首選檢查</strong></li>
+<li>CT 初期掃描可能正常或低估損傷程度</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>MRI 表現</strong>：</p>
+<ul>
+<li>T1 加權圖像上小的瘀點狀出血可能為<strong>高信號</strong></li>
+<li>T2 加權圖像上在顳葉或頂葉頸髓交界處或胼胝體有多發<strong>高信號區域</strong></li>
+<li><strong>Gradient susceptibility MRI</strong> 序列最敏感，可見為<strong>點狀暗區</strong></li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="-顱內壓增高increased-intracranial-pressure">💆 顱內壓增高（Increased Intracranial Pressure）</h2>
+<h3 id="兩大原因">兩大原因：</h3>
+<ol>
+<li><strong>腦水腫（Cerebral edema）</strong>——腦體積增加</li>
+<li><strong>水腦症（Hydrocephalus）</strong>——腦室變大</li>
+</ol>
+<h3 id="腦水腫兩種類型">腦水腫兩種類型：</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>原因</th>
+          <th>受影響區域</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>血管源性水腫（Vasogenic edema）</strong></td>
+          <td>血腦屏障通透性異常</td>
+          <td>主要影響<strong>白質</strong></td>
+      </tr>
+      <tr>
+          <td><strong>細胞毒性水腫（Cytotoxic edema）</strong></td>
+          <td>細胞死亡</td>
+          <td>影響<strong>灰質和白質</strong></td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>辨識要點</strong>：</p>
+<ul>
+<li>細胞毒性水腫時<strong>灰白質界線消失</strong></li>
+<li>血管源性水腫時灰白質界線<strong>保留</strong></li>
+<li>可見<strong>腦溝消失（sulci effacement）</strong></li>
+<li>腦室可能受壓迫</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="-中風stroke">🫣 中風（Stroke）</h2>
+<ul>
+<li><strong>Stroke</strong>：當某區域腦部血液供應喪失或受損時發生的急性神經功能喪失</li>
+<li>大多數中風是<strong>栓塞性</strong>（embolic）</li>
+<li>CT 對急性出血敏感；MRI（DWI）在早期更敏感</li>
+</ul>
+<h3 id="缺血性-vs-出血性中風">缺血性 vs 出血性中風</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>頻率</th>
+          <th>預後</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>缺血性（Ischemic）</strong></td>
+          <td><strong>更常見</strong></td>
+          <td>較好</td>
+      </tr>
+      <tr>
+          <td><strong>出血性（Hemorrhagic）</strong></td>
+          <td>較少見</td>
+          <td>較差</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>治療窗口</strong>：</p>
+<ul>
+<li>靜脈注射 <strong>rt-PA</strong>：症狀發作後 <strong>4 小時內</strong></li>
+<li>機械取栓術：<strong>24 小時內</strong>（不一定所有患者都適合）</li>
+</ul>
+</blockquote>
+<h3 id="table-266-主要血管分布區域">Table 26.6 主要血管分布區域</h3>
+<table>
+  <thead>
+      <tr>
+          <th>循環</th>
+          <th>受影響結構</th>
+          <th>症狀</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>大腦前动脉（ACA）</strong></td>
+          <td>額葉、頂葉內側面、胼胝體</td>
+          <td>腿部無力為主、精神改變</td>
+      </tr>
+      <tr>
+          <td><strong>大腦中动脉（MCA）</strong></td>
+          <td>大腦凸面、基底神經節、內囊</td>
+          <td>對側偏癱/感覺障礙、同向偏盲、語言障礙</td>
+      </tr>
+      <tr>
+          <td><strong>大腦後动脉（PCA）</strong></td>
+          <td>中腦、丘腦、枕葉</td>
+          <td>視覺障礙、偏盲</td>
+      </tr>
+      <tr>
+          <td><strong>椎基底循環</strong></td>
+          <td>延髓、小腦、橋腦、中腦</td>
+          <td>交叉症狀（同側顱神經 + 對側運動障礙）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-出血性中風hemorrhagic-stroke">🩸 出血性中風（Hemorrhagic Stroke）</h2>
+<ul>
+<li>約 <strong>15%</strong> 的中風是出血性</li>
+<li>大多數病例有<strong>先前行高血壓</strong></li>
+<li>約 <strong>60%</strong> 的高血壓性出血發生在<strong>基底神經節</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>CT 表現</strong>：</p>
+<ul>
+<li>新鮮出血在非對比 CT 上為<strong>高密度</strong>（因為蛋白質）</li>
+<li>血塊在約 <strong>3 天</strong>時因脫水變得更密</li>
+<li><strong>3 天後</strong>密度降低，數週後消失</li>
+<li>約 <strong>2 個月後</strong>，可能只留下一個小的低密度區</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="-囊狀破裂顱內動脈瘤ruptured-aneurysms">🫧 囊狀破裂顱內動脈瘤（Ruptured Aneurysms）</h2>
+<ul>
+<li><strong>最常見的 CNS 囊狀（漿果狀）顱內動脈瘤</strong></li>
+<li>由於 Willis 環分叉處動脉壁的先天性薄弱造成</li>
+<li>典型病史：<strong>「我這輩子最嚴重的頭痛」</strong></li>
+<li>破裂時，血液通常進入<strong>蛛網膜下腔</strong></li>
+</ul>
+<h3 id="蛛網膜下腔出血subarachnoid-hemorrhage">蛛網膜下腔出血（Subarachnoid Hemorrhage）</h3>
+<blockquote>
+<p>⚠️ <strong>CT 表現</strong>：</p>
+<ul>
+<li>急性血液在高密度圖像上可在<strong>腦溝和基底池</strong>可見</li>
+<li>可能是<strong>大腦鐮高密度、變寬、邊緣不規則</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p358_1.jpeg" alt="Subarachnoid Hemorrhage, Unenhanced CT Scans"></p>
+<h4 id="fig-2622-subarachnoid-hemorrhage-unenhanced-ct-scans">Fig. 26.22 Subarachnoid Hemorrhage, Unenhanced CT Scans</h4>
+<hr>
+<h2 id="-水腦症hydrocephalus">🧠 水腦症（Hydrocephalus）</h2>
+<ul>
+<li>定義：腦室系統在 CSF 容量增加的基礎上的擴張</li>
+</ul>
+<h3 id="兩大類型">兩大類型：</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>原因</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>交通性（Communicating）</strong></td>
+          <td>CSF 吸收不良（常在蛛網膜顆粒處）</td>
+      </tr>
+      <tr>
+          <td><strong>非交通性/阻塞性（Noncommunicating / Obstructive）</strong></td>
+          <td>CSF 流出受阻</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>第四腦室</strong>：在交通性水腦症中<strong>擴張</strong>；在非交通性水腦症中<strong>正常大小</strong></p>
+</blockquote>
+<h3 id="normal-pressure-hydrocephalusnph常壓性水腦症">Normal-Pressure Hydrocephalus（NPH，常壓性水腦症）</h3>
+<ul>
+<li><strong>典型三聯徵</strong>：步態異常、癡呆、尿失禁</li>
+<li>年齡通常在 <strong>60-70 歲</strong></li>
+<li>通常可用**腦室-腹膜分流術（VP shunt）**治療</li>
+</ul>
+<hr>
+<h2 id="-大腦萎縮cerebral-atrophy">🧠 大腦萎縮（Cerebral Atrophy）</h2>
+<ul>
+<li>與癡呆相關（阿茲海默症是最常見之一）</li>
+<li><strong>灰質和白質都喪失</strong></li>
+<li>與水腦症的區別：
+<ul>
+<li>水腦症：<strong>腦室和腦溝按比例擴張</strong></li>
+<li>萎縮：<strong>腦室和腦溝同時擴張</strong>（CSF 動力學正常）</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="-腦腫瘤">🦠 腦腫瘤</h2>
+<h3 id="神經膠質瘤gliomas">神經膠質瘤（Gliomas）</h3>
+<ul>
+<li><strong>成人最常見的原發性幕上軸內腫塊</strong></li>
+<li><strong>膠質母細胞瘤（Glioblastoma multiforme）</strong>：佔膠質瘤的 <strong>50% 以上</strong>，預後最差</li>
+<li>好發於<strong>額葉和顳葉</strong>，65-75 歲男性</li>
+<li>常有<strong>壞死</strong>、可跨胼胝體生長（butterfly glioma）、強化並有明顯<strong>血管源性水腫</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch26/ch26_p362_1.jpeg" alt="Glioblastoma Multiforme, CT and MRI"></p>
+<h4 id="fig-2628-glioblastoma-multiforme">Fig. 26.28 Glioblastoma Multiforme</h4>
+<hr>
+<h3 id="轉移性腫瘤metastases">轉移性腫瘤（Metastases）</h3>
+<ul>
+<li>約佔所有顱內腫瘤的 <strong>40%</strong></li>
+<li><strong>肺癌、乳腺癌、黑色素瘤</strong>是最常見的原發惡性腫瘤</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>辨識要點</strong>：</p>
+<ul>
+<li>常為<strong>邊界清楚的圓形團塊</strong>，位於<strong>灰白質交界處</strong></li>
+<li>通常<strong>多發</strong>，但可單一</li>
+<li>在非對比 CT 上通常為<strong>低密度或等密度</strong></li>
+<li>對比後可<strong>環形強化</strong></li>
+<li>常引起<strong>不成比例大的血管源性水腫</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p363_1.jpeg" alt="Metastases, Contrast-enhanced CT and MRI"></p>
+<h4 id="fig-2629-metastases">Fig. 26.29 Metastases</h4>
+<hr>
+<h3 id="腦膜瘤meningioma">腦膜瘤（Meningioma）</h3>
+<ul>
+<li><strong>最常見的原發性腦腫瘤（良性+惡性）<strong>和</strong>最常見的軸外腫塊</strong></li>
+<li>好發於<strong>中年女性</strong></li>
+<li>常見位置：<strong>矢狀竇旁、凸面、蝶骨翼、橋小腦角</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>CT 表現</strong>：</p>
+<ul>
+<li>超過一半在非對比 CT 上為<strong>高密度</strong></li>
+<li>約 <strong>20%</strong> 含有<strong>鈣化</strong></li>
+<li>對比後<strong>顯著強化</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p363_2.jpeg" alt="Meningioma, Unenhanced CT"></p>
+<h4 id="fig-2630-meningioma-unenhanced-ct">Fig. 26.30 Meningioma, Unenhanced CT</h4>
+<hr>
+<h3 id="前庭神經鞘瘤vestibular-schwannoma--acoustic-neuroma">前庭神經鞘瘤（Vestibular Schwannoma / Acoustic Neuroma）</h3>
+<ul>
+<li>最常見於<strong>第八對顱神經</strong>（聽神經瘤）</li>
+<li>主要症狀：<strong>聽力喪失</strong></li>
+<li>位於<strong>橋小腦角（cerebellopontine angle）</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>MRI 是最敏感的檢查</strong>，幾乎總是<strong>均勻強化</strong></p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p364_1.jpeg" alt="Vestibular Schwannoma, T1-weighted MRI with contrast"></p>
+<h4 id="fig-2631-vestibular-schwannoma">Fig. 26.31 Vestibular Schwannoma</h4>
+<hr>
+<h2 id="-多發性硬化症multiple-sclerosis-ms">🔬 多發性硬化症（Multiple Sclerosis, MS）</h2>
+<ul>
+<li><strong>最常見的脫髓鞘疾病</strong></li>
+<li>為自體免疫相關</li>
+<li>病變好發於：<strong>腦室周圍、胼胝體、視神經</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>MRI 是首選檢查</strong>：</p>
+<ul>
+<li>T2 加權圖像上呈現為<strong>高信號強度的離散球狀病灶</strong></li>
+<li>T1 非對比圖像上通常為等信號或低信號</li>
+<li>病變長軸<strong>垂直於腦室表面</strong>（Dawson&rsquo;s fingers）</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch26/ch26_p364_2.jpeg" alt="Multiple Sclerosis, Axial and Sagittal MRI"></p>
+<h4 id="fig-2632-multiple-sclerosis">Fig. 26.32 Multiple Sclerosis</h4>
+<hr>
+<h2 id="-case-quiz-26-解答">📝 Case Quiz 26 解答</h2>
+<p><strong>題目</strong>：68 歲男性跌倒撞擊頭部，當天逐漸意識混亂，有服用抗凝血劑。</p>
+<p><strong>解答</strong>：右側可見新月形高密度病變，符合<strong>急性硬膜下血腫</strong>（箭頭）。可見鐮下疝脫導致側腦室向對側移位。CT 所見與患者跌倒史、進行性意識混亂和使用抗凝血劑一致。</p>
+<hr>
+<h2 id="-take-home-points">🎯 Take Home Points</h2>
+<ul>
+<li><strong>非對比 CT 是急性頭部創傷的首選</strong>；MRI 對瀰漫性軸索損傷更敏感</li>
+<li><strong>顱骨骨折</strong>：線性、凹陷性、顱底骨折；凹陷性和顱底骨折更嚴重</li>
+<li><strong>眼眶爆裂骨折</strong>：直接撞擊造成；可見眼眶氣腫、眼眶底/內壁骨折、軟組織陷入</li>
+<li><strong>四種顱內出血</strong>：Epidural（豆狀、可跨小腦幕）、Subdural（新月形、可跨顱縫）、Intracerebral、Subarachnoid</li>
+<li><strong>Epidural hematoma</strong>：通常由中腦膜动脉受傷造成；95% 有相關顱骨骨折</li>
+<li><strong>Subdural hematoma</strong>：由穿越靜脈受傷造成；急性SDH預後不佳</li>
+<li><strong>瀰漫性軸索損傷</strong>：預後最差；MRI 是首選</li>
+<li><strong>腦水腫</strong>：血管源性（影響白質）和細胞毒性（影響灰白質）</li>
+<li><strong>中風</strong>：缺血性（更常見）和出血性；DWI 在早期更敏感</li>
+<li><strong>囊狀顱內动脉瘤</strong>：好發於 Willis 環；破裂時造成蛛網膜下腔出血</li>
+<li><strong>水腦症</strong>：交通性（CSF 吸收不良）和非交通性（阻塞性）</li>
+<li><strong>正常壓力水腦症（NPH）</strong>：步態異常+癡呆+尿失禁三聯徵；可用分流術治療</li>
+<li><strong>膠質母細胞瘤</strong>：高度惡性；可壞死、可跨胼胝體</li>
+<li><strong>轉移性腫瘤</strong>：多發性為主；灰白質交界處；不成比例大的水腫</li>
+<li><strong>腦膜瘤</strong>：中年女性好發；CT 高密度且可鈣化</li>
+<li><strong>前庭神經鞘瘤</strong>：第八對顱神經；MRI 均勻強化</li>
+<li><strong>多發性硬化症</strong>：脫髓鞘疾病；T2 高信號病灶；Dawson&rsquo;s fingers</li>
+</ul>
+<hr>
+<h2 id="-專有名詞對照表">📖 專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Skull fracture</td>
+          <td>顱骨骨折</td>
+      </tr>
+      <tr>
+          <td>Linear skull fracture</td>
+          <td>線性顱骨骨折</td>
+      </tr>
+      <tr>
+          <td>Depressed skull fracture</td>
+          <td>凹陷性顱骨骨折</td>
+      </tr>
+      <tr>
+          <td>Basilar skull fracture</td>
+          <td>顱底骨折</td>
+      </tr>
+      <tr>
+          <td>Facial fracture</td>
+          <td>面部骨折</td>
+      </tr>
+      <tr>
+          <td>Blow-out fracture</td>
+          <td>眼眶爆裂骨折</td>
+      </tr>
+      <tr>
+          <td>Tripod fracture</td>
+          <td>三腳架骨折</td>
+      </tr>
+      <tr>
+          <td>Epidural hematoma</td>
+          <td>硬膜外血腫</td>
+      </tr>
+      <tr>
+          <td>Subdural hematoma (SDH)</td>
+          <td>硬膜下血腫</td>
+      </tr>
+      <tr>
+          <td>Intracerebral hematoma</td>
+          <td>腦內血腫</td>
+      </tr>
+      <tr>
+          <td>Subarachnoid hemorrhage</td>
+          <td>蛛網膜下腔出血</td>
+      </tr>
+      <tr>
+          <td>Brain herniation</td>
+          <td>腦疝脫</td>
+      </tr>
+      <tr>
+          <td>Subfalcine herniation</td>
+          <td>鐮下疝脫</td>
+      </tr>
+      <tr>
+          <td>Transtentorial herniation</td>
+          <td>小腦幕裂孔疝脫</td>
+      </tr>
+      <tr>
+          <td>Tonsillar herniation</td>
+          <td>扁桃體疝脫</td>
+      </tr>
+      <tr>
+          <td>Diffuse axonal injury (DAI)</td>
+          <td>瀰漫性軸索損傷</td>
+      </tr>
+      <tr>
+          <td>Cerebral edema</td>
+          <td>腦水腫</td>
+      </tr>
+      <tr>
+          <td>Vasogenic edema</td>
+          <td>血管源性水腫</td>
+      </tr>
+      <tr>
+          <td>Cytotoxic edema</td>
+          <td>細胞毒性水腫</td>
+      </tr>
+      <tr>
+          <td>Stroke</td>
+          <td>中風</td>
+      </tr>
+      <tr>
+          <td>Ischemic stroke</td>
+          <td>缺血性中風</td>
+      </tr>
+      <tr>
+          <td>Hemorrhagic stroke</td>
+          <td>出血性中風</td>
+      </tr>
+      <tr>
+          <td>Lacunar infarct</td>
+          <td>腔隙性梗塞</td>
+      </tr>
+      <tr>
+          <td>Aneurysm</td>
+          <td>顱內动脉瘤</td>
+      </tr>
+      <tr>
+          <td>Subarachnoid hemorrhage</td>
+          <td>蛛網膜下腔出血</td>
+      </tr>
+      <tr>
+          <td>Hydrocephalus</td>
+          <td>水腦症</td>
+      </tr>
+      <tr>
+          <td>Communicating hydrocephalus</td>
+          <td>交通性水腦症</td>
+      </tr>
+      <tr>
+          <td>Noncommunicating hydrocephalus</td>
+          <td>非交通性水腦症</td>
+      </tr>
+      <tr>
+          <td>Normal-pressure hydrocephalus (NPH)</td>
+          <td>常壓性水腦症</td>
+      </tr>
+      <tr>
+          <td>Cerebral atrophy</td>
+          <td>大腦萎縮</td>
+      </tr>
+      <tr>
+          <td>Glioma</td>
+          <td>神經膠質瘤</td>
+      </tr>
+      <tr>
+          <td>Glioblastoma multiforme</td>
+          <td>膠質母細胞瘤</td>
+      </tr>
+      <tr>
+          <td>Metastasis</td>
+          <td>轉移性腫瘤</td>
+      </tr>
+      <tr>
+          <td>Meningioma</td>
+          <td>腦膜瘤</td>
+      </tr>
+      <tr>
+          <td>Vestibular schwannoma</td>
+          <td>前庭神經鞘瘤</td>
+      </tr>
+      <tr>
+          <td>Acoustic neuroma</td>
+          <td>聽神經瘤</td>
+      </tr>
+      <tr>
+          <td>Multiple sclerosis (MS)</td>
+          <td>多發性硬化症</td>
+      </tr>
+      <tr>
+          <td>Dawson&rsquo;s fingers</td>
+          <td>Dawson 手指</td>
+      </tr>
+      <tr>
+          <td>Diffusion-weighted imaging (DWI)</td>
+          <td>擴散加權影像</td>
+      </tr>
+      <tr>
+          <td>Mass effect</td>
+          <td>佔位效應</td>
+      </tr>
+      <tr>
+          <td>Brain parenchyma</td>
+          <td>腦實質</td>
+      </tr>
+      <tr>
+          <td>Corpus callosum</td>
+          <td>胼胝體</td>
+      </tr>
+      <tr>
+          <td>Cerebellopontine angle</td>
+          <td>橋小腦角</td>
+      </tr>
+      <tr>
+          <td>Cistern</td>
+          <td>池</td>
+      </tr>
+      <tr>
+          <td>Intraaxial</td>
+          <td>軸內</td>
+      </tr>
+      <tr>
+          <td>Extraaxial</td>
+          <td>軸外</td>
+      </tr>
+      <tr>
+          <td>Infratentorial</td>
+          <td>幕下</td>
+      </tr>
+      <tr>
+          <td>Supratentorial</td>
+          <td>幕上</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

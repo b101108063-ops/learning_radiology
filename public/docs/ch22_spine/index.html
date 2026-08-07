@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH22 脊椎非創傷性異常 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch22-脊椎非創傷性異常recognizing-nontraumatic-abnormalities-of-the-spine">CH22 脊椎非創傷性異常（Recognizing Nontraumatic Abnormalities of the Spine）</h1>
+<h2 id="章節摘要">章節摘要</h2>
+<p>全球約5.77億人在任何時刻都有<strong>下背痛（low back pain）</strong>，是導致殘疾的首要原因。MRI因其優異的軟組織分辨能力，是大多數脊椎疾病的<strong>首選檢查</strong>。</p>
+<hr>
+<p><img src="/learning_radiology/images/ch22/ch22_p293_1.jpeg" alt="正常脊椎 MRI T1/T2"></p>
+<h2 id="1-正常脊椎解剖">1. 正常脊椎解剖</h2>
+<h3 id="脊椎組成">脊椎組成</h3>
+<table>
+  <thead>
+      <tr>
+          <th>結構</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>椎體（Vertebral body）</strong></td>
+          <td>內含鬆質骨和骨髓</td>
+      </tr>
+      <tr>
+          <td><strong>後側元素（Posterior elements）</strong></td>
+          <td>包括椎弓根、椎板、關節突、橫突、棘突（皆為緻密骨）</td>
+      </tr>
+      <tr>
+          <td><strong>椎間盤（Intervertebral disc）</strong></td>
+          <td>中央為髓核（nucleus pulposus），外圍為纖維環（annulus fibrosus）</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="椎間盤結構">椎間盤結構</h3>
+<ul>
+<li><strong>髓核（nucleus pulposus）</strong>：膠凍狀，位於椎間盤後部</li>
+<li><strong>纖維環（annulus fibrosus）</strong>：由內層纖維軟骨和外層軟骨纖維（Sharpey&rsquo;s fibers）組成</li>
+</ul>
+<h3 id="脊椎韌帶">脊椎韌帶</h3>
+<table>
+  <thead>
+      <tr>
+          <th>韌帶</th>
+          <th>連接位置</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>前縱韌帶（ALL）</td>
+          <td>椎體前面</td>
+      </tr>
+      <tr>
+          <td>後縱韌帶（PLL）</td>
+          <td>椎體後面</td>
+      </tr>
+      <tr>
+          <td>黃韌帶（Ligamentum flavum）</td>
+          <td>相鄰椎板的椎板，在椎管後部</td>
+      </tr>
+      <tr>
+          <td>棘間韌帶</td>
+          <td>棘突之間</td>
+      </tr>
+      <tr>
+          <td>棘上韌帶</td>
+          <td>棘突尖端</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="椎間盤高度正常變異">椎間盤高度正常變異</h3>
+<table>
+  <thead>
+      <tr>
+          <th>部位</th>
+          <th>椎間盤高度特點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>頸椎</td>
+          <td>各椎間盤高度大致相等</td>
+      </tr>
+      <tr>
+          <td>胸椎</td>
+          <td>比頸椎稍低，各椎間盤高度相等</td>
+      </tr>
+      <tr>
+          <td>腰椎</td>
+          <td>椎間盤高度隨每個椎間隙<strong>漸增</strong>（L4-L5最大，L5-S1可能等於或略小於L4-L5）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="2-正常脊椎-mri-表現">2. 正常脊椎 MRI 表現</h2>
+<table>
+  <thead>
+      <tr>
+          <th>序列</th>
+          <th>椎體（骨髓）</th>
+          <th>椎間盤</th>
+          <th>CSF</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>T1 權重</strong></td>
+          <td><strong>亮（高信號）</strong></td>
+          <td>暗（低信號）</td>
+          <td><strong>暗（低信號）</strong></td>
+      </tr>
+      <tr>
+          <td><strong>T2 權重</strong></td>
+          <td>稍低於椎間盤</td>
+          <td>亮（高信號）</td>
+          <td><strong>亮（高信號）</strong></td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>記憶：</strong> CSF 的信號與 T1/T2 正好相反——T1暗CSF，T2亮CSF</p>
+<hr>
+<h2 id="3-下背痛的原因">3. 下背痛的原因</h2>
+<p>常見原因包括：</p>
+<ul>
+<li>椎間盤突出（herniated disc）</li>
+<li>椎間盤退化（degenerative disc disease）</li>
+<li>脊椎關節炎（facet joint arthritis）</li>
+<li>瀰漫性特發性骨質增生（DISH）</li>
+<li>骨質疏鬆導致的壓迫性骨折</li>
+<li>脊椎狹窄（spinal stenosis）</li>
+<li>脊椎惡性腫瘤</li>
+<li>脊椎感染</li>
+<li>僵直性脊椎炎（ankylosing spondylitis）</li>
+<li>創傷</li>
+</ul>
+<hr>
+<h2 id="4-椎間盤突出herniated-disks">4. 椎間盤突出（Herniated Disks）</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p294_1.jpeg" alt="椎間盤突出 MRI"></p>
+<ul>
+<li><strong>僅約 2% 的急性下背痛患者是椎間盤突出</strong></li>
+<li>腰椎間盤突出：<strong>最常見於 L4-L5 和 L5-S1</strong></li>
+<li><strong>超過 60% 為後外側突出（posterolateral）</strong></li>
+<li><strong>好發頸椎位置：C4-C5、C5-C6、C6-C7</strong></li>
+</ul>
+<p><strong>病生理：</strong></p>
+<ul>
+<li>椎間盤退行性改變或創傷 → 纖維環破裂</li>
+<li>髓核向後（通常為後外側）突出，穿過後縱韌帶</li>
+<li>可為<strong>突出（protrusion）<strong>或</strong>脫出（extrusion）</strong></li>
+</ul>
+<p><strong>MRI 表現：</strong></p>
+<ul>
+<li>T2 權重可見椎間盤物質信號降低</li>
+<li><strong>突出（protrusion）</strong>：基底部大於突出的尖端</li>
+<li><strong>脫出（extrusion）</strong>：突出部分小於基部，完全離開椎間盤</li>
+</ul>
+<p><strong>CT：</strong> 顯示椎間盤物質對神經根或硬膜囊的壓迫</p>
+<hr>
+<h2 id="5-椎間盤退化性疾病degenerative-disk-disease-ddd">5. 椎間盤退化性疾病（Degenerative Disk Disease, DDD）</h2>
+<ul>
+<li>隨年齡增長，髓核脫水退化</li>
+<li>椎間盤高度逐漸喪失</li>
+<li><strong>真空椎間盤現象（Vacuum disk phenomenon）</strong>：氮氣釋放入椎間盤</li>
+</ul>
+<p><strong>MRI 表現：</strong></p>
+<ul>
+<li>椎間盤含水量降低 → <strong>T2 權重信號降低（變暗）</strong></li>
+</ul>
+<p><strong>X 光表現：</strong></p>
+<ul>
+<li>椎間盤空間狹窄</li>
+<li>終板硬化（eburnation）</li>
+<li>邊緣骨刺（marginal osteophytes）</li>
+</ul>
+<p><strong>注意：</strong> 骨刺非常常見，且大多數有骨刺的患者<strong>無症狀</strong></p>
+<hr>
+<h2 id="6-脊椎小關節炎facet-joint-osteoarthritis--apophyseal-joint-arthritis">6. 脊椎小關節炎（Facet Joint Osteoarthritis / Apophyseal Joint Arthritis）</h2>
+<ul>
+<li>脊椎小關節（facet joints）是<strong>真正的滑膜關節</strong></li>
+<li>與退化性椎間盤疾病常同時發生</li>
+</ul>
+<p><strong>臨床意義：</strong></p>
+<ul>
+<li>頸椎鉤椎關節（Uncovertebral joints，Luschka joints）骨刺可伸入神經孔</li>
+<li>腰椎小關節炎可導致神經孔狹窄和神經根痛</li>
+</ul>
+<hr>
+<h2 id="7-脊椎滑脫與脊椎前移spondylolysis--spondylolisthesis">7. 脊椎滑脫與脊椎前移（Spondylolysis &amp; Spondylolisthesis）</h2>
+<h3 id="spondylolysis椎弓根峽部裂">Spondylolysis（椎弓根峽部裂）</h3>
+<ul>
+<li><strong>單側或雙側椎弓根峽部（pars interarticularis）骨折</strong></li>
+<li>最常見於 <strong>L5-S1</strong></li>
+<li>主要病因：<strong>反覆性微創傷</strong></li>
+<li>常規 X 光是首選檢查</li>
+</ul>
+<h3 id="spondylolisthesis脊椎滑脫">Spondylolisthesis（脊椎滑脫）</h3>
+<ul>
+<li>雙側 spondylolysis → 一節椎體在另一節上<strong>滑脫（通常為前滑脫）</strong></li>
+<li><strong>Forward slippage = Anterolisthesis（前移）</strong></li>
+<li><strong>Posterior slippage = Retrolisthesis（後移）</strong></li>
+</ul>
+<h3 id="degenerative-spondylolisthesis退化性脊椎滑脫">Degenerative Spondylolisthesis（退化性脊椎滑脫）</h3>
+<ul>
+<li><strong>椎弓根峽部完好</strong>，但因小關節炎導致滑脫</li>
+<li><strong>女性較常見</strong></li>
+</ul>
+<p><strong>大多數 spondylolysis/spondylolisthesis 患者無症狀</strong></p>
+<hr>
+<h2 id="8-瀰漫性特發性骨質增生dish">8. 瀰漫性特發性骨質增生（DISH）</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p297_1.jpeg" alt="DISH X光"></p>
+<ul>
+<li>常見疾病，<strong>好發於50歲以上男性</strong></li>
+<li>特徵：<strong>韌帶附著處的骨質或鈣化外生骨赘（enthesophytes）</strong></li>
+</ul>
+<p><strong>好發部位：</strong> 下胸椎和下頸椎</p>
+<p><strong>X 光特徵：</strong></p>
+<ul>
+<li><strong>前縱韌帶</strong>的厚實橋接或流動性鈣化/骨化</li>
+<li>至少 <strong>4 個連續椎體</strong>的前或前外側可見此骨化</li>
+<li>椎間盤空間和（通常）小關節<strong>保留</strong>（與僵直性脊椎炎不同）</li>
+<li>DISH 的骨化與椎體之間有細小間隙</li>
+</ul>
+<p><strong>OPLL（後縱韌帶骨化）：</strong></p>
+<ul>
+<li>可與 DISH 同時存在</li>
+<li>可能導致脊髓壓迫（尤其頸椎）</li>
+<li>CT 和 MRI 比 X 光更容易顯示</li>
+</ul>
+<hr>
+<h2 id="9-脊椎壓迫性骨折compression-fractures">9. 脊椎壓迫性骨折（Compression Fractures）</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p298_1.jpeg" alt="骨質疏鬆性壓迫骨折"></p>
+<ul>
+<li><strong>骨質疏鬆</strong>是最常見原因</li>
+<li><strong>女性比男性更常見</strong></li>
+<li>可無症狀或導致胸腰交界處疼痛（通常4-6週消失）</li>
+</ul>
+<p><strong>X 光特徵：</strong></p>
+<ul>
+<li>椎體<strong>前部和上部</strong>受累，<strong>後部保留</strong></li>
+<li>同一椎體<strong>前緣高度比後緣高度差 &gt; 3 mm</strong></li>
+<li>或受壓迫的椎體比相鄰椎體<strong>短 20% 以上</strong></li>
+<li>導致<strong>楔形變形（wedge-shaped deformity）</strong> → 胸椎後凸加重（<strong>Dowager&rsquo;s hump</strong>）</li>
+</ul>
+<p><strong>與轉移性骨折的鑑別：</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>特徵</th>
+          <th>骨質疏鬆性骨折</th>
+          <th>惡性腫瘤骨折</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>侵犯範圍</td>
+          <td>通常僅前部</td>
+          <td>整個椎體（含後部）</td>
+      </tr>
+      <tr>
+          <td>侵犯椎弓根</td>
+          <td><strong>無</strong></td>
+          <td><strong>有（pedicle sign）</strong></td>
+      </tr>
+      <tr>
+          <td>病史</td>
+          <td>骨質疏鬆</td>
+          <td>癌症史</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="10-脊椎狹窄spinal-stenosis">10. 脊椎狹窄（Spinal Stenosis）</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p299_1.jpeg" alt="脊椎狹窄 CT"></p>
+<ul>
+<li><strong>椎管或神經孔狹窄</strong>，由軟組織或骨質異常引起</li>
+<li>可為先天的或後天的（後天性更常見）</li>
+</ul>
+<p><strong>病因：</strong></p>
+<ul>
+<li>軟組織：黃韌帶肥厚、椎間盤突出、後縱韌帶骨化</li>
+<li>骨質：先天性椎管窄、骨刺、小關節炎、脊椎滑脫</li>
+</ul>
+<p><strong>常見區域：</strong> 頸椎和腰椎</p>
+<p><strong>臨床表現：</strong></p>
+<ul>
+<li>腰椎：<strong>神經性跛行（neurogenic claudication）</strong>——站立或行走時間歇性疼痛和感覺異常，躺下或蹲下屈曲脊椎時緩解</li>
+</ul>
+<p><strong>檢查選擇：</strong></p>
+<ul>
+<li>X 光首選</li>
+<li>CT 顯示骨質異常佳</li>
+<li><strong>MRI 是首選</strong>（因為軟組織也是致病因素）</li>
+</ul>
+<hr>
+<h2 id="11-脊椎惡性腫瘤">11. 脊椎惡性腫瘤</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p300_1.jpeg" alt="脊椎轉移 MRI"></p>
+<ul>
+<li>骨骼轉移比原發性骨腫瘤<strong>常見25倍</strong></li>
+<li>80%轉移發生在<strong>軸向骨骼</strong>（脊椎、骨盆、顱骨、肋骨）——因為這些部位有紅骨髓</li>
+</ul>
+<p><strong>好發部位：</strong> 椎體後部（血供豐富）</p>
+<p><strong>類型：</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>代表腫瘤</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>骨質增生性（Osteoblastic）</strong></td>
+          <td>攝護腺癌（男性典型）、乳癌（女性）</td>
+      </tr>
+      <tr>
+          <td><strong>骨質溶解性（Osteolytic）</strong></td>
+          <td>肺癌、乳癌、甲狀腺癌、腎癌</td>
+      </tr>
+      <tr>
+          <td><strong>混合型（Mixed）</strong></td>
+          <td>肺癌、乳癌</td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>多發性骨髓瘤（Multiple Myeloma）：</strong></p>
+<ul>
+<li>幾乎全部為<strong>骨質溶解性</strong></li>
+<li>常導致嚴重骨質疏鬆和<strong>多發壓迫性骨折</strong></li>
+</ul>
+<p><strong>影像檢查：</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>檢查</th>
+          <th>角色</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>骨掃描（Tc-99m MDP）</strong></td>
+          <td>篩檢首選；高度敏感但特異性低</td>
+      </tr>
+      <tr>
+          <td><strong>MRI</strong></td>
+          <td>最早偵測骨髓轉移；T1低信號、T2高信號</td>
+      </tr>
+      <tr>
+          <td><strong>CT</strong></td>
+          <td>確認骨掃描發現的病變</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="12-椎間盤炎脊椎骨髓炎diskitisosteomyelitis">12. 椎間盤炎/脊椎骨髓炎（Diskitis/Osteomyelitis）</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p302_1.jpeg" alt="椎間盤炎 CT"></p>
+<ul>
+<li><strong>幾乎總是同時涉及椎間盤和相鄰椎體</strong></li>
+<li>幾乎總是血行散播（來自其他器官感染，如泌尿道的细菌）</li>
+<li><strong>最常見致病菌：金黃色葡萄球菌</strong></li>
+<li><strong>腰椎最常見</strong></li>
+</ul>
+<p><strong>成人 vs. 兒童：</strong></p>
+<ul>
+<li>成人：先有脊椎骨髓炎，再擴散至椎間盤</li>
+<li>兒童：先有椎間盤炎，再擴散至椎體</li>
+</ul>
+<p><strong>X 光表現（可能需數週至數月才出現）：</strong></p>
+<ul>
+<li>椎間盤空間狹窄、不規則</li>
+<li>相鄰椎體終板破壞</li>
+</ul>
+<p><strong>CT：</strong> 比 X 光更敏感，可發現椎旁膿腫</p>
+<p><strong>MRI：</strong> <strong>最敏感</strong>——可見終板侵蝕、椎間盤信號異常、椎旁腫塊</p>
+<hr>
+<h2 id="13-僵直性脊椎炎ankylosing-spondylitis-as">13. 僵直性脊椎炎（Ankylosing Spondylitis, AS）</h2>
+<ul>
+<li>慢性進行性關節炎</li>
+<li>特徵：<strong>骶髂關節和脊椎小關節的炎症，最終導致融合</strong></li>
+<li><strong>好發於年輕男性</strong></li>
+<li><strong>超過 99% 患者 HLA-B27 陽性</strong></li>
+</ul>
+<p><strong>病程：</strong> 從骶髂關節開始 → 腰椎 → 胸椎 → 頸椎（上行性）</p>
+<p><strong>性質：</strong> 是一種<strong>附著點病變（enthesopathy）</strong>——韌帶/關節囊附著點的炎症→鈣化→骨化</p>
+<p><strong>X 光特徵：</strong></p>
+<ul>
+<li><strong>骶髂關節炎（ Sacroiliitis）</strong>：通常是<strong>雙側對稱</strong> → 最終骨骼融合/強直</li>
+<li><strong>脊椎 syndesmophytes</strong>：椎間盤外層纖維環骨化 → 薄骨橋連接相鄰椎體</li>
+<li><strong>竹竿脊柱（Bamboo spine）</strong>：進行性 syndesmophytes 導致</li>
+</ul>
+<hr>
+<h2 id="case-quiz-22-解答">Case Quiz 22 解答</h2>
+<p><img src="/learning_radiology/images/ch22/ch22_p304_1.jpeg" alt="Case Quiz 22 解答：脊椎骨樣性脊椎滑脫"></p>
+<p>L5-S1 水平的椎弓根峽部可見透亮區（箭頭），表示<strong>雙側椎弓根峽部骨折</strong>——這是<strong>脊椎骨樣性脊椎滑脫（Spondylolysis）</strong>。L3-L4 和 L4-L5 的椎弓根峽部外觀正常（實線箭頭）。由於脊椎骨樣性脊椎滑脫，L5 在 S1 上已有輕微前移（脊椎滑脫），有隨時間惡化的風險。</p>
+<hr>
+<h2 id="take-home-points">Take Home Points</h2>
+<ul>
+<li><strong>MRI 是大多數脊椎疾病的首選檢查</strong></li>
+<li><strong>正常 T1 脊椎 MRI：</strong> 椎體亮、椎間盤暗、CSF 暗</li>
+<li><strong>正常 T2 脊椎 MRI：</strong> 椎間盤亮、CSF 亮</li>
+<li><strong>大多數椎間盤突出發生在後外側</strong>，好發於下頸椎和下腰椎，<strong>MRI 是首選檢查</strong></li>
+<li>椎間盤退化導致脫水（T2 信號降低）、椎間盤高度下降、終板硬化、骨刺</li>
+<li><strong>脊椎小關節炎</strong>常與退化性椎間盤疾病同時發生，可導致神經根痛</li>
+<li><strong>脊椎骨樣性脊椎滑脫（Spondylolysis）</strong>：椎弓根峽部單側或雙側骨折；雙側骨折可導致脊椎滑脫</li>
+<li><strong>DISH</strong>：前縱韌帶骨化，椎間盤和小關節保留；好發於50歲以上男性</li>
+<li><strong>骨質疏鬆性壓迫骨折</strong>：椎體前部為主，椎弓根和後部保留；可導致胸椎後凸加強（Dowager&rsquo;s hump）</li>
+<li><strong>脊椎狹窄</strong>：椎管或神經孔狹窄；腰椎神經性跛行是典型症狀</li>
+<li><strong>脊椎轉移</strong>：80%在軸向骨骼；好發於椎體後部（含椎弓根）；骨質增生性（攝護腺癌）、骨質溶解性（肺癌、乳癌）</li>
+<li><strong>MRI 對轉移最敏感</strong>：T1低信號、T2高信號</li>
+<li><strong>多發性骨髓瘤</strong>：常導致嚴重骨質疏鬆和壓迫性骨折；骨掃描不敏感</li>
+<li><strong>僵直性脊椎炎</strong>：骶髂關節雙側對稱性融合 + 上行性脊椎侵犯 → 竹竿脊柱</li>
+<li><strong>椎間盤炎/骨髓炎</strong>：椎間盤和相鄰椎體終板破壞；MRI 最敏感</li>
+</ul>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Vertebral body</td>
+          <td>椎體</td>
+      </tr>
+      <tr>
+          <td>Pars interarticularis</td>
+          <td>椎弓根峽部</td>
+      </tr>
+      <tr>
+          <td>Nucleus pulposus</td>
+          <td>髓核</td>
+      </tr>
+      <tr>
+          <td>Annulus fibrosus</td>
+          <td>纖維環</td>
+      </tr>
+      <tr>
+          <td>Spinal stenosis</td>
+          <td>脊椎狹窄</td>
+      </tr>
+      <tr>
+          <td>Herniated disk</td>
+          <td>椎間盤突出</td>
+      </tr>
+      <tr>
+          <td>Spondylolysis</td>
+          <td>脊椎骨樣性脊椎滑脫</td>
+      </tr>
+      <tr>
+          <td>Spondylolisthesis</td>
+          <td>脊椎滑脫</td>
+      </tr>
+      <tr>
+          <td>Anterolisthesis</td>
+          <td>前移</td>
+      </tr>
+      <tr>
+          <td>Retrolisthesis</td>
+          <td>後移</td>
+      </tr>
+      <tr>
+          <td>Degenerative disk disease (DDD)</td>
+          <td>椎間盤退化性疾病</td>
+      </tr>
+      <tr>
+          <td>Vacuum disk phenomenon</td>
+          <td>真空椎間盤現象</td>
+      </tr>
+      <tr>
+          <td>Facet joint</td>
+          <td>脊椎小關節</td>
+      </tr>
+      <tr>
+          <td>Uncovertebral joint</td>
+          <td>鉤椎關節</td>
+      </tr>
+      <tr>
+          <td>Diffuse idiopathic skeletal hyperostosis (DISH)</td>
+          <td>瀰漫性特發性骨質增生</td>
+      </tr>
+      <tr>
+          <td>Ossification of posterior longitudinal ligament (OPLL)</td>
+          <td>後縱韌帶骨化</td>
+      </tr>
+      <tr>
+          <td>Compression fracture</td>
+          <td>壓迫性骨折</td>
+      </tr>
+      <tr>
+          <td>Osteoporosis</td>
+          <td>骨質疏鬆</td>
+      </tr>
+      <tr>
+          <td>Dowager&rsquo;s hump</td>
+          <td>老年駝背（胸椎後凸）</td>
+      </tr>
+      <tr>
+          <td>Neurogenic claudication</td>
+          <td>神經性跛行</td>
+      </tr>
+      <tr>
+          <td>Metastases</td>
+          <td>轉移性腫瘤</td>
+      </tr>
+      <tr>
+          <td>Multiple myeloma</td>
+          <td>多發性骨髓瘤</td>
+      </tr>
+      <tr>
+          <td>Diskitis</td>
+          <td>椎間盤炎</td>
+      </tr>
+      <tr>
+          <td>Osteomyelitis</td>
+          <td>骨髓炎</td>
+      </tr>
+      <tr>
+          <td>Ankylosing spondylitis (AS)</td>
+          <td>僵直性脊椎炎</td>
+      </tr>
+      <tr>
+          <td>Sacroiliitis</td>
+          <td>骶髂關節炎</td>
+      </tr>
+      <tr>
+          <td>Syndesmophyte</td>
+          <td>骨性連帶</td>
+      </tr>
+      <tr>
+          <td>Bamboo spine</td>
+          <td>竹竿脊柱</td>
+      </tr>
+      <tr>
+          <td>Enthesopathy</td>
+          <td>附著點病變</td>
+      </tr>
+      <tr>
+          <td>Pedicle sign</td>
+          <td>椎弓根徵</td>
+      </tr>
+      <tr>
+          <td>Predentate space</td>
+          <td>齒突前間距</td>
+      </tr>
+      <tr>
+          <td>Atlantoaxial subluxation</td>
+          <td>寰樞椎半脫位</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

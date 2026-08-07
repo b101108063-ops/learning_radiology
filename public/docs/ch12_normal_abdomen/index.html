@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH12 腹部與骨盆的正常辨識：傳統 X 光片 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h2 id="篇章摘要">篇章摘要</h2>
+<p>本章介紹傳統 X 光片（俗稱「plain films」）上正常腹部和骨盆外觀的辨識原則。這些原則也適用於 CT、MRI 和超聲檢查。</p>
+<hr>
+<h2 id="重點整理">重點整理</h2>
+<h3 id="正常腸道氣體模式">正常腸道氣體模式</h3>
+<p>腸道中的氣體幾乎全部來自吞嚥的空氣（只有一小部分來自細菌發酵）。</p>
+<p><strong>術語區分：</strong></p>
+<ul>
+<li><strong>Distended（膨脹）</strong>：腸道充滿足夠的空氣完全填滿管腔（正常）</li>
+<li><strong>Dilated（擴張）</strong>：腸道超過其正常大小（異常）</li>
+</ul>
+<h3 id="胃stomach">胃（Stomach）</h3>
+<p>幾乎總是有空氣在胃中，除非：</p>
+<ul>
+<li>患者剛嘔吐</li>
+<li>鼻胃管在胃中並連接抽吸</li>
+</ul>
+<h3 id="小腸small-bowel">小腸（Small Bowel）</h3>
+<ul>
+<li>通常約 2-3 環非擴張小腸有少量空氣</li>
+<li><strong>正常直徑：小於 2.5 cm</strong>（約 1 英寸，或 25 分硬幣直徑）</li>
+</ul>
+<h3 id="大腸large-bowel">大腸（Large Bowel）</h3>
+<ul>
+<li>幾乎總是有空氣在直腸或乙狀結腸</li>
+<li>可正常擴張至與鋇劑灌腸檢查相同的大小</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p149_1.jpeg" alt="Normal Supine Abdomen"></p>
+<h3 id="fig-121-正常仰臥腹部">Fig. 12.1 正常仰臥腹部</h3>
+<p>腹部 scout film，仰臥位，提供腸道氣體模式的一般概念，並可搜索異常鈣化和偵測器官肥大。
+胃中通常有空氣（實心黑箭頭），約 2-3 環非擴張小腸（實心白箭頭），以及直腸乙狀結腸（虛線黑箭頭）。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p149_1.jpeg" alt="Normal Prone Abdomen"></p>
+<h3 id="fig-122-正常俯臥腹部">Fig. 12.2 正常俯臥腹部</h3>
+<p>俯臥時，升結腸和降結腸（白箭頭）以及直腸乙狀結腸（黑箭頭）都是大腸的後側結構，因此最可能充滿空氣。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p150_1.jpeg" alt="Normal Colonic Distension"></p>
+<h3 id="fig-123-正常結腸擴張程度">Fig. 12.3 正常結腸擴張程度</h3>
+<p>為說明正常結腸在 plain film 上可能達到的大小，這是來自空氣對比鋇劑灌腸的結腸。AC：升結腸；DC：降結腸；TC：橫結腸。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p150_1.jpeg" alt="Appearance of Stool"></p>
+<h3 id="fig-124-糞便外觀">Fig. 12.4 糞便外觀</h3>
+<p>糞便含有多個小氣泡，混合在軟組織密度的內容物中（橢圓），如在升結腸中所見。糞便可幫助定位大腸。</p>
+<hr>
+<h2 id="正常胃腸道氣體-液體水平">正常胃腸道氣體-液體水平</h2>
+<h3 id="胃">胃</h3>
+<p>幾乎總是有空氣和液體在胃中，因此幾乎總是在 upright abdomen、decubitus 或 upright chest X 光上看到胃中的氣液平面。</p>
+<h3 id="小腸">小腸</h3>
+<p>在 upright 或 decubitus 腹部 X 光上，通常可見 2-3 個小腸中的氣液平面。</p>
+<h3 id="大腸">大腸</h3>
+<p>大腸功能之一是移除液體，因此大腸中通常<strong>沒有或很少</strong>氣液平面。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p150_1.jpeg" alt="Normal Air-Fluid Levels"></p>
+<h3 id="fig-126-正常氣液水平upright-abdomen">Fig. 12.6 正常氣液水平，Upright Abdomen</h3>
+<p>Upright 腹部 X 光要尋找兩件事：氣液水平和游離腹腔空氣。
+正常情況下，胃中有氣液水平（實心箭頭）。少數非擴張小腸環可能有一些短氣液水平（圓圈）。大腸通常很少或沒有氣液水平。</p>
+<hr>
+<h2 id="大腸與小腸的鑑別">大腸與小腸的鑑別</h2>
+<h3 id="辨識大腸">辨識大腸</h3>
+<ul>
+<li>大腸位於腹腔周邊，除了右上象限（被肝臟佔據）</li>
+<li><strong>Haustral markings（結腸袋）</strong> 通常不完全貫穿整個大腸管腔</li>
+<li>若有連接，haustral markings 之間的間距比小腸的 valvulae conniventes 更寬</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p151_1.jpeg" alt="Location of Large Bowel"></p>
+<h3 id="fig-127-大腸位置">Fig. 12.7 大腸位置</h3>
+<p>大腸通常位於腹部周邊。小腸則位於更中央的位置。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p151_1.jpeg" alt="Normal Large Bowel Haustral Markings"></p>
+<h3 id="fig-128-正常大腸結腸袋">Fig. 12.8 正常大腸結腸袋</h3>
+<p>大多數結腸袋不會貫穿整個管腔，因此不會從一側壁延伸到對側壁（箭頭）。</p>
+<h3 id="辨識小腸">辨識小腸</h3>
+<ul>
+<li>小腸位於腹部中央</li>
+<li><strong>Valvulae conniventes（小腸瓣）</strong> 通常從管腔一側壁完全橫跨到另一側壁</li>
+<li>Valvulae之間的間距比大腸的 haustra 更緊密</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p151_1.jpeg" alt="Normal Small Bowel Valvulae"></p>
+<h3 id="fig-129-正常小腸瓣">Fig. 12.9 正常小腸瓣</h3>
+<p>代表 valvulae conniventes 的標記通常從小腸管腔的一側壁完全橫跨到另一側壁（箭頭）。</p>
+<hr>
+<h2 id="table-121-腹部氣體和液體的正常分布">TABLE 12.1 腹部氣體和液體的正常分布</h2>
+<table>
+  <thead>
+      <tr>
+          <th>器官</th>
+          <th>通常含有氣體</th>
+          <th>通常有氣/液平面</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>胃</td>
+          <td>是</td>
+          <td>是</td>
+      </tr>
+      <tr>
+          <td>小腸</td>
+          <td>是，2-3 環</td>
+          <td>是</td>
+      </tr>
+      <tr>
+          <td>大腸</td>
+          <td>是，尤其是直腸乙狀結腸</td>
+          <td>否</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="急性腹部系列acute-abdominal-series">急性腹部系列（Acute Abdominal Series）</h2>
+<p>常規獲得的 X 光片組合（又稱 obstruction series、complete abdominal series、acute abdominal series）。</p>
+<h3 id="典型組合">典型組合</h3>
+<ol>
+<li><strong>仰臥位腹部</strong>（幾乎總是）</li>
+<li><strong>俯臥位或側位直腸</strong>（可變）</li>
+<li><strong>Upright 腹部</strong>或<strong>左側臥位</strong></li>
+<li><strong>正面胸部 X 光</strong>（可能包括）</li>
+</ol>
+<h3 id="仰臥位scout-film">仰臥位（Scout Film）</h3>
+<p><strong>目的：</strong></p>
+<ul>
+<li>腸道氣體模式的整體外觀</li>
+<li>識別鈣化</li>
+<li>識別軟組織腫塊</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p152_1.jpeg" alt="Supine Positioning"></p>
+<h3 id="fig-1210-仰臥位姿勢">Fig. 12.10 仰臥位姿勢</h3>
+<p>患者仰臥在 X 光台或擔架上，X 光束垂直向下。</p>
+<h3 id="俯臥位">俯臥位</h3>
+<p><strong>目的：</strong></p>
+<ul>
+<li>識別直腸和/或乙狀結腸中的空氣</li>
+<li>識別升結腸和降結腸中的空氣</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p152_1.jpeg" alt="Prone Positioning"></p>
+<h3 id="fig-1211-俯臥位姿勢">Fig. 12.11 俯臥位姿勢</h3>
+<p>患者俯臥在 X 光台上，X 光束垂直向下。</p>
+<p><strong>替代：</strong> 若患者無法俯臥，可向左側臥，進行側位直腸 X 光。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p153_1.jpeg" alt="Lateral Rectum Positioning"></p>
+<h3 id="fig-1212-側位直腸姿勢">Fig. 12.12 側位直腸姿勢</h3>
+<p>患者向左側臥進行側位直腸 X 光，垂直光束。這是俯臥位的替代。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p153_1.jpeg" alt="Normal Lateral View of Rectum"></p>
+<h3 id="fig-1213-正常直腸側位片">Fig. 12.13 正常直腸側位片</h3>
+<p>側位直腸 X 光通常顯示直腸和/或乙狀結腸中空氣的存在（箭頭）或缺失。</p>
+<hr>
+<h2 id="為什麼直腸空氣很重要">為什麼直腸空氣很重要</h2>
+<p>在機械性腸阻塞後的一段時間內，持續的蠕動會將阻塞點遠端的任何氣體排出。由於直腸是幾乎所有腸道阻塞點遠端的結構，直腸應該會被排空。<strong>直腸缺乏空氣可能是機械性腸阻塞的重要線索。</strong></p>
+<hr>
+<h2 id="upright-腹部">Upright 腹部</h2>
+<p><strong>目的：</strong></p>
+<ul>
+<li>偵測游離腹腔空氣（extraluminal air）</li>
+<li>識別腸道內的氣液水平</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p153_1.jpeg" alt="Upright Positioning"></p>
+<h3 id="fig-1214-upright-腹部姿勢">Fig. 12.14 Upright 腹部姿勢</h3>
+<p>患者站立或坐直，X 光束水平（平行於地板）。</p>
+<h3 id="左側臥位替代">左側臥位替代</h3>
+<p>若患者無法站立，可進行<strong>左側臥位</strong>（患者左側向下）替代 upright view。任何游離空氣會上升到右側（肝臟上方）。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p154_1.jpeg" alt="Left Lateral Decubitus"></p>
+<h3 id="fig-1215-左側臥位姿勢">Fig. 12.15 左側臥位姿勢</h3>
+<p>患者左側向下躺在檢查台上。任何游離空氣會分佈在腹腔最高點，即患者右側的肝臟上方。</p>
+<p><img src="/learning_radiology/images/ch12/ch12_p154_1.jpeg" alt="Free Air on Decubitus"></p>
+<h3 id="fig-1216-正常左側臥位腹部與游離空氣">Fig. 12.16 正常左側臥位腹部與游離空氣</h3>
+<p>(A) 患者左側向下臥在檢查台上進行水平 X 光曝光，任何游離空氣會分佈在腹腔最高點。
+此患者無游離空氣。
+(B) 另一位患者，有穿孔性潰瘍，可見游離空氣（FA）呈黑色新月形，位於肝臟邊緣外側。</p>
+<hr>
+<h2 id="box-121-在傳統-x-光片上看到氣液水平必須具備的條件">BOX 12.1 在傳統 X 光片上看到氣液水平必須具備的條件</h2>
+<ul>
+<li><strong>空氣</strong></li>
+<li><strong>液體</strong></li>
+<li><strong>水平 X 光束</strong>（平行於地板）</li>
+</ul>
+<hr>
+<h2 id="upright-或-supine-胸部">Upright 或 Supine 胸部</h2>
+<p><strong>目的：</strong></p>
+<ul>
+<li>偵測橫膈下游離空氣</li>
+<li>偵測可能類似的肺部肺炎</li>
+<li>發現肋膜積液（可能與腹腔內過程相關）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p155_1.jpeg" alt="Upright Chest Positioning"></p>
+<h3 id="fig-1217-upright-胸部姿勢">Fig. 12.17 Upright 胸部姿勢</h3>
+<p>患者站立或坐直，前胸壁最靠近 cassette。X 光束水平通過，這樣任何腹部游離空氣會上升到橫膈下方可見的位置。</p>
+<hr>
+<h2 id="腹部游離空氣">腹部游離空氣</h2>
+<p>在 Chapter 15 討論。</p>
+<h2 id="異常鈣化">異常鈣化</h2>
+<p>在 Chapter 16 討論。</p>
+<h3 id="常見非病理性鈣化">常見非病理性鈣化</h3>
+<h4 id="phleboliths靜脈石">Phleboliths（靜脈石）</h4>
+<ul>
+<li>小圓形鈣化，代表鈣化的靜脈血栓</li>
+<li>隨年齡增加，在女性骨盆靜脈中最常見</li>
+<li><strong>典型特徵：邊緣有透光區</strong>，可與輸尿管結石區分</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p156_1.jpeg" alt="Phleboliths"></p>
+<h3 id="fig-1218-phleboliths">Fig. 12.18 Phleboliths</h3>
+<p>靜脈石是主要在骨盆中發現的鈣化，隨女性年齡增加而常見。典型地有透光中心（箭頭）。</p>
+<h4 id="肋軟骨鈣化">肋軟骨鈣化</h4>
+<ul>
+<li>隨年齡增加而發生</li>
+<li>可類似腎臟或膽囊結石</li>
+<li>通常有不定形、斑點狀外觀</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p156_1.jpeg" alt="Calcified Rib Cartilages"></p>
+<h3 id="fig-1219-鈣化肋軟骨">Fig. 12.19 鈣化肋軟骨</h3>
+<p>肋軟骨鈣化（箭頭）在女性更常見，35 歲以下罕見。</p>
+<hr>
+<h2 id="器官肥大的辨識recognizing-organomegaly">器官肥大的辨識（Recognizing Organomegaly）</h2>
+<h3 id="肝臟liver">肝臟（Liver）</h3>
+<p><strong>正常：</strong></p>
+<ul>
+<li>肝臟正常將所有腸道氣體從右上象限排開</li>
+<li>Riedel lobe 是正常的解剖變異，是肝臟右葉向下延伸到髂嵴的舌狀突起</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p156_1.jpeg" alt="Riedel Lobe"></p>
+<h3 id="fig-1220-肝臟的-riedel-lobe">Fig. 12.20 肝臟的 Riedel Lobe</h3>
+<p>一種正常的解剖變異，尤其是女性，為肝臟右葉向下（箭頭）的舌狀投影。可模擬可觸及的肝臟腫塊。</p>
+<p><strong>肝腫大：</strong></p>
+<ul>
+<li>若肝臟將所有腸道從右上象限向下推移到骨盆並越過中線，應懷疑肝腫大</li>
+<li>傳統 X 光對評估肝臟大小效果不佳</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p157_1.jpeg" alt="Hepatomegaly"></p>
+<h3 id="fig-1221-肝腫大">Fig. 12.21 肝腫大</h3>
+<p>雖然傳統 X 光對評估肝臟大小效果不佳，但有時肝臟會大到即使在 plain films 上也明顯。若肝臟（L）將所有腸道從右上象限推移到骨盆（箭頭），則高度提示肝腫大。</p>
+<hr>
+<h3 id="脾臟spleen">脾臟（Spleen）</h3>
+<p><strong>正常：</strong></p>
+<ul>
+<li>成人脾臟約 12 cm 長</li>
+<li>通常不突出到第 12 後肋以下</li>
+<li>大小約等於左腎</li>
+</ul>
+<p><strong>脾腫大：</strong></p>
+<ul>
+<li>若脾臟明顯突出到第 12 後肋以下，且/或將正常位於左側的胃氣泡推向或越過中線，則脾臟可能已擴大</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p157_1.jpeg" alt="Splenomegaly"></p>
+<h3 id="fig-1222-脾腫大">Fig. 12.22 脾腫大</h3>
+<p>脾臟正常約 12 cm 長，通常不突出到第 12 後肋以下。若脾臟（白箭頭）明顯突出到第 12 後肋（黑箭頭）以下，且/或將正常位於左側的胃氣泡推向或越過中線，則脾臟可能已擴大。</p>
+<hr>
+<h3 id="腎臟kidneys">腎臟（Kidneys）</h3>
+<p><strong>正常：</strong></p>
+<ul>
+<li>若有足夠的腎周脂肪，腎臟輪廓可能在傳統 X 光片上部分可見</li>
+<li>腎臟長度約等於 4 個腰椎椎體的高度，或約 10-14 cm</li>
+<li>右腎因肝臟壓迫通常比左腎低</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p157_1.jpeg" alt="Position of Kidneys"></p>
+<h3 id="fig-1223-腎臟位置">Fig. 12.23 腎臟位置</h3>
+<p>靜脈腎盂造影（IVP）圖像。兩側腎臟輪廓（白箭頭）、輸尿管（黑箭頭）和膀胱（B）都可見。肝臟（L）正常使右腎比左腎位置更低。</p>
+<hr>
+<h3 id="膀胱urinary-bladder">膀胱（Urinary Bladder）</h3>
+<p><strong>正常：</strong></p>
+<ul>
+<li>若有足夠的膀胱外脂肪，通常可見至少膀胱頂部</li>
+<li>膀胱是橢圓形結構，長軸平行於骨盆長軸</li>
+<li>正常膀胱直徑：擴張時約有小蜜瓜大小，收縮時約有檸檬大小</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p158_1.jpeg" alt="Normal Urinary Bladder"></p>
+<h3 id="fig-1225-正常膀胱">Fig. 12.25 正常膀胱</h3>
+<p>骨盆近觀，膀胱輪廓因膀胱周脂肪而可見（白箭頭）。男性，乙狀結腸通常位於膀胱正上方（黑箭頭）。</p>
+<p><strong>膀胱擴大：</strong></p>
+<ul>
+<li>男性因攝護腺肥大引起的膀胱出口阻塞更常見，因此膀胱擴大在男性比女性更可能</li>
+</ul>
+<p><img src="/learning_radiology/images/ch12/ch12_p158_1.jpeg" alt="Distended Bladder and Enlarged Uterus"></p>
+<h3 id="fig-1226-擴張膀胱和增大子宫">Fig. 12.26 擴張膀胱和增大子宫</h3>
+<p>(A) 擴張膀胱（BL）可視為軟組織腫塊，從骨盆上升到下腹部，將腸道推向中腹部（箭頭）。
+(B) 子宮（U）輕度增大。可通過膀胱下方兩者之間的脂肪平面（箭頭）與膀胱區分。</p>
+<hr>
+<h2 id="take-home-points">TAKE HOME POINTS</h2>
+<ol>
+<li>腹部評估應聚焦於四個主要領域：<strong>氣體模式、游離空氣、軟組織腫塊或器官肥大、異常鈣化</strong></li>
+<li>正常情況下，空氣存在於<strong>胃和大腸</strong>（尤其是直腸乙狀結腸），而小腸通常可見 2-3 環的少量空氣</li>
+<li>正常情況下，胃中有氣液水平；小腸可能有 2-3 個氣液水平；大腸通常<strong>沒有</strong>氣液水平</li>
+<li>急性腹部系列可能包括：仰臥腹部、俯臥腹部（或替代的側位直腸）、Upright 腹部（或替代的左側臥位）、Upright 胸部（或替代的仰臥胸部）</li>
+<li>仰臥腹部 X 光是腸道氣體模式的 scout film，可用於識別鈣化和偵測器官肥大或軟組織腫塊</li>
+<li>俯臥位允許空氣進入直腸乙狀結腸，這對識別腸道機械性阻塞很重要</li>
+<li>Upright 腹部可顯示腸道內的氣液水平或游離腹腔空氣</li>
+<li>Upright 胸部 X 光可顯示橫膈下游離空氣、肋膜積液（可能提示腹腔內病變的性質和存在）或肺炎（可類似急性腹部）</li>
+<li>CT、超聲和 MRI 基本上已取代傳統 X 光片在評估器官肥大或腹部軟組織腫塊方面的作用</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Supine View</td>
+          <td>仰臥位</td>
+      </tr>
+      <tr>
+          <td>Prone View</td>
+          <td>俯臥位</td>
+      </tr>
+      <tr>
+          <td>Upright View</td>
+          <td>直立位</td>
+      </tr>
+      <tr>
+          <td>Decubitus View</td>
+          <td>側臥位</td>
+      </tr>
+      <tr>
+          <td>Scout Film</td>
+          <td>Scout 片</td>
+      </tr>
+      <tr>
+          <td>Distended</td>
+          <td>膨脹</td>
+      </tr>
+      <tr>
+          <td>Dilated</td>
+          <td>擴張</td>
+      </tr>
+      <tr>
+          <td>Haustral Markings</td>
+          <td>結腸袋</td>
+      </tr>
+      <tr>
+          <td>Valvulae Conniventes</td>
+          <td>小腸瓣</td>
+      </tr>
+      <tr>
+          <td>Aerophagia</td>
+          <td>吞氣症</td>
+      </tr>
+      <tr>
+          <td>Air-Fluid Level</td>
+          <td>氣液水平</td>
+      </tr>
+      <tr>
+          <td>Free Air</td>
+          <td>游離空氣</td>
+      </tr>
+      <tr>
+          <td>Phlebolith</td>
+          <td>靜脈石</td>
+      </tr>
+      <tr>
+          <td>Organomegaly</td>
+          <td>器官肥大</td>
+      </tr>
+      <tr>
+          <td>Hepatomegaly</td>
+          <td>肝腫大</td>
+      </tr>
+      <tr>
+          <td>Splenomegaly</td>
+          <td>脾腫大</td>
+      </tr>
+      <tr>
+          <td>Riedel Lobe</td>
+          <td>Riedel 葉</td>
+      </tr>
+      <tr>
+          <td>Psoas Muscles</td>
+          <td>腰肌</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="case-quiz-12">Case Quiz 12</h2>
+<p><strong>問題：</strong> 這是一位 45 歲男性，有已知白血病病史。為腹部不適進行傳統腹部 X 光檢查，顯示 upright 腹部視圖。腹部觸診異常。這個 X 光片提示哪些異常？</p>
+<p><strong>答案：</strong> 腸道氣體模式提示<strong>肝脾腫大</strong>，符合患者已知白血病診斷。增大的脾臟將胃氣泡推向中線（實心黑箭頭）。脾曲也被增大的脾臟向下壓迫（虛線黑箭頭），突出到第 12 肋以下（實心白箭頭）。此外，增大的肝臟將結腸肝曲向下壓迫幾乎到骨盆（虛線白箭頭）。腸道位移可提示器官肥大。</p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

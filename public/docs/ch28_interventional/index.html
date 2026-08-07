@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH28 Image-Guided Interventions in Diagnosis and Treatment - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch28-image-guided-interventions-in-diagnosis-and-treatment">CH28 Image-Guided Interventions in Diagnosis and Treatment</h1>
+<h2 id="介入放射學影像導引介入治療">介入放射學：影像導引介入治療</h2>
+<p><img src="/learning_radiology/images/ch28/ch28_p385_1.jpeg" alt="CH28 封面"></p>
+<hr>
+<h2 id="章節摘要">章節摘要</h2>
+<p>本章介紹**介入放射學（Interventional Radiology）**的核心概念，涵蓋微創影像導引診斷與治療技術。從血管通路建立、肺栓塞處理、腫瘤消融到血管修復，系統性講解各種常見介入手術的適應症、操作流程、效益與風險。</p>
+<hr>
+<h2 id="重點速覽">重點速覽</h2>
+<ul>
+<li><strong>微創治療</strong>：影像導引減少手術創傷，加快恢復</li>
+<li><strong>核心技術</strong>：Seldinger 技術（經皮穿刺血管置管）</li>
+<li><strong>重要原則</strong>：每項手術需評估風益比（風險 vs. 效益）</li>
+</ul>
+<hr>
+<h2 id="1-肺栓塞血栓溶解術pulmonary-embolism-thrombolysis">1. 肺栓塞：血栓溶解術（Pulmonary Embolism: Thrombolysis）</h2>
+<h3 id="定義與分類">定義與分類</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>定義</th>
+          <th>治療方向</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>大量肺栓塞（Massive PE）</strong></td>
+          <td>持續性低血壓</td>
+          <td>首選靜脈血栓溶解，無禁忌症者</td>
+      </tr>
+      <tr>
+          <td><strong>次大量肺栓塞（Submassive PE）</strong></td>
+          <td>無血流動力學不穩定</td>
+          <td>傳統抗凝，<strong>高風險特徵者</strong>考慮導管治療</td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>高風險特徵</strong>（可能從次大量進展為大量）：</p>
+<ul>
+<li>生物標記升高（troponin、BNP）</li>
+<li>影像顯示右心負擔（right heart strain）</li>
+</ul>
+<h3 id="重要觀念important-points">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p><strong>大量肺栓塞的第一線治療</strong>：靜脈血栓溶解（IV thrombolysis），使用 tPA（大劑量組織型纤溶酶原激活劑）溶解血栓。</p>
+</blockquote>
+<h3 id="導管直接血栓溶解術catheter-directed-thrombolysis">導管直接血栓溶解術（Catheter-Directed Thrombolysis）</h3>
+<p><strong>操作流程</strong>：</p>
+<ol>
+<li>螢光透視導引下，導管從股靜脈或內頸靜脈進入</li>
+<li>導管通過心臟進入肺動脈</li>
+<li>多孔導管置於血栓內，持續灌注溶栓藥物</li>
+<li>超音波輔助導管可加速血栓溶解</li>
+<li>亦可使用碎片化或抽吸血栓的裝置</li>
+</ol>
+<p><strong>效益</strong>：</p>
+<ul>
+<li>快速降低右心壓力</li>
+<li>大量肺栓塞且有禁忌症時可挽救生命</li>
+</ul>
+<p><strong>風險</strong>：</p>
+<ul>
+<li>遠端出血（藥物經肺靜脈→左心→全身）</li>
+<li>心律不整</li>
+<li>肺动脉、心臟瓣膜或心肌損傷</li>
+</ul>
+<p><img src="/learning_radiology/images/ch28/ch28_p386_1.jpeg" alt="Fig. 28.4 肺栓塞血栓移除術"></p>
+<h3 id="fig-284-pulmonary-embolism-with-thrombectomy">Fig. 28.4 Pulmonary Embolism with Thrombectomy</h3>
+<p>肺栓塞血栓移除術。45歲女性，胸部疼痛與呼吸困難。（A）CT 血管攝影顯示馬鞍形肺栓塞（實線箭頭）及雙側肺葉栓塞（虛線箭頭）。（B）經皮機械血栓移除術後，無殘留肺栓塞（箭頭）。</p>
+<hr>
+<h2 id="2-肺栓塞下腔靜脈過濾器ivc-filter">2. 肺栓塞：下腔靜脈過濾器（IVC Filter）</h2>
+<h3 id="適應症">適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>抗凝血劑禁忌</td>
+          <td>肺栓塞且無法使用抗凝血劑</td>
+      </tr>
+      <tr>
+          <td>抗凝血治療中惡化</td>
+          <td>靜脈血栓栓塞疾病持續進展</td>
+      </tr>
+      <tr>
+          <td>大量肺栓噬後</td>
+          <td>預期傳統療法效益降低</td>
+      </tr>
+      <tr>
+          <td>慢性復發性肺栓塞</td>
+          <td>抗凝血療法失敗</td>
+      </tr>
+      <tr>
+          <td><strong>非適應症</strong></td>
+          <td>無法進入 IVC 或靜脈口徑不合（太大/太小）</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>放置位置</strong>：腎靜脈入口下方的 infra-renal IVC（促進濾器内血栓溶解並防止濾器血栓形成）</p>
+</blockquote>
+<h3 id="操作流程">操作流程</h3>
+<ol>
+<li>頸靜脈或股靜脈穿刺（首選右側）</li>
+<li>診斷導管進行 IVC 靜脈造影</li>
+<li>確認靜脈解剖、腎靜脈位置、IVC 口徑</li>
+<li>置換為濾器傳送鞘，釋放濾器</li>
+<li>術後造影確認位置</li>
+</ol>
+<h3 id="重要觀念important-points-1">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p><strong>濾器可回收</strong>：若不再需要過濾，應及時回收以減少併發症（濾器斷裂、遷移、腔壁穿孔）</p>
+<p><strong>逆向結果</strong>：IVC 濾器與下肢深靜脈血栓風險增加有關</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p387_1.jpeg" alt="Fig. 28.5 下腔靜脈濾器"></p>
+<h3 id="fig-285-inferior-vena-caval-filter">Fig. 28.5 Inferior Vena Caval Filter</h3>
+<p>下腔靜脈濾器。（A）下腹部 X 光顯示濾器（實線箭頭）部署於 IVC 内，鉤狀設計固定以防遷移。虛線箭頭為血流方向。（B）冠狀對比增強 CT 顯示腎靜脈位置（虛線箭頭）。</p>
+<hr>
+<h2 id="3-影像導引切片image-guided-biopsy">3. 影像導引切片（Image-Guided Biopsy）</h2>
+<h3 id="適應症-1">適應症</h3>
+<ul>
+<li>先前影像發現病灶的微創取樣</li>
+<li>病理診斷不明需確診</li>
+</ul>
+<h3 id="取樣技術">取樣技術</h3>
+<table>
+  <thead>
+      <tr>
+          <th>技術</th>
+          <th>針具</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>細針抽吸（FNA）</strong></td>
+          <td>25G 細針</td>
+          <td>來回移動收集細胞（甲狀腺結節常用）</td>
+      </tr>
+      <tr>
+          <td><strong>核心切片（Core Biopsy）</strong></td>
+          <td>18G 粗針</td>
+          <td>取出小塊組織</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>同軸系統（Coaxial System）</strong>：大針置於病灶内，小針/設備通過大針取樣，減少穿刺次數</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p388_1.jpeg" alt="Fig. 28.6 斷裂 IVC 濾器回收"></p>
+<h3 id="fig-286-retrieval-of-a-fractured-ivc-filter">Fig. 28.6 Retrieval of a Fractured IVC Filter</h3>
+<p>斷裂 IVC 濾器回收。（A）初始影像顯示濾器支腳斷裂（箭頭）。（B）經血管鞘操作，先捕捉並移除濾器主體，再取出斷裂支腳（橢圓），無殘留碎片。</p>
+<hr>
+<h2 id="4-肺結節影像導引切片">4. 肺結節：影像導引切片</h2>
+<h3 id="操作要點">操作要點</h3>
+<ol>
+<li><strong>選擇最佳顯像 modality</strong>（CT 或超聲）</li>
+<li>規劃皮膚穿刺點→結節的路徑</li>
+<li>避開血管、神經，減少胸膜穿刺次數</li>
+<li>影像導引確認針尖在病灶内</li>
+<li>可同時留置**游離標記（fiducial marker）**供日後放射治療定位</li>
+</ol>
+<h3 id="風險">風險</h3>
+<ul>
+<li>氣胸（最常見）、血胸、肺出血、胸壁血腫</li>
+<li>肋間神經損傷</li>
+<li><strong>空氣栓塞</strong>（極罕見）</li>
+</ul>
+<blockquote>
+<p><strong>氣胸處理</strong>：小而穩定者保守觀察；大或有症狀或持續增大者需放置胸管</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p389_1.jpeg" alt="Fig. 28.7 細針抽吸與核心切片"></p>
+<h3 id="fig-287-fine-needle-aspiration-and-core-biopsy-us">Fig. 28.7 Fine Needle Aspiration and Core Biopsy, US</h3>
+<p>細針抽吸與核心切片。（A）超聲導引使用細針（箭頭）在病灶内來回移動收集細胞。（B）核心切片使用較粗的針（箭頭）取出小塊組織。N = 甲狀腺結節。</p>
+<hr>
+<h2 id="5-肝腎肺腫瘤熱消融thermal-ablation">5. 肝/腎/肺腫瘤：熱消融（Thermal Ablation）</h2>
+<h3 id="消融類型">消融類型</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>原理</th>
+          <th>應用</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>射頻消融（RFA）</strong></td>
+          <td>組織加熱</td>
+          <td>肝、肺、腎腫瘤</td>
+      </tr>
+      <tr>
+          <td><strong>微波消融（MWA）</strong></td>
+          <td>組織加熱（更快）</td>
+          <td>肝腫瘤首選</td>
+      </tr>
+      <tr>
+          <td><strong>冷凍消融（Cryoablation）</strong></td>
+          <td>組織冷卻（細胞毒性）</td>
+          <td>腎腫瘤（可監控消融區）</td>
+      </tr>
+      <tr>
+          <td><strong>化學消融</strong></td>
+          <td>乙醇/醋酸注射</td>
+          <td>偶用於肝腫瘤</td>
+      </tr>
+      <tr>
+          <td><strong>不可逆電穿孔（IRE）</strong></td>
+          <td>破壞細胞膜</td>
+          <td>新技術</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="適應症-2">適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>腫瘤類型</th>
+          <th>消融適應</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>肺腫瘤</strong></td>
+          <td>早期 NSCLC（無法手術或拒絕手術）；寡轉移（肺轉移灶體積小）</td>
+      </tr>
+      <tr>
+          <td><strong>肝腫瘤</strong></td>
+          <td>小型肝細胞癌（≤3cm）；無法手術的寡轉移；肝移植橋接治療</td>
+      </tr>
+      <tr>
+          <td><strong>腎腫瘤</strong></td>
+          <td>小型腎臟腫塊，身體狀況不適合手術；需保留腎實質；拒絕手術</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="重要觀念important-points-2">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p><strong>消融邊緣</strong>：建議覆蓋可見腫瘤邊界外至少 <strong>1cm</strong>（肝細胞癌標準），以減少不完全消融或殘留腫瘤的機會</p>
+</blockquote>
+<h3 id="效益與風險">效益與風險</h3>
+<p><strong>效益</strong>：微創，可避免手術，減少發病率</p>
+<p><strong>風險</strong>：感染、出血、鄰近組織/器官熱損傷、腫瘤種植（爭議性）</p>
+<p><img src="/learning_radiology/images/ch28/ch28_p390_1.jpeg" alt="Fig. 28.8 肺結節切片"></p>
+<h3 id="fig-288-pulmonary-nodule-biopsy">Fig. 28.8 Pulmonary Nodule Biopsy</h3>
+<p>肺結節切片。76歲吸煙者，左下葉結節。（A）切片針（虛線箭頭）從後方路徑穿過結節。術後 CT 顯示游離標記（實線箭頭）置於病灶區域。（B）術後胸片顯示兩個游離標記（實線箭頭）位於切片結節區域，伴輕微術後出血。</p>
+<hr>
+<h2 id="6-肝腫瘤熱消融術">6. 肝腫瘤熱消融術</h2>
+<p><img src="/learning_radiology/images/ch28/ch28_p391_1.jpeg" alt="Fig. 28.9 肝細胞癌消融術"></p>
+<h3 id="fig-289-pre--and-postablation-of-a-hepatocellular-carcinoma-hcc">Fig. 28.9 Pre- and Postablation of a Hepatocellular Carcinoma (HCC)</h3>
+<p>肝細胞癌消融前後。（A）62歲 C 型肝炎男性，動期期對比增強 T1 強化病灶（箭頭）。（B）微波消融術中 CT 定位，消融探針（箭頭）植入腫瘤（圓圈）內。（C）消融後 CT 顯示地圖狀低衰減區，周邊強化環（箭頭）代表術後預期變化。</p>
+<hr>
+<h2 id="7-門脈高壓經頸靜脈肝內門系統分流術tips">7. 門脈高壓：經頸靜脈肝內門系統分流術（TIPS）</h2>
+<h3 id="定義">定義</h3>
+<p>TIPS = Transjugular Intrahepatic Portosystemic Shunt
+微創手術，透過建立門靜脈-肝靜脈分流通道，降低門脈壓力，使血液繞過病變肝臟直接回流心臟。</p>
+<h3 id="主要適應症">主要適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>靜脈曲張出血</strong></td>
+          <td>內視鏡及藥物治療無效的復發性出血</td>
+      </tr>
+      <tr>
+          <td><strong>腹水</strong></td>
+          <td>肝硬化引起的復發性/頑固性腹水</td>
+      </tr>
+      <tr>
+          <td><strong>肝性胸水</strong></td>
+          <td>內科管理無效的肝性胸腔積液</td>
+      </tr>
+      <tr>
+          <td><strong>Budd-Chiari 症候群</strong></td>
+          <td>肝充血治療</td>
+      </tr>
+      <tr>
+          <td><strong>門靜脈血栓</strong></td>
+          <td>血栓移除/溶栓的通路</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="操作流程-1">操作流程</h3>
+<ol>
+<li>右頸內靜脈穿刺</li>
+<li>導管進入肝靜脈（通常右肝靜脈）</li>
+<li>彎曲套管引導長針穿刺肝實質（從肝靜脈向門靜脈前進）</li>
+<li>確認門靜脈置換後，導絲穿過並置放支架</li>
+<li>測量術前後門脈與右心房壓力梯度</li>
+<li><strong>目標</strong>：門脈壓力梯度降至 <strong>&lt;12 mmHg</strong></li>
+</ol>
+<h3 id="重要觀念important-points-3">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p>**肝性腦病變（Hepatic Encephalopathy）**是常見術後併發症：血液繞過肝臟未被解毒，氨等副產物增加。多可藥物控制。</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p392_1.jpeg" alt="Fig. 28.10 肝硬化與靜脈曲張"></p>
+<h3 id="fig-2810-cirrhosis-and-varices">Fig. 28.10 Cirrhosis and Varices</h3>
+<p>肝硬化與靜脈曲張。55歲女性，有肝硬化及靜脈曲張出血病史。（A）對比增強 MRI 顯示大型食道旁靜脈曲張（虛線輪廓）。（B）胃靜脈曲張（圓圈）。L = 肝臟呈結節狀輪廓，符合肝硬化。</p>
+<p><img src="/learning_radiology/images/ch28/ch28_p393_1.jpeg" alt="Fig. 28.11 TIPS 示意圖"></p>
+<h3 id="fig-2811-tips-illustration">Fig. 28.11 TIPS Illustration</h3>
+<p>TIPS 示意圖。圖示經頸靜脈肝內門系統分流術（TIPS）的解剖位置。分流術本身是連接肝靜脈（通常右肝靜脈）與門靜脈（通常右分支）的支架。門靜脈血液可繞過肝實質（通常因肝硬化而有阻力），通過支架進入肝靜脈，回流至 IVC 和右心。</p>
+<p><img src="/learning_radiology/images/ch28/ch28_p394_1.jpeg" alt="Fig. 28.12 TIPS 手術過程"></p>
+<h3 id="fig-2812-transjugular-intrahepatic-portosystemic-shunt-tips-procedure">Fig. 28.12 Transjugular Intrahepatic Portosystemic Shunt (TIPS) Procedure</h3>
+<p>TIPS 手術。（A）導管（白箭頭）已放置於連接肝靜脈、穿過肝實質至門靜脈的 TIPS 通道内。顯影顯示胃左靜脈（黑虛線箭頭）及胃靜脈曲張（黑實線箭頭），因門脈壓升高而顯影。（B）支架（箭頭）已放置於連接肝靜脈與門靜脈實質通道内。靜脈曲張不再顯影（橢圓），表示壓力梯度desired physiologic change 達到。</p>
+<hr>
+<h2 id="8-膿瘡經皮膿瘡抽吸與引流管放置">8. 膿瘡：經皮膿瘡抽吸與引流管放置</h2>
+<h3 id="適應症-3">適應症</h3>
+<blockquote>
+<p><strong>任何複雜液體集合</strong>，影像診斷為膿瘡或疑似膿瘡，且有液態成分可引流者，均為影像導引抽吸/引流的候選。</p>
+</blockquote>
+<p><strong>常見引流位置</strong>：縱隔、腹腔（腹膜內/後）、骨盆腔、臀部、肝、腎、脾</p>
+<h3 id="操作流程-2">操作流程</h3>
+<ol>
+<li>術前影像評估液體量是否足夠安全引流</li>
+<li>局部麻醉後，影像導引穿刺針穿入集合腔</li>
+<li>確認位置（抽吸出液體）</li>
+<li>置入導絲，擴張通道</li>
+<li>引流導管沿導絲置入膿腔，製作鎖定環（retention loop）</li>
+<li>縫線固定，連接引流袋</li>
+<li><strong>拔管條件</strong>：症狀緩解、退燒、實驗室值正常、每日引流量 &lt;10mL</li>
+</ol>
+<h3 id="效益與風險-1">效益與風險</h3>
+<p><strong>效益</strong>：提供診斷資訊、治愈性治療，可避免手術</p>
+<p><strong>風險</strong>：</p>
+<ul>
+<li>感染擴散（敗血症、腹膜炎、縱隔炎）</li>
+<li>出血（血腫、腹腔積血、血胸）</li>
+<li>瘻管形成</li>
+</ul>
+<p><img src="/learning_radiology/images/ch28/ch28_p395_1.jpeg" alt="Fig. 28.13 肝膿瘡引流"></p>
+<h3 id="fig-2813-hepatic-abscess-with-drain">Fig. 28.13 Hepatic Abscess with Drain</h3>
+<p>肝膿瘡與引流。（A）74歲男性對比增強 CT 顯示大型肝膿瘡（箭頭）。（B）超聲導引下，豬尾巴引流導管（箭頭）置入膿腔，持續引流並同時抗生素治療。（C）2個月後 CT 顯示膿瘡已消退。</p>
+<hr>
+<h2 id="9-胃腸道出血血管造影與栓塞">9. 胃腸道出血：血管造影與栓塞</h2>
+<h3 id="適應症-4">適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>陽性出血掃描</td>
+          <td>CTA 或標記紅血球掃描顯示活動性下消化道出血</td>
+      </tr>
+      <tr>
+          <td>內視鏡無法控制的活動性上消化道出血</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>大量下消化道出血伴血流動力學不穩定</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>持續有症狀性貧血，需頻繁輸血</td>
+          <td></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="操作流程-3">操作流程</h3>
+<ol>
+<li>術前 CTA 或標記 RBC 掃描定位出血</li>
+<li>动脉穿刺，目標血管造影</li>
+<li>若陰性，逐步檢查各主要分支</li>
+<li><strong>上消化道</strong>：可預防性栓塞（側枝循環豐富）</li>
+<li><strong>下消化道</strong>：通常只在確認出血源後才栓塞（缺血風險較高）</li>
+<li>栓塞材料選擇：金屬線圈、氰基丙烯酸酯膠、Gelfoam</li>
+<li>術後造影確認止血</li>
+</ol>
+<h3 id="重要觀念important-points-4">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p>GI 血管造影與栓塞可提供出血位置的診斷確認，並可進行干預治療，在嚴重 GI 出血中可挽救生命。</p>
+</blockquote>
+<h3 id="風險-1">風險</h3>
+<ul>
+<li>標準血管造影風險（血管夾層、出血、血腫）</li>
+<li><strong>非目標栓塞</strong></li>
+<li><strong>缺血/腸梗塞</strong>（下消化道栓塞風險更高，因側枝循環較少）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch28/ch28_p396_1.jpeg" alt="Fig. 28.14 CT 血管造影顯示下消化道出血"></p>
+<h3 id="fig-2814-ct-angiogram-showing-lower-gi-bleed">Fig. 28.14 CT Angiogram Showing Lower GI Bleed</h3>
+<p>CT 血管造影顯示下消化道出血。36歲男性，直腸鮮血。（A）腹部/骨盆腔 CTA 顯示終末迴腸局部活動性顯影劑外滲（實線箭頭）。盲腸擴張，含糞便和血液製品密度（虛線箭頭）。（B）數位減影造影顯示迴結腸动脉分支局部顯影（圓圈），對應 CTA 上活動性出血區域。（C）線圈栓塞術後，出血血管不再顯影（圓圈），無進一步外滲。</p>
+<hr>
+<h2 id="10-阻塞性泌尿道病變經皮腎造口術pcn輸尿管造口術pcnu">10. 阻塞性泌尿道病變：經皮腎造口術（PCN）/輸尿管造口術（PCNU）</h2>
+<h3 id="適應症-5">適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>腎積水</td>
+          <td>伴/不伴腎衰竭、感染、結石、惡性腫瘤或發炎</td>
+      </tr>
+      <tr>
+          <td>尿液轉流</td>
+          <td>輸尿管破裂、漏瘻、與鄰近器官形成瘻管</td>
+      </tr>
+      <tr>
+          <td>術前通道</td>
+          <td>輸尿管整形或腎結石手術前建立通道</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="操作流程-4">操作流程</h3>
+<ol>
+<li>超聲/螢光透視導引確認最佳進入路徑（目標腎盞）</li>
+<li>穿刺針沿麻醉通道進入腎盞（確認抽出尿液）</li>
+<li>導絲置入腎盂，擴張通道</li>
+<li><strong>PCN</strong>：腎造口導管置入，腎盂内形成鎖定環，外部連接引流袋</li>
+<li><strong>PCNU</strong>：導管穿過狹窄/阻塞段，膀胱内形成第二個鎖定環</li>
+<li>固定導管，連接引流袋</li>
+</ol>
+<h3 id="重要觀念important-points-5">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p>PCN 和 PCNU 放置可提供阻塞性泌尿道病變的症狀緩解；可用於尿液轉流； Decompress 阻塞的集尿系統；或作為微創方式的術前通道。</p>
+</blockquote>
+<h3 id="風險-2">風險</h3>
+<ul>
+<li>出血、血腫、腹腔積血</li>
+<li>菌血症（感染擴散）</li>
+<li>腹膜炎</li>
+<li>氣胸（高位穿刺穿過胸膜時）</li>
+<li>腎出血、假性动脉瘤、動靜脈瘻（可能需額外手術/栓塞治療）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch28/ch28_p397_1.jpeg" alt="Fig. 28.15 腎造口管"></p>
+<h3 id="fig-2815-percutaneous-nephrostomy-tubes">Fig. 28.15 Percutaneous Nephrostomy Tubes</h3>
+<p>經皮腎造口管。（A）PCN 從皮膚進入，通過後腹膜（箭頭），從下盞進入腎臟，腎盂内有鎖定環（方形）。（B）PCNU 外部路徑與 PCN 相似（黑箭頭），但内部組件更長延伸至輸尿管（白實線箭頭）至膀胱。腎盂（方形）和膀胱（白虛線箭頭）内各有鎖定環。（C）Double-J 支架（實線箭頭）可由泌尿科醫師從尿道逆行放置，或由介入放射科醫師從順行途徑放置（如圖）。膀胱（虛線箭頭）和腎盂（方形）内各有鎖定環，僅允許內部引流。</p>
+<hr>
+<h2 id="11-主動脈瘤血管內主動脈瘤修復術evar">11. 主動脈瘤：血管內主動脈瘤修復術（EVAR）</h2>
+<h3 id="定義-1">定義</h3>
+<p><strong>主動脈瘤</strong>：主動脈局部或節段性擴張，為血管壁三層全部弱化所致。</p>
+<ul>
+<li><strong>真性主動脈瘤</strong>：直徑超過正常主動脈 1.5-2 倍</li>
+<li><strong>修復適應症</strong>：男性≥5.5cm，女性≥5.0cm；或短期內增大</li>
+</ul>
+<h3 id="重要觀念important-points-6">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p><strong>小型主動脈瘤</strong>：定期影像監測（增大時破裂風險增加）。干預時機：男性直徑≥5.5cm 或女性≥5.0cm，或短期內快速生長。</p>
+</blockquote>
+<h3 id="適應症-6">適應症</h3>
+<table>
+  <thead>
+      <tr>
+          <th>適應症</th>
+          <th>尺寸/條件</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>無症狀胸/腹主動脈瘤</td>
+          <td>男性≥5.5cm，女性≥5.0cm；生長率&gt;1cm/年或&gt;0.5cm/6月</td>
+      </tr>
+      <tr>
+          <td>有症狀胸/腹主動脈瘤</td>
+          <td>無論尺寸大小</td>
+      </tr>
+      <tr>
+          <td>已確認或即將破裂的胸/腹主動脈瘤</td>
+          <td></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="操作流程-5">操作流程</h3>
+<ol>
+<li>術前 CTA 或 MRA 全面評估主動脈瘤</li>
+<li>單側或雙側股动脉穿刺（Seldinger 技術）</li>
+<li>標記導管置入，進行主動脈造影</li>
+<li>測量所需支架移植長度</li>
+<li>沿硬導絲釋放支架移植（endograft）</li>
+<li>確保重要分支（腎动脉、腸系膜上动脉）未被阻塞</li>
+<li>術後主動脈造影確認無滲漏</li>
+</ol>
+<blockquote>
+<p><strong>內漏（Endoleak）</strong>：血流持續進入被隔離的瘤囊（通常是腰动脉或下腸系膜动脉）</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p398_1.jpeg" alt="Fig. 28.16 EVAR"></p>
+<h3 id="fig-2816-endovascular-aneurysm-repair-evar">Fig. 28.16 Endovascular Aneurysm Repair (EVAR)</h3>
+<p>血管內主動脈瘤修復術（EVAR）。65歲男性，腹主動脈瘤（AAA）逐漸增大。（A）CTA 冠狀圖像顯示梭形腎下 AAA（實線箭頭），最大徑 6.5cm（前後徑）。瘤囊因周邊血栓而不完全顯影。腎动脉水平以上可見正常主動脈口徑（虛線箭頭）。（B）術後 CTA 顯示覆膜支架（虛線箭頭）延伸覆蓋瘤囊上方和下方（實線箭頭），將瘤囊與血流隔離。（C）術後彩色 3D 重建顯示主動脈覆膜部分（白虛線箭頭）、被隔離的瘤囊輪廓（藍色箭頭）、及雙側髂动脉內的支架延伸（白實線箭頭）。</p>
+<h3 id="效益與風險-2">效益與風險</h3>
+<p><strong>效益</strong>：微創、術中失血少、住院時間短，適當選擇患者可達到與開放手術相當的效果</p>
+<p><strong>風險</strong>：</p>
+<ul>
+<li><strong>程序性</strong>：动脉穿孔、器官缺血、腹股溝/後腹膜血腫</li>
+<li><strong>裝置相關</strong>：支架移位、斷裂、血栓形成/狹窄、內漏</li>
+</ul>
+<hr>
+<h2 id="12-子宮肌瘤子宮肌瘤栓塞術ufe">12. 子宮肌瘤：、子宮肌瘤栓塞術（UFE）</h2>
+<h3 id="定義-2">定義</h3>
+<p><strong>子宫肌瘤（Leiomyomas/Uterine Fibroids）</strong>：良性子宫腫瘤</p>
+<p><strong>症狀</strong>：經血過多（月經過多或月經過多合併陰道出血）、腹脹、沈重感/不適、泌尿症狀、性交疼痛、不孕</p>
+<h3 id="適應症-7">適應症</h3>
+<p>有症狀子宫肌瘤女性的經血過多、腹/骨盆腔疼痛/壓力/不適、頻尿或尿瀦留、性交疼痛</p>
+<h3 id="重要觀念important-points-7">重要觀念（IMPORTANT POINTS）</h3>
+<blockquote>
+<p><strong>UFE 不適用於孕婦</strong>。計劃近期懷孕者一般不建議（對生育能力的影響仍有爭議）。</p>
+<p><strong>禁忌</strong>：疑似子宫平滑肌肉瘤；可能有其他原因造成子宫出血（如子宫内膜癌）</p>
+<p><strong>疼痛控制</strong>：術中/術後疼痛管理非常重要（中度至重度痙攣常見，可使用抗炎藥和類鴉片藥物）</p>
+</blockquote>
+<h3 id="操作流程-6">操作流程</h3>
+<ol>
+<li>術前評估：首選含釓對比劑骨盆 MRI</li>
+<li>雙側髂內动脉前支、子宮动脉造影</li>
+<li>雙側子宫动脉注入栓塞材料（ tris-acryl 明膠微球最常用）</li>
+<li>直到動脉内血流停滯為止</li>
+<li>術後追蹤：骨盆 MRI + 臨床評估</li>
+</ol>
+<h3 id="效益與風險-3">效益與風險</h3>
+<p><strong>效益</strong>：微創治療子宫肌瘤，緩解症狀</p>
+<p><strong>風險</strong>：</p>
+<ul>
+<li>標準动脉介入風險（出血、感染、血管損傷）</li>
+<li>子宮內膜炎、缺血、壞死（可能需手術/切除 子宮，嚴重可危及生命）</li>
+<li><strong>停經/過早停經</strong>（年齡接近更年期者風險增加，可能因卵巢意外栓塞）</li>
+<li>肌瘤排出（黏膜下/內膜腔肌瘤缺血壞死後剝落）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch28/ch28_p399_1.jpeg" alt="Fig. 28.17 子宮肌瘤與 UFE"></p>
+<h3 id="fig-2817-uterine-fibroids-and-uterine-fibroid-embolization-ufe">Fig. 28.17 Uterine Fibroids and Uterine Fibroid Embolization (UFE)</h3>
+<p>子宫肌瘤与子宫肌瘤栓塞术。（A）44岁女性，T1 强化 MRI 显示多个低强化子宫肿块（箭头），符合子宫肌瘤。（B）选择性左子宫动脉造影显示明显的动脉充盈子宫肌瘤（黑实线箭头），与术前 MRI 相关。（C）UFE 后 4 个月随访 MRI 显示肌瘤缩小（箭头）且不再强化，符合肌瘤已发生坏死。</p>
+<hr>
+<h2 id="13-急性缺血性腦中風機械取栓術mechanical-thrombectomy">13. 急性缺血性腦中風：機械取栓術（Mechanical Thrombectomy）</h2>
+<h3 id="定義-3">定義</h3>
+<p><strong>腦中風（Stroke）</strong>：腦組織因出血或缺血性損傷而死亡，可導致永久性神經功能缺損或死亡。</p>
+<h3 id="適應症符合以下條件者">適應症（符合以下條件者）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>條件</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>良好的中風前功能狀態</td>
+          <td></td>
+      </tr>
+      <tr>
+          <td>大血管阻塞</td>
+          <td>內頸动脉、大腦中动脉或其第一分支</td>
+      </tr>
+      <tr>
+          <td>症狀發作 &lt;6 小時內</td>
+          <td>或靜脈溶栓無效（4.5 小時內接受 tPA）</td>
+      </tr>
+      <tr>
+          <td>無大範圍核心梗塞或出血</td>
+          <td>影像確認</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><em>後循環和部分前循環腦中風的手術窗口可能更長</em></p>
+</blockquote>
+<h3 id="操作流程-7">操作流程</h3>
+<ol>
+<li>術前影像至關重要：非對比 CT、CTA、CT/MRI 灌注成像</li>
+<li>動脉穿刺，導管進入患側內頸动脉</li>
+<li>進行血管造影，確認血栓位置</li>
+<li>微導管穿過血栓，支架回收裝置（stent retriever）展開</li>
+<li>支架與血栓結合，等待一段時間後回撤</li>
+<li>吸引系統亦可用於抽吸血栓</li>
+<li>術後血管造影確認血管再通</li>
+<li>追蹤 CT 評估腦實質變化（如出血轉化）</li>
+</ol>
+<blockquote>
+<p><strong>Stent Retriever</strong>：永久融合在長導絲上的小型支架。展開覆蓋血栓後，支架與血栓結合，可取出時一并帶出。大多數裝置可單次手術使用 3 次。</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch28/ch28_p400_1.jpeg" alt="Fig. 28.18 栓塞性腦中風取栓治療"></p>
+<h3 id="fig-2818-embolic-stroke-treated-with-thrombectomy">Fig. 28.18 Embolic Stroke Treated with Thrombectomy</h3>
+<p>栓塞性腦中風取栓治療。患者因急性腦中風症狀就診。（A）選擇性右頸內动脉（ICA）血管造影顯示右大腦中动脉（MCA）突然中斷（箭頭），大部分 MCA 分佈區域無血流。對應閉塞性血栓。（B）同一患者機械取栓術後，右 ICA 血管造影顯示整個右 MCA 分佈區域灌注（虛線箭頭），超出先前閉塞點（實線箭頭），表示技術上成功。L = 左；R = 右。</p>
+<h3 id="效益與風險-4">效益與風險</h3>
+<p><strong>效益</strong>：對合適患者可防止進一步神經功能缺損，挽救尚未死亡但面臨風險的腦組織</p>
+<p><strong>風險</strong>：</p>
+<ul>
+<li><strong>顱內出血</strong>（最重大）</li>
+<li>动脉夾層或穿孔</li>
+<li>血栓碎片栓塞</li>
+<li>再灌注出血</li>
+<li>腹股溝血腫</li>
+</ul>
+<hr>
+<h2 id="14-case-quiz-28-解答">14. Case Quiz 28 解答</h2>
+<p><img src="/learning_radiology/images/ch28/ch28_p401_1.jpeg" alt="Case Quiz 28 解答"></p>
+<h3 id="case-quiz-28-answer">Case Quiz 28 Answer</h3>
+<p>同一患者 EVAR 術後 CT 血管造影。支架（虛線箭頭）延伸覆蓋瘤囊上方和下方（實線箭頭），放置於主動脉內橫跨主動脈瘤，將瘤囊與血流隔離，預防日後破裂。EVAR 徹底改變了腹主動脈瘤（AAA）的修復方式，使高手術風險患者的介入治療更加安全。</p>
+<hr>
+<h2 id="take-home-points--重點整理">Take Home Points | 重點整理</h2>
+<ol>
+<li><strong>介入放射學</strong>使用影像導引執行微創診斷和治療程序</li>
+<li><strong>Seldinger 技術</strong>：經皮穿刺血管置管的標準方法</li>
+<li><strong>中央靜脈導管</strong>可用於靜脈介入、藥物治療或血液透析</li>
+<li><strong>隧道式導管</strong>用於長期血液透析或藥物治療（如化療、靜脈營養）</li>
+<li><strong>大量肺栓塞</strong>且有出血高風險者，導管直接血栓溶解/取栓可能是救命選項</li>
+<li><strong>IVC 濾器</strong>適用於抗凝血禁忌或抗凝治療中仍惡化的患者</li>
+<li><strong>影像導引切片</strong>適用於先前影像發現病灶的微創取樣</li>
+<li><strong>射頻消融、微波消融、冷凍消融</strong>是常見的腫瘤消融技術</li>
+<li><strong>TIPS</strong> 用於門脈高壓引起的靜脈曲張出血和腹水</li>
+<li><strong>膿瘡引流</strong>可提供診斷和治愈性治療</li>
+<li><strong>GI 出血</strong>可透過栓塞治療止血</li>
+<li><strong>PCN/PCNU</strong> 可緩解腎/輸尿管結石、惡性腫瘤或發炎引起的腎積水</li>
+<li><strong>EVAR</strong> 是胸/腹主動脈瘤的微創修復選項</li>
+<li><strong>UFE</strong> 可治療有症狀的子宫肌瘤</li>
+<li><strong>機械取栓術</strong>可用於大血管阻塞的急性缺血性腦中風</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Interventional Radiology</td>
+          <td>介入放射學</td>
+      </tr>
+      <tr>
+          <td>Thrombolysis</td>
+          <td>血栓溶解術</td>
+      </tr>
+      <tr>
+          <td>Pulmonary Embolism (PE)</td>
+          <td>肺栓塞</td>
+      </tr>
+      <tr>
+          <td>Massive PE</td>
+          <td>大量肺栓塞</td>
+      </tr>
+      <tr>
+          <td>Submassive PE</td>
+          <td>次大量肺栓塞</td>
+      </tr>
+      <tr>
+          <td>Catheter-Directed Thrombolysis</td>
+          <td>導管直接血栓溶解術</td>
+      </tr>
+      <tr>
+          <td>Inferior Vena Cava (IVC)</td>
+          <td>下腔靜脈</td>
+      </tr>
+      <tr>
+          <td>IVC Filter</td>
+          <td>下腔靜脈過濾器</td>
+      </tr>
+      <tr>
+          <td>Image-Guided Biopsy</td>
+          <td>影像導引切片</td>
+      </tr>
+      <tr>
+          <td>Fine Needle Aspiration (FNA)</td>
+          <td>細針抽吸</td>
+      </tr>
+      <tr>
+          <td>Core Biopsy</td>
+          <td>核心切片</td>
+      </tr>
+      <tr>
+          <td>Thermal Ablation</td>
+          <td>熱消融</td>
+      </tr>
+      <tr>
+          <td>Radiofrequency Ablation (RFA)</td>
+          <td>射頻消融</td>
+      </tr>
+      <tr>
+          <td>Microwave Ablation (MWA)</td>
+          <td>微波消融</td>
+      </tr>
+      <tr>
+          <td>Cryoablation</td>
+          <td>冷凍消融</td>
+      </tr>
+      <tr>
+          <td>Transjugular Intrahepatic Portosystemic Shunt (TIPS)</td>
+          <td>經頸靜脈肝內門系統分流術</td>
+      </tr>
+      <tr>
+          <td>Portal Hypertension</td>
+          <td>門脈高壓</td>
+      </tr>
+      <tr>
+          <td>Abscess Drainage</td>
+          <td>膿瘡引流</td>
+      </tr>
+      <tr>
+          <td>GI Bleeding</td>
+          <td>胃腸道出血</td>
+      </tr>
+      <tr>
+          <td>Embolization</td>
+          <td>栓塞術</td>
+      </tr>
+      <tr>
+          <td>Obstructive Uropathy</td>
+          <td>阻塞性泌尿道病變</td>
+      </tr>
+      <tr>
+          <td>Percutaneous Nephrostomy (PCN)</td>
+          <td>經皮腎造口術</td>
+      </tr>
+      <tr>
+          <td>Nephroureterostomy (PCNU)</td>
+          <td>輸尿管造口術</td>
+      </tr>
+      <tr>
+          <td>Endovascular Aneurysm Repair (EVAR)</td>
+          <td>血管內主動脈瘤修復術</td>
+      </tr>
+      <tr>
+          <td>Uterine Fibroid Embolization (UFE)</td>
+          <td>子宮肌瘤栓塞術</td>
+      </tr>
+      <tr>
+          <td>Mechanical Thrombectomy</td>
+          <td>機械取栓術</td>
+      </tr>
+      <tr>
+          <td>Stent Retriever</td>
+          <td>支架回收裝置</td>
+      </tr>
+      <tr>
+          <td>Seldinger Technique</td>
+          <td>Seldinger 技術</td>
+      </tr>
+      <tr>
+          <td>Endoleak</td>
+          <td>內漏</td>
+      </tr>
+      <tr>
+          <td>Coaxial System</td>
+          <td>同軸系統</td>
+      </tr>
+      <tr>
+          <td>Fiducial Marker</td>
+          <td>游離標記</td>
+      </tr>
+      <tr>
+          <td>Hepatocellular Carcinoma (HCC)</td>
+          <td>肝細胞癌</td>
+      </tr>
+      <tr>
+          <td>Gastric Varices</td>
+          <td>胃靜脈曲張</td>
+      </tr>
+      <tr>
+          <td>Esophageal Varices</td>
+          <td>食道靜脈曲張</td>
+      </tr>
+      <tr>
+          <td>Hepatic Encephalopathy</td>
+          <td>肝性腦病變</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

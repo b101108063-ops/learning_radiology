@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH11 成人心臟疾病的辨識 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<p><img src="/learning_radiology/images/ch11/ch11_p131_1.jpeg" alt="Pericardial Effusion Small"></p>
+<h3 id="fig-111-心包膜積液小與大">Fig. 11.1 心包膜積液（小與大）</h3>
+<p>(A) 在這個未增強的下胸部 CT 中，心包膜空間內有積液，位於心臟後方（箭頭）。
+(B) 另一位患者，靜脈注射對比劑使心臟顯影後，可見較大的心包膜積液圍繞心臟（箭頭）。
+傳統胸部 X 光片可能顯示心臟輪廓擴大，但無法區分心臟軟組織密度與積液密度。</p>
+<hr>
+<h2 id="篇章摘要">篇章摘要</h2>
+<p>本章討論如何評估心臟大小，描述正位胸片上心臟的正常與異常輪廓，並說明常見心臟疾病的影像學發現。</p>
+<h2 id="重點整理">重點整理</h2>
+<h3 id="心臟輪廓擴大的原因">心臟輪廓擴大的原因</h3>
+<p>心臟輪廓在傳統 X 光片上顯得擴大主要有三個原因：</p>
+<ol>
+<li><strong>心包膜積液（Pericardial Effusion）</strong>：可在傳統 X 光片上模擬心臟擴大的外觀</li>
+<li><strong>心外因素</strong>：造成心臟「看似」擴大</li>
+<li><strong>真正的心臟擴大（Cardiomegaly）</strong>：最重要原因</li>
+</ol>
+<h3 id="box-111-心包膜積液的成因">Box 11.1 心包膜積液的成因</h3>
+<ul>
+<li>充血性心臟衰竭</li>
+<li>感染（結核、病毒）</li>
+<li>轉移性惡性腫瘤（尤其是肺癌、乳癌）</li>
+<li>尿毒症心包膜炎</li>
+<li>膠原血管疾病（紅斑性狼瘡）</li>
+<li>外傷</li>
+<li>心包膜切開術後症候群</li>
+</ul>
+<h3 id="table-111-心外因素造成的明顯心臟擴大">TABLE 11.1 心外因素造成的明顯心臟擴大</h3>
+<table>
+  <thead>
+      <tr>
+          <th>原因</th>
+          <th>擴大原因</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>AP 臥位胸部 X 光（最常見）</td>
+          <td>AP 投影造成的放大效應</td>
+      </tr>
+      <tr>
+          <td>呼吸不充分</td>
+          <td>呼氣時橫膈向上移動，壓迫心臟</td>
+      </tr>
+      <tr>
+          <td>肥胖、懷孕、腹水</td>
+          <td>可能抑制深呼吸</td>
+      </tr>
+      <tr>
+          <td>漏斗胸畸形</td>
+          <td>心臟被胸骨和脊椎夾壓</td>
+      </tr>
+      <tr>
+          <td>旋轉</td>
+          <td>左旋時心臟可能看起來較大</td>
+      </tr>
+      <tr>
+          <td>心包膜積液</td>
+          <td>超音波、CT 或心電圖可協助診斷</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="table-112-ap-胸部-x-光片辨識心臟擴大">TABLE 11.2 AP 胸部 X 光片辨識心臟擴大</h3>
+<table>
+  <thead>
+      <tr>
+          <th>AP 研究上的心臟外觀</th>
+          <th>可能為</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>邊緣性擴大</td>
+          <td>正常大小</td>
+      </tr>
+      <tr>
+          <td>明顯擴大</td>
+          <td>擴大</td>
+      </tr>
+      <tr>
+          <td>接觸或幾乎接觸左側胸壁</td>
+          <td>確定擴大</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<p><img src="/learning_radiology/images/ch11/ch11_p132_1.jpeg" alt="Cardiomegaly on Portable Radiograph"></p>
+<h3 id="fig-112-臥位-x-光上的心臟擴大">Fig. 11.2 臥位 X 光上的心臟擴大</h3>
+<p>(A) 若心臟約占心胸比（CTR）的 50%（實心雙箭頭比虛線雙箭頭），則心臟並未擴大。
+(B) 若心臟（虛線箭頭）接近或接觸左側胸壁（實心箭頭），則心臟已擴大。</p>
+<hr>
+<h2 id="橫側胸片上的心臟擴大">橫側胸片上的心臟擴大</h2>
+<p>正常情況下，心臟輪廓通常不會向後延伸並投影到脊椎上。當心臟輪廓擴大時（不論是心臟擴大或心包膜積液），心臟的後邊界可能會延伸至或重疊於胸椎的前邊界。</p>
+<hr>
+<p><img src="/learning_radiology/images/ch11/ch11_p133_1.jpeg" alt="Normal and Enlarged Cardiac Silhouette Lateral"></p>
+<h3 id="fig-113-橫側投影中心臟輪廓的正常與擴大外觀">Fig. 11.3 橫側投影中心臟輪廓的正常與擴大外觀</h3>
+<p>(A) 大多數正常患者，心臟的後邊界（黑箭頭）不會與胸椎（白箭頭）重疊。
+(B) 此患者有心臟擴大，心臟的後邊界（黑箭頭）與胸椎（白箭頭）重疊。</p>
+<hr>
+<h2 id="常見心臟疾病的辨識">常見心臟疾病的辨識</h2>
+<h3 id="充血性心臟衰竭congestive-heart-failure-chf">充血性心臟衰竭（Congestive Heart Failure, CHF）</h3>
+<p>CHF 已成為 65 歲以上住院患者最常見的診斷之一。</p>
+<p><strong>成因：</strong></p>
+<ul>
+<li>美國兩大成因：<strong>冠狀动脉疾病</strong> 和 <strong>高血壓</strong></li>
+<li>其他：心肌病變、主動脈瓣狹窄、二尖瓣狹窄、心律不整、甲狀腺機能亢進、嚴重貧血、左至右分流</li>
+</ul>
+<p><strong>兩種典型 X 光表現：</strong></p>
+<ol>
+<li>肺間質水腫</li>
+<li>肺泡水腫</li>
+</ol>
+<hr>
+<h2 id="肺間質水腫pulmonary-interstitial-edema">肺間質水腫（Pulmonary Interstitial Edema）</h2>
+<p>四大關鍵 X 光徵象：</p>
+<ol>
+<li><strong>小葉間間隔增厚（Kerley B 線）</strong></li>
+<li><strong>支氣管袖套狀增厚（Peribronchial Cuffing）</strong></li>
+<li><strong>裂隙積液</strong></li>
+<li><strong>肋膜積液</strong></li>
+</ol>
+<h3 id="kerley-b-線">Kerley B 線</h3>
+<p>Kerley B 線是肺間質積液時可見的短（1-2 cm）、薄（約 1 mm）、水平的白線，通常在肺底部、肋膜角處，可延伸至並接觸肋膜表面。</p>
+<p><img src="/learning_radiology/images/ch11/ch11_p134_1.jpeg" alt="Kerley B Lines"></p>
+<h3 id="fig-114-kerley-b-線">Fig. 11.4 Kerley B 線</h3>
+<p>箭頭處可見許多薄、水平的白線，位於肺底部，緊鄰肋膜表面。正常胸片上看不到肺小葉間隔。</p>
+<h3 id="kerley-a-線">Kerley A 線</h3>
+<p>Kerley A 線從肺門向外延伸數厘米，但不像 Kerley B 線那樣到達肺周邊。</p>
+<p><img src="/learning_radiology/images/ch11/ch11_p135_1.jpeg" alt="Kerley A Lines"></p>
+<h3 id="fig-115-kerley-a-線">Fig. 11.5 Kerley A 線</h3>
+<p>A 線是從肺門放射出來的交錯白線（箭頭），但未到達胸壁。它們比 Kerley B 線更長。</p>
+<h3 id="支氣管袖套狀增厚">支氣管袖套狀增厚</h3>
+<p>當 fluid 堆積在支氣管壁及其周圍的間質組織時，支氣管壁變厚，在 X 光上呈現為戒指樣的環形密度（看起來像甜甜圈）。</p>
+<p><img src="/learning_radiology/images/ch11/ch11_p135_1.jpeg" alt="Peribronchial Cuffing"></p>
+<h3 id="fig-116-支氣管袖套狀增厚">Fig. 11.6 支氣管袖套狀增厚</h3>
+<p>當 fluid 堆積在支氣管壁的間質組織時，平常不可見的支氣管壁會變厚，在 X 光上呈現為戒指樣密度（箭頭和圓圈）。</p>
+<h3 id="裂隙中的液體">裂隙中的液體</h3>
+<p>主要裂隙和次要裂隙正常時可能可見，但厚度不會超過鋒利鉛筆畫出的線。當 fluid 堆積時，裂隙會變厚且輪廓更不規則。</p>
+<p><img src="/learning_radiology/images/ch11/ch11_p135_1.jpeg" alt="Normal Fissures and Fluid in the Fissures"></p>
+<h3 id="fig-117-正常裂隙與裂隙積液">Fig. 11.7 正常裂隙與裂隙積液</h3>
+<p>(A) 正常側位片上裂隙通常不可見。箭頭處可見一小部分上 major fissure。
+(B) 當 major fissure（黑箭頭）和 minor fissure（白箭頭）有 fluid 堆積時，它們會變厚且外觀更不規則。</p>
+<hr>
+<p><img src="/learning_radiology/images/ch11/ch11_p136_1.jpeg" alt="Pleural Effusions in CHF"></p>
+<h3 id="fig-118-充血性心臟衰竭中的肋膜積液">Fig. 11.8 充血性心臟衰竭中的肋膜積液</h3>
+<p>有雙側肋膜積液（箭頭）。CHF 中右側肋膜積液（白箭頭）通常略大於左側（黑箭頭）。</p>
+<p><strong>⚠️ 重要：</strong></p>
+<ul>
+<li>CHF 引起的肋膜積液約 15% 為單側，且通常在左側</li>
+<li>若看到單側左肋膜積液，應考慮其他原因（如轉移癌、結核、肺栓塞）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p136_1.jpeg" alt="CHF CT"></p>
+<h3 id="fig-119-充血性心臟衰竭-ct">Fig. 11.9 充血性心臟衰竭 CT</h3>
+<p>軸位 CT 影像可見雙側肋膜積液（實心黑箭頭），fluid 已進入裂隙（虛線黑箭頭），增厚的小葉間間隔（實心白箭頭）即 Kerley B 線。</p>
+<hr>
+<h2 id="box-112-肺間質水腫的四個關鍵發現">BOX 11.2 肺間質水腫的四個關鍵發現</h2>
+<ul>
+<li>小葉間間隔增厚（Kerley B 線）和肺部中央結締組織的 fluid（Kerley A 線）</li>
+<li><strong>支氣管袖套狀增厚</strong>：fluid 增厚的支氣管壁</li>
+<li><strong>裂隙積液</strong>：肺葉間裂隙的顯影和增厚</li>
+<li><strong>肋膜積液</strong>：通常為雙側，單側時通常為右側</li>
+</ul>
+<hr>
+<h2 id="肺泡水腫pulmonary-alveolar-edema">肺泡水腫（Pulmonary Alveolar Edema）</h2>
+<p>當肺靜脈壓足夠升高（約 25 mm Hg），fluid 會從肺間質溢出進入肺泡。</p>
+<p><strong>X 光發現：</strong></p>
+<ul>
+<li>蓬鬆、邊界不清、斑片狀的肺泡密度，常位於中央</li>
+<li>可能呈現<strong>蝙蝠翼（Bat-wing）<strong>或</strong>蝴蝶狀</strong>配置，省略肺外三分之一</li>
+<li>下肺區通常比上肺區受影響更明顯</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p137_1.jpeg" alt="Bat-Wing Pattern"></p>
+<h3 id="fig-1110-肺水腫的蝙蝠翼型態">Fig. 11.10 肺水腫的蝙蝠翼型態</h3>
+<p>中央性肺泡疾病，省略肺周邊，稱為蝙蝠翼（天使翼）或蝴蝶狀（箭頭）。</p>
+<hr>
+<h2 id="box-113-肺泡水腫的關鍵發現">BOX 11.3 肺泡水腫的關鍵發現</h2>
+<ul>
+<li><strong>蓬鬆、邊界不清、斑片狀肺泡密度</strong></li>
+<li><strong>蝙蝠翼或蝴蝶狀配置</strong>，常省略肺外三分之一</li>
+<li><strong>肋膜積液</strong>：當水腫為心因性時通常存在</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p138_1.jpeg" alt="Rapidly Clearing Pulmonary Edema"></p>
+<h3 id="fig-1111-快速消退的肺水腫">Fig. 11.11 快速消退的肺水腫</h3>
+<p>(A) 此患者顯示雙側肺門周圍肺泡疾病，符合肺水腫。
+(B) 四天後，肺部已清澈。急性呼吸窘迫症候群（ARDS）患者不太可能這麼快消退。</p>
+<hr>
+<h2 id="心因性與非心因性肺水腫的鑑別">心因性與非心因性肺水腫的鑑別</h2>
+<table>
+  <thead>
+      <tr>
+          <th>影像發現</th>
+          <th>心因性</th>
+          <th>非心因性</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>肋膜積液</td>
+          <td>常見</td>
+          <td>少見</td>
+      </tr>
+      <tr>
+          <td>Kerley B 線</td>
+          <td>常見</td>
+          <td>少見</td>
+      </tr>
+      <tr>
+          <td>心臟大小</td>
+          <td>常擴大</td>
+          <td>可能正常</td>
+      </tr>
+      <tr>
+          <td>肺毛細血管楔壓</td>
+          <td>升高</td>
+          <td>正常</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="高血壓性心血管疾病">高血壓性心血管疾病</h2>
+<p>約 90% 為原發性高血壓（無明確原因）。系統性高血壓可能導致：</p>
+<ul>
+<li><strong>左心室肥厚</strong>（約 20% 患者，肥胖者更高）</li>
+<li>主動脈 uncoils，變得更突出</li>
+<li>可能導致充血性心臟衰竭</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p140_1.jpeg" alt="Hypertensive CVD"></p>
+<h3 id="fig-1114-高血壓性心血管疾病">Fig. 11.14 高血壓性心血管疾病</h3>
+<p>(A) 主動脈因增加的系統性血壓而向外轉動（實心箭頭）。左心室（虛線箭頭）看起來擴大。
+(B) 心臟 CT 顯示左心室壁明顯同心肥厚（箭頭），發生在以犧牲心腔（LV）為代價的情況下。</p>
+<hr>
+<h2 id="二尖瓣狹窄mitral-stenosis">二尖瓣狹窄（Mitral Stenosis）</h2>
+<p>在發達國家，風濕性心臟病引起的二尖瓣狹窄已大幅減少。</p>
+<p><strong>病生理：</strong></p>
+<ul>
+<li>左心房出口受阻</li>
+<li>左心房擴大</li>
+<li>肺靜脈壓升高 → 肺靜脈高血壓 → 最終導致肺动脉高血壓和右心衰竭</li>
+</ul>
+<p><strong>特徵：上葉血管變大（cephalization）</strong></p>
+<p><img src="/learning_radiology/images/ch11/ch11_p141_1.jpeg" alt="Mitral Stenosis"></p>
+<h3 id="fig-1115-二尖瓣狹窄">Fig. 11.15 二尖瓣狹窄</h3>
+<p>對比增強 CT 影像可見左心房（LA）擴大。</p>
+<p><img src="/learning_radiology/images/ch11/ch11_p141_1.jpeg" alt="Chronic Mitral Stenosis"></p>
+<h3 id="fig-1116-慢性二尖瓣狹窄合併三尖瓣逆流">Fig. 11.16 慢性二尖瓣狹窄合併三尖瓣逆流</h3>
+<p>心臟擴大，左心房和左心耳明顯擴大（虛線白箭頭）。由於肺血管阻力增加及隨後的肺动脉高血壓，右心發生三尖瓣逆流，右心房明顯擴大（實心白箭頭）。</p>
+<hr>
+<h2 id="肺动脉高血壓pulmonary-arterial-hypertension">肺动脉高血壓（Pulmonary Arterial Hypertension）</h2>
+<p>正常平均肺动脉壓約 15 mm Hg。可分為：</p>
+<ul>
+<li><strong>原發性（特發性）</strong></li>
+<li><strong>繼發性</strong>（通常為肺氣腫、肺栓塞、二尖瓣狹窄、充血性心臟衰竭）</li>
+</ul>
+<p><strong>影像特徵：</strong></p>
+<ul>
+<li>中央肺血管與周邊肺血管大小不符，稱為 <strong>pruning</strong></li>
+<li>CT 上，主肺动脉通常大於升主動脈，且大於 3 cm</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p142_1.jpeg" alt="Pulmonary Arterial Hypertension"></p>
+<h3 id="fig-1117-肺动脉高血壓">Fig. 11.17 肺动脉高血壓</h3>
+<p>正常時 main pulmonary artery（MPA）與升主動脈（A）直徑相近。此患者 MPA 明顯大於主動脈。</p>
+<hr>
+<h2 id="主動脈瓣狹窄aortic-stenosis">主動脈瓣狹窄（Aortic Stenosis）</h2>
+<p><strong>經典三聯症：</strong> 胸痛、心衰竭症狀、暈厥</p>
+<p><strong>影像特徵：</strong></p>
+<ul>
+<li>心臟通常在病程早期大小正常</li>
+<li>升主動脈因 poststenotic dilatation 而突出</li>
+<li>CT 上主動脈瓣鈣化</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p143_1.jpeg" alt="Aortic Stenosis"></p>
+<h3 id="fig-1118-主動脈瓣狹窄">Fig. 11.18 主動脈瓣狹窄</h3>
+<p>(A) Poststenotic dilatation 僅限於升主動脈（實心白箭頭）。心臟整體未擴大，而降主動脈（虛線白箭頭）外觀正常。
+(B) 心臟 CT 顯示主動脈瓣明顯鈣化（黑箭頭）和左心室壁明顯增厚（雙白箭頭）。</p>
+<hr>
+<h2 id="心肌病變cardiomyopathy">心肌病變（Cardiomyopathy）</h2>
+<p>三種主要形式：</p>
+<h3 id="擴張型心肌病變dilated-cardiomyopathy">擴張型心肌病變（Dilated Cardiomyopathy）</h3>
+<ul>
+<li>最常見形式（90%）</li>
+<li>大多數為特發性</li>
+<li>病生理：心室收縮和舒張容積增加， ejection fraction 下降（&lt;40%）</li>
+<li>特徵：<strong>心臟擴大</strong>，常伴隨 CHF 影像徵象</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p144_1.jpeg" alt="Dilated Cardiomyopathy"></p>
+<h3 id="fig-1119-擴張型酒精性心肌病變">Fig. 11.19 擴張型酒精性心肌病變</h3>
+<p>心臟輪廓明顯擴大，主要來自雙心室擴大。心臟形狀類似心包膜積液。</p>
+<h3 id="肥厚型心肌病變hypertrophic-cardiomyopathy-hcm">肥厚型心肌病變（Hypertrophic Cardiomyopathy, HCM）</h3>
+<ul>
+<li>50% 為家族性</li>
+<li>是兒童和青少年猝死的主要原因</li>
+<li>左心室心肌不對稱或同心增厚</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p144_1.jpeg" alt="Hypertrophic Cardiomyopathy MRI"></p>
+<h3 id="fig-1120-肥厚型心肌病變-mri">Fig. 11.20 肥厚型心肌病變 MRI</h3>
+<p>心臟 MRI 顯示左心室心肌（LV）明顯增厚（雙白箭頭）。</p>
+<h3 id="限制型心肌病變restrictive-cardiomyopathy">限制型心肌病變（Restrictive Cardiomyopathy）</h3>
+<ul>
+<li>最少見</li>
+<li>心肌僵硬，減少心室舒張期填充</li>
+<li>心臟通常不擴大</li>
+<li><strong>⚠️ 重要：必須與縮窄性心包膜炎鑑別，後者可手術根治</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p145_1.jpeg" alt="Constrictive Pericarditis"></p>
+<h3 id="fig-1121-縮窄性心包膜炎">Fig. 11.21 縮窄性心包膜炎</h3>
+<p>有廣泛的心包膜鈣化（箭頭）。限制型心肌病變和縮窄性心包膜炎可有相同的臨床發現，但心包膜鈣化的存在可排除限制型心肌病變。</p>
+<hr>
+<h2 id="主動脈瘤aortic-aneurysm">主動脈瘤（Aortic Aneurysm）</h2>
+<p><strong>定義：</strong> 血管擴大超過原始大小的 50%</p>
+<p><strong>特徵：</strong></p>
+<ul>
+<li>腹主動脈瘤最常見原因：<strong>動脈粥狀硬化</strong></li>
+<li>大多數患者無症狀</li>
+<li>CT 是最常用的診斷工具</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p145_1.jpeg" alt="Aortic Aneurysm"></p>
+<h3 id="fig-1122-主動脈瘤">Fig. 11.22 主動脈瘤</h3>
+<p>整個胸主動脈擴大。升主動脈異常突出（實心箭頭）。降胸主動脈應該平行並幾乎與胸椎重合；當它變大時，會偏離脊椎更遠（虛線箭頭）。</p>
+<hr>
+<h2 id="胸主動脈剝離thoracic-aortic-dissection">胸主動脈剝離（Thoracic Aortic Dissection）</h2>
+<p><strong>Stanford 分型：</strong></p>
+<ul>
+<li><strong>Type A</strong>：累及升主動脈（通常需手術治療）</li>
+<li><strong>Type B</strong>：僅累及降主動脈（通常內科治療）</li>
+</ul>
+<p><strong>傳統 X 光發現：</strong></p>
+<ul>
+<li>縱隔腔擴大</li>
+<li>左肋膜積液</li>
+<li>主動脈結輪廓消失</li>
+<li>氣管或食道向右偏移</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p144_1.jpeg" alt="Aortic Dissection"></p>
+<h3 id="fig-1124-主動脈剝離">Fig. 11.24 主動脈剝離</h3>
+<p>此 60 歲患者有兩個提示主動脈剝離的徵象：明確的縱隔腔擴大（雙箭頭）和左肋膜積液（箭頭）。</p>
+<p><strong>⚠️ 重要：</strong></p>
+<ul>
+<li>MRI 和 CT 診斷基於辨識<strong>內膜瓣（intimal flap）</strong>，區分真腔和假腔</li>
+<li>Type A（升主動脈）通常手術治療</li>
+<li>Type B（降主動脈）通常內科治療</li>
+</ul>
+<hr>
+<h2 id="冠狀动脉疾病coronary-artery-disease">冠狀动脉疾病（Coronary Artery Disease）</h2>
+<p><strong>全球首位死因。</strong></p>
+<p><strong>可用影像技術：</strong></p>
+<ul>
+<li><strong>CT</strong>：冠狀动脉成像，陰性預測值極高。也可用於鈣化評分。</li>
+<li><strong>MRI</strong>：顯示梗塞後疤痕和心肌收縮功能</li>
+<li><strong>SPECT</strong>：心肌灌注顯像偵測缺血</li>
+<li><strong>冠狀动脉造影</strong>：仍是金標準</li>
+</ul>
+<p><img src="/learning_radiology/images/ch11/ch11_p145_1.jpeg" alt="Coronary Artery Stenosis CT"></p>
+<h3 id="fig-1126-心臟-ct冠狀动脉狹窄和鈣化">Fig. 11.26 心臟 CT、冠狀动脉狹窄和鈣化</h3>
+<p>對比劑充滿左前降冠狀动脉管腔，但因粥狀硬化斑塊（實心箭頭）而變窄，約 70% 狹窄，為顯著狹窄。</p>
+<hr>
+<h2 id="take-home-points">TAKE HOME POINTS</h2>
+<ol>
+<li>成人心臟大小的快速評估可使用<strong>心胸比（cardiothoracic ratio）</strong>，正常成人通常小於 50%</li>
+<li>心外因素可使心臟看似擴大，包括：AP 臥位研究、抑制深呼吸的因素、骨性胸廓異常、心包膜積液</li>
+<li>PA 投影比 AP 投影上的心臟稍小，因為心臟在 PA 曝光時更靠近成像表面</li>
+<li><strong>兩種主要充血性心臟衰竭模式</strong>：肺間質水腫和肺泡水腫</li>
+<li>肺間質水腫的四個關鍵發現：<strong>小葉間隔增厚、支氣管袖套增厚、裂隙積液、肋膜積液</strong></li>
+<li>肺泡水腫的關鍵發現：<strong>蓬鬆斑片狀肺泡密度、蝙蝠翼/蝴蝶狀、肋膜積液</strong></li>
+<li>肺水腫原因分為：<strong>心因性</strong>和<strong>非心因性</strong></li>
+<li>心因性肺水腫比非心因性更可能有肋膜積液、Kerley B 線、心臟擴大、肺毛細血管楔壓升高</li>
+<li>非心因性肺水腫包括：<strong>尿毒症、敗血症、 smoke inhalation、near-drowning、容量過負荷</strong></li>
+<li><strong>ARDS</strong> 可視為非心因性肺水腫的一種，臨床特徵為嚴重缺氧、發紺、呼吸急促、呼吸困難</li>
+<li><strong>原發性高血壓</strong>是常見疾病，可能導致心臟衰竭、冠狀动脉疾病、心律不整</li>
+<li><strong>二尖瓣狹窄</strong>可通過肺靜脈和动脉壓升高導致左右心衰竭</li>
+<li><strong>肺动脉高血壓</strong>可能是特發性或繼發於肺氣腫或復發性肺栓塞，產生肺血管 pruning</li>
+<li><strong>主動脈瓣狹窄</strong>：老年人的成因最常見是三尖瓣主動脈瓣退化，可能導致心絞痛、暈厥、充血性心臟衰竭</li>
+<li>心肌病變分為三型：<strong>擴張型、肥厚型、限制型</strong></li>
+<li><strong>主動脈瘤</strong>可為囊狀、梭狀或剝離性，大多數胸主動脈剝離始於升主動脈（Stanford Type A）</li>
+<li><strong>冠狀动脉疾病</strong>是全球首位死因，可使用 CT、MRI、SPECT 等技術成像</li>
+</ol>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Cardiomegaly</td>
+          <td>心臟擴大</td>
+      </tr>
+      <tr>
+          <td>Pericardial Effusion</td>
+          <td>心包膜積液</td>
+      </tr>
+      <tr>
+          <td>Cardiothoracic Ratio (CTR)</td>
+          <td>心胸比</td>
+      </tr>
+      <tr>
+          <td>Congestive Heart Failure (CHF)</td>
+          <td>充血性心臟衰竭</td>
+      </tr>
+      <tr>
+          <td>Kerley B Lines</td>
+          <td>Kerley B 線</td>
+      </tr>
+      <tr>
+          <td>Kerley A Lines</td>
+          <td>Kerley A 線</td>
+      </tr>
+      <tr>
+          <td>Peribronchial Cuffing</td>
+          <td>支氣管袖套狀增厚</td>
+      </tr>
+      <tr>
+          <td>Pulmonary Interstitial Edema</td>
+          <td>肺間質水腫</td>
+      </tr>
+      <tr>
+          <td>Pulmonary Alveolar Edema</td>
+          <td>肺泡水腫</td>
+      </tr>
+      <tr>
+          <td>Bat-wing Pattern</td>
+          <td>蝙蝠翼型態</td>
+      </tr>
+      <tr>
+          <td>Pleural Effusion</td>
+          <td>肋膜積液</td>
+      </tr>
+      <tr>
+          <td>Cephalization</td>
+          <td>頭向化</td>
+      </tr>
+      <tr>
+          <td>Mitral Stenosis</td>
+          <td>二尖瓣狹窄</td>
+      </tr>
+      <tr>
+          <td>Pulmonary Arterial Hypertension</td>
+          <td>肺动脉高血壓</td>
+      </tr>
+      <tr>
+          <td>Aortic Stenosis</td>
+          <td>主動脈瓣狹窄</td>
+      </tr>
+      <tr>
+          <td>Cardiomyopathy</td>
+          <td>心肌病變</td>
+      </tr>
+      <tr>
+          <td>Dilated Cardiomyopathy</td>
+          <td>擴張型心肌病變</td>
+      </tr>
+      <tr>
+          <td>Hypertrophic Cardiomyopathy (HCM)</td>
+          <td>肥厚型心肌病變</td>
+      </tr>
+      <tr>
+          <td>Restrictive Cardiomyopathy</td>
+          <td>限制型心肌病變</td>
+      </tr>
+      <tr>
+          <td>Aortic Aneurysm</td>
+          <td>主動脈瘤</td>
+      </tr>
+      <tr>
+          <td>Aortic Dissection</td>
+          <td>主動脈剝離</td>
+      </tr>
+      <tr>
+          <td>Coronary Artery Disease (CAD)</td>
+          <td>冠狀动脉疾病</td>
+      </tr>
+      <tr>
+          <td>Pruning</td>
+          <td>修剪現象</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="case-quiz-11">Case Quiz 11</h2>
+<p><strong>問題：</strong> 一位 47 歲女性，有系統性紅斑性狼瘡病史，出現胸部不適和沈悶的心音。根據胸片外觀，最可能的診斷是什麼？</p>
+<p><strong>答案：</strong> 心包膜積液。心臟輪廓高度提示 seen in pericardial effusions 的燒瓶狀或水瓶狀外觀。此患者有已知狼瘡引起的大量心包膜積液。</p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

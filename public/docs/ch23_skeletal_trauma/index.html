@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH23 辨識骨骼創傷 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch23-辨識骨骼創傷">CH23 辨識骨骼創傷</h1>
+<p><strong>Recognizing Trauma to the Bony Skeleton</strong></p>
+<hr>
+<h2 id="-章節摘要">📖 章節摘要</h2>
+<p>本章節系統性介紹**骨折（fracture）**的分類與描述方式。骨折的描述主要基於四個參數：碎片數量、骨折線方向、碎片間的空間關係、以及是否與外界相通。此外，也涵蓋常見的骨折 eponym（如 Colles、Smith、Jones 骨折等）、隱匿性骨折、骨折癒合過程、脊椎創傷、以及病理性骨折。</p>
+<hr>
+<h2 id="-骨折描述四大參數">🔬 骨折描述四大參數</h2>
+<h3 id="table-232-骨折描述參數">Table 23.2 骨折描述參數</h3>
+<table>
+  <thead>
+      <tr>
+          <th>參數</th>
+          <th>使用的術語</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>骨折碎片數量</td>
+          <td>Simple 或 Comminuted</td>
+      </tr>
+      <tr>
+          <td>骨折線方向</td>
+          <td>Transverse、Oblique（Diagonal）、Spiral</td>
+      </tr>
+      <tr>
+          <td>碎片間的關係</td>
+          <td>Displacement、Angulation、Shortening、Rotation</td>
+      </tr>
+      <tr>
+          <td>是否與外界相通</td>
+          <td>Closed 或 Open（Compound）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="一骨折碎片數量number-of-fragments">一、骨折碎片數量（Number of Fragments）</h2>
+<h3 id="simple-fracture簡單骨折">Simple Fracture（簡單骨折）</h3>
+<ul>
+<li>骨折將一根骨頭分成<strong>兩個</strong>碎片</li>
+</ul>
+<h3 id="comminuted-fracture粉碎性骨折">Comminuted Fracture（粉碎性骨折）</h3>
+<ul>
+<li>骨折產生<strong>超過兩個</strong>碎片</li>
+<li><strong>Segmental Fracture</strong>：骨折游離段（isolated fragment）存在於骨幹部分</li>
+<li><strong>Butterfly Fragment</strong>：中心碎片呈三角形</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p306_1.jpeg" alt="Segmental Fracture and Butterfly Fracture"></p>
+<h4 id="fig-236-segmental-fracture-and-butterfly-fracture">Fig. 23.6 Segmental Fracture and Butterfly Fracture</h4>
+<hr>
+<h2 id="二骨折線方向direction-of-fracture-line">二、骨折線方向（Direction of Fracture Line）</h2>
+<h3 id="table-233-骨折線方向與受傷機轉">Table 23.3 骨折線方向與受傷機轉</h3>
+<table>
+  <thead>
+      <tr>
+          <th>骨折線方向</th>
+          <th>受傷機轉</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Transverse（橫向）</td>
+          <td>力量垂直於骨頭長軸；骨折發生於撞擊點</td>
+      </tr>
+      <tr>
+          <td>Diagonal / Oblique（斜向）</td>
+          <td>力量沿著骨頭長軸方向</td>
+      </tr>
+      <tr>
+          <td>Spiral（螺旋形）</td>
+          <td>扭轉或扭矩受傷</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="transverse-fracture橫向骨折">Transverse Fracture（橫向骨折）</h3>
+<ul>
+<li>骨折線<strong>垂直</strong>於骨頭長軸</li>
+<li>由垂直於骨幹的撞擊力造成</li>
+</ul>
+<h3 id="oblique--diagonal-fracture斜向骨折">Oblique / Diagonal Fracture（斜向骨折）</h3>
+<ul>
+<li>骨折線與骨頭長軸呈<strong>對角線</strong>方向</li>
+</ul>
+<h3 id="spiral-fracture螺旋形骨折">Spiral Fracture（螺旋形骨折）</h3>
+<ul>
+<li>由<strong>扭轉力或扭矩</strong>造成（如腳踩進洞裡時絆倒）</li>
+<li><strong>通常不穩定</strong>，常合併韌帶或肌腱的軟組織傷害</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p307_1.jpeg" alt="Direction of Fracture Lines"></p>
+<h4 id="fig-237-direction-of-fracture-lines">Fig. 23.7 Direction of Fracture Lines</h4>
+<hr>
+<h2 id="三碎片間的空間關係relationship-of-fragments">三、碎片間的空間關係（Relationship of Fragments）</h2>
+<blockquote>
+<p>⚠️ <strong>慣例</strong>：遠端碎片與近端碎片的異常位置關係，係假設骨頭未骨折時遠端碎片應有的位置為基準來描述。</p>
+</blockquote>
+<h3 id="四個主要參數">四個主要參數：</h3>
+<h3 id="1-displacement移位">1. Displacement（移位）</h3>
+<ul>
+<li>遠端碎片相對於近端碎片，在前後或左右方向上的<strong>偏移量</strong></li>
+<li>通常以<strong>百分比</strong>（如：偏移50%）或<strong>分數</strong>（如：偏移1/2骨幹寬度）來描述</li>
+</ul>
+<h3 id="2-angulation成角">2. Angulation（成角）</h3>
+<ul>
+<li>遠端與近端碎片之間的<strong>夾角</strong></li>
+<li>以<strong>度數</strong>和<strong>方向</strong>描述（如：遠端碎片相對於近端碎片向前成角15度）</li>
+</ul>
+<h3 id="3-shortening--distraction短縮--分離">3. Shortening / Distraction（短縮 / 分離）</h3>
+<ul>
+<li><strong>Shortening</strong>：骨折碎片末端<strong>重疊</strong>，導致骨頭變短</li>
+<li><strong>Distraction</strong>：骨折碎片末端<strong>分離</strong>，骨頭變長</li>
+<li>通常以<strong>公分數</strong>描述</li>
+</ul>
+<h3 id="4-rotation旋轉">4. Rotation（旋轉）</h3>
+<ul>
+<li>幾乎只發生在<strong>長骨</strong>（如股骨、肱骨）</li>
+<li>骨折處一端關節的方向與另一端關節的方向不相同</li>
+<li>為評估旋轉，必須同時看到骨折<strong>上方和下方</strong>的關節</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p308_1.jpeg" alt="Fracture Orientation Parameters"></p>
+<h4 id="fig-238-fracture-orientation-parameters">Fig. 23.8 Fracture Orientation Parameters</h4>
+<hr>
+<h2 id="四是否與外界相通relationship-to-atmosphere">四、是否與外界相通（Relationship to Atmosphere）</h2>
+<h3 id="closed-fracture閉鎖性骨折">Closed Fracture（閉鎖性骨折）</h3>
+<ul>
+<li>骨折碎片與外界大氣<strong>沒有相通</strong></li>
+<li>臨床上較常見</li>
+</ul>
+<h3 id="open--compound-fracture開放性--複雜性骨折">Open / Compound Fracture（開放性 / 複雜性骨折）</h3>
+<ul>
+<li>骨折與外界大氣<strong>有相通</strong>（如骨折碎片刺穿皮膚）</li>
+<li>容易併發<strong>骨髓炎（osteomyelitis）</strong></li>
+<li>是否為開放性骨折，<strong>臨床診斷</strong>最準確</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p308_2.jpeg" alt="Open (Compound) Fracture"></p>
+<h4 id="fig-2310-open-compound-fracture">Fig. 23.10 Open (Compound) Fracture</h4>
+<hr>
+<h2 id="-常見骨折類型">🦴 常見骨折類型</h2>
+<h3 id="avulsion-fracture撕脫性骨折">Avulsion Fracture（撕脫性骨折）</h3>
+<ul>
+<li>由肌腱或韌帶的<strong>強大拉力</strong>將碎片從骨頭撕下</li>
+<li>在年輕運動員中特別常見</li>
+<li>發生在<strong>可預測的解剖位置</strong>（因為肌腱附著點固定）</li>
+</ul>
+<h3 id="table-234-骨盆周圍撕脫性骨折">Table 23.4 骨盆周圍撕脫性骨折</h3>
+<table>
+  <thead>
+      <tr>
+          <th>被撕脫的碎片</th>
+          <th>附著其上的肌肉</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Anterior superior iliac spine（ASIS）</td>
+          <td>Sartorius muscle（縫匠肌）</td>
+      </tr>
+      <tr>
+          <td>Anterior inferior iliac spine（AIIS）</td>
+          <td>Rectus femoris muscle（股直肌）</td>
+      </tr>
+      <tr>
+          <td>Ischial tuberosity（坐骨粗隆）</td>
+          <td>Hamstring muscles（膕繩肌）</td>
+      </tr>
+      <tr>
+          <td>Lesser trochanter of femur（股骨小轉子）</td>
+          <td>Iliopsoas muscle（髂腰肌）</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch23/ch23_p309_1.jpeg" alt="Avulsion Fracture"></p>
+<h4 id="fig-2311-avulsion-fracture">Fig. 23.11 Avulsion Fracture</h4>
+<hr>
+<h3 id="stress-fracture疲勞性--壓力性骨折">Stress Fracture（疲勞性 / 壓力性骨折）</h3>
+<ul>
+<li>由<strong>無數次微骨折</strong>累積造成</li>
+<li>骨頭承受反覆的拉伸和壓縮力</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：傳統 X 光在 Stress Fracture 初期可能<strong>85% 看起來正常</strong>，疼痛開始後數天或數週才出現<strong>骨膜新骨形成（periosteal new bone formation）</strong>。</p>
+</blockquote>
+<ul>
+<li>常見部位：<strong>長骨骨幹（如股骨近端、脛骨近端）</strong>、<strong>跟骨</strong>、<strong>第二和三蹠骨</strong></li>
+<li>MRI 可在症狀發生後<strong>立即</strong>檢測到 stress fracture</li>
+<li>骨骼掃描可在受傷後 <strong>6-72 小時</strong>內呈現陽性</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p309_2.jpeg" alt="Stress (March) Fracture"></p>
+<h4 id="fig-2313-stress-march-fracture">Fig. 23.13 Stress (March) Fracture</h4>
+<hr>
+<h2 id="-常見骨折-eponym">📛 常見骨折 eponym</h2>
+<h3 id="colles-fracture">Colles Fracture</h3>
+<ul>
+<li><strong>遠端橈骨骨折</strong>，合併<strong>背側成角</strong>（dorsal angulation）</li>
+<li>由<strong>FOOSH</strong>（Fall On OutStretched Hand，伸手撐地）造成</li>
+<li>常合併<strong>尺骨莖突（ulnar styloid）骨折</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p310_1.jpeg" alt="Colles Fracture"></p>
+<h4 id="fig-2314-colles-fracture">Fig. 23.14 Colles Fracture</h4>
+<h3 id="smith-fracture">Smith Fracture</h3>
+<ul>
+<li><strong>遠端橈骨骨折</strong>，但合併<strong>掌側成角</strong>（palmar angulation）</li>
+<li>即「<strong>反向 Colles 骨折</strong>」</li>
+<li>由<strong>屈曲手背撞擊地面</strong>造成</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p310_2.jpeg" alt="Smith Fracture"></p>
+<h4 id="fig-2315-smith-fracture">Fig. 23.15 Smith Fracture</h4>
+<h3 id="jones-fracture">Jones Fracture</h3>
+<ul>
+<li><strong>第五蹠骨基部</strong>的橫向骨折，距離骨骺（tuberosity）約 <strong>1-2 公分</strong></li>
+<li>由<strong>蹠屈（plantar flexion）<strong>和</strong>踝關節內翻</strong>造成</li>
+<li>此區域血流供應較差，<strong>癒合時間可能較長</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p310_3.jpeg" alt="Jones Fracture"></p>
+<h4 id="fig-2316-jones-fracture">Fig. 23.16 Jones Fracture</h4>
+<h3 id="boxers-fracture">Boxer&rsquo;s Fracture</h3>
+<ul>
+<li><strong>第五掌骨頸部</strong>骨折，合併<strong>掌側成角</strong></li>
+<li>通常是<strong>打人（punch）或撞牆</strong>造成</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p311_1.jpeg" alt="Boxer’s Fracture"></p>
+<h4 id="fig-2317-boxers-fracture">Fig. 23.17 Boxer&rsquo;s Fracture</h4>
+<h3 id="lisfranc-fracture-dislocation">Lisfranc Fracture-Dislocation</h3>
+<ul>
+<li><strong>Lisfranc 關節</strong>（蹠跗關節）的骨折脫位</li>
+<li>由運動傷害或摩托車事故造成</li>
+<li>可能需要 <strong>CT 或 MRI</strong> 才能清楚顯示</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p311_2.jpeg" alt="Lisfranc Fracture-Dislocation"></p>
+<h4 id="fig-2318-lisfranc-fracture-dislocation">Fig. 23.18 Lisfranc Fracture-Dislocation</h4>
+<hr>
+<h2 id="-隱匿性骨折與脫位">🔍 隱匿性骨折與脫位</h2>
+<h3 id="scaphoid-fracture舟狀骨--腕骨骨折">Scaphoid Fracture（舟狀骨 / 腕骨骨折）</h3>
+<ul>
+<li>臨床懷疑：手腕「鼻煙盒（anatomic snuff box）」壓痛</li>
+<li>需尋找 scaphoid 上<strong>頭髮絲般細長的透射線（radiolucency）</strong></li>
+<li><strong>併發症</strong>：手腕骨折（中段 / waist）可能中斷近端血流供應，導致<strong>近端無血管性壞死（avascular necrosis, AVN）</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p312_1.jpeg" alt="Scaphoid Fracture"></p>
+<h4 id="fig-2319-scaphoid-fracture">Fig. 23.19 Scaphoid Fracture</h4>
+<p><img src="/learning_radiology/images/ch23/ch23_p312_2.jpeg" alt="Avascular Necrosis of the Scaphoid"></p>
+<h4 id="fig-2320-avascular-necrosis-of-the-scaphoid">Fig. 23.20 Avascular Necrosis of the Scaphoid</h4>
+<h3 id="buckle-fracture兒童橈骨--尺骨嵌壓骨折">Buckle Fracture（兒童橈骨 / 尺骨嵌壓骨折）</h3>
+<ul>
+<li>兒童常見</li>
+<li>皮質突然彎曲，特別是靠近手腕處</li>
+<li>為<strong>嵌入性骨折</strong>，通常<strong>快速癒合且無變形</strong></li>
+</ul>
+<h3 id="radial-head-fracture橈骨頭骨折">Radial Head Fracture（橈骨頭骨折）</h3>
+<ul>
+<li><strong>成人肘部最常見的骨折</strong></li>
+<li>尋找：<strong>後方脂肪墊徵象（positive posterior fat-pad sign）</strong>——代表創傷性關節血腫（hemarthrosis）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p312_3.jpeg" alt="Fracture of Radial Head with Joint Effusion"></p>
+<h4 id="fig-2321-fracture-of-radial-head-with-joint-effusion">Fig. 23.21 Fracture of Radial Head with Joint Effusion</h4>
+<h3 id="supracondylar-fracture髁上骨折">Supracondylar Fracture（髁上骨折）</h3>
+<ul>
+<li><strong>兒童肘部最常見的骨折</strong></li>
+<li>多數產生<strong>遠端肱骨向後移位</strong></li>
+<li>可用 <strong>Anterior Humeral Line</strong> 輔助判斷</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p313_1.jpeg" alt="Supracondylar Fracture"></p>
+<h4 id="fig-2322-supracondylar-fracture">Fig. 23.22 Supracondylar Fracture</h4>
+<h3 id="shoulder-dislocation肩關節脫位">Shoulder Dislocation（肩關節脫位）</h3>
+<h4 id="anterior-dislocation前側脫位">Anterior Dislocation（前側脫位）</h4>
+<ul>
+<li>較常見</li>
+<li>由<strong>外展 + 外旋 + 伸展</strong>造成</li>
+<li>肱骨頭位於肩胛骨（glenoid）<strong>下方和前方</strong></li>
+</ul>
+<h4 id="posterior-dislocation後側脫位">Posterior Dislocation（後側脫位）</h4>
+<ul>
+<li>較少見</li>
+<li>肱骨頭固定於<strong>內旋</strong>位置，在所有視角都像<strong>燈泡</strong></li>
+<li>在「Y 視圖」上，肱骨頭位於<strong>肩峰（acromion）下方</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p313_2.jpeg" alt="Anterior and Posterior Shoulder Dislocations"></p>
+<h4 id="fig-2323-anterior-and-posterior-shoulder-dislocations">Fig. 23.23 Anterior and Posterior Shoulder Dislocations</h4>
+<h3 id="hip-fracture-in-the-elderly老年人髖部骨折">Hip Fracture in the Elderly（老年人髖部骨折）</h3>
+<ul>
+<li>常與<strong>骨質疏鬆</strong>相關</li>
+<li>拍攝股骨頸時，患者腿部應擺在<strong>內旋</strong>位置</li>
+<li>尋找：<strong>皮質台階狀（step-off）<strong>或</strong>撞擊造成的緻密區</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p313_3.jpeg" alt="Impacted Subcapital Hip Fracture"></p>
+<h4 id="fig-2324-impacted-subcapital-hip-fracture">Fig. 23.24 Impacted Subcapital Hip Fracture</h4>
+<hr>
+<h2 id="-骨折的間接徵象indirect-signs">🩺 骨折的間接徵象（Indirect Signs）</h2>
+<h3 id="table-235-骨折的間接徵象">Table 23.5 骨折的間接徵象</h3>
+<table>
+  <thead>
+      <tr>
+          <th>徵象</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>軟組織腫脹</td>
+          <td>常伴隨骨折，但不一定代表有骨折</td>
+      </tr>
+      <tr>
+          <td>正常脂肪條紋消失</td>
+          <td>如：遠端橈骨骨折時的 <strong>Pronator quadratus fat stripe</strong> 位移</td>
+      </tr>
+      <tr>
+          <td>關節積液</td>
+          <td>如：創傷性關節血腫造成的 <strong>Posterior fat-pad sign</strong></td>
+      </tr>
+      <tr>
+          <td>骨膜反應</td>
+          <td>有時癒合中的骨折才會首次顯現 stress fracture</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch23/ch23_p314_1.jpeg" alt="Pronator Quadratus Fat Plane"></p>
+<h4 id="fig-2325-pronator-quadratus-fat-plane">Fig. 23.25 Pronator Quadratus Fat Plane</h4>
+<hr>
+<h2 id="-骨折癒合fracture-healing">🔧 骨折癒合（Fracture Healing）</h2>
+<h3 id="癒合過程">癒合過程：</h3>
+<ol>
+<li><strong>立即</strong>：骨折處<strong>出血</strong></li>
+<li><strong>數週後</strong>：**造骨細胞（osteoclasts）**移除受損骨頭，骨折線可能輕微變寬</li>
+<li><strong>數週後</strong>：新骨（<strong>callus / 骨痂</strong>）開始橋接骨折縫隙</li>
+</ol>
+<h3 id="兩種癒合方式">兩種癒合方式：</h3>
+<blockquote>
+<p>⚠️ <strong>內骨膜癒合（Endosteal Healing）</strong>：骨折線變得模糊，最終消失<br>
+⚠️ <strong>外骨膜癒合（Periosteal Healing）</strong>：外部骨痂形成，橋接骨折處</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch23/ch23_p314_2.jpeg" alt="Healing Ulnar Fracture"></p>
+<h4 id="fig-2326-healing-ulnar-fracture">Fig. 23.26 Healing Ulnar Fracture</h4>
+<h3 id="table-236-影響骨折癒合的因素">Table 23.6 影響骨折癒合的因素</h3>
+<table>
+  <thead>
+      <tr>
+          <th>加速癒合</th>
+          <th>延遲癒合</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>年輕</td>
+          <td>高齡</td>
+      </tr>
+      <tr>
+          <td>早期固定</td>
+          <td>延遲固定</td>
+      </tr>
+      <tr>
+          <td>適當固定時間足夠</td>
+          <td>固定時間過短</td>
+      </tr>
+      <tr>
+          <td>良好血液供應</td>
+          <td>血液供應差</td>
+      </tr>
+      <tr>
+          <td>適當活動</td>
+          <td>類固醇</td>
+      </tr>
+      <tr>
+          <td>適當礦化</td>
+          <td>骨質疏鬆、軟骨病</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="癒合併發症">癒合併發症：</h3>
+<ul>
+<li><strong>延遲癒合（Delayed Union）</strong>：骨折在預期時間內未癒合</li>
+<li><strong>畸形癒合（Malunion）</strong>：癒合位置在機械或美觀上不可接受</li>
+<li><strong>不癒合（Nonunion）</strong>：骨折癒合<strong>不可能</strong>；特徵為<strong>平滑、硬化的骨折邊緣 + 碎片分離</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p315_1.jpeg" alt="Nonunion of Clavicular Fracture"></p>
+<h4 id="fig-2327-nonunion-of-clavicular-fracture">Fig. 23.27 Nonunion of Clavicular Fracture</h4>
+<hr>
+<h2 id="-脊椎創傷spinal-trauma">🦴 脊椎創傷（Spinal Trauma）</h2>
+<ul>
+<li>脊椎骨折比四肢骨折少見，但因<strong>脊髓損傷</strong>的風險而特別重要</li>
+<li><strong>CT</strong> 已取代傳統 X 光，成為評估脊椎創傷的首選</li>
+<li>最常見於 <strong>T12、L1、L2</strong>，佔所有胸腰椎骨折的 <strong>50% 以上</strong></li>
+<li>**壓迫性骨折（Compression fracture）**是最常見的脊椎骨折類型</li>
+</ul>
+<h3 id="三條頸椎線the-three-cervical-lines">三條頸椎線（The Three Cervical Lines）</h3>
+<p>三條平滑的弧形線應在頸椎側位片上完美相連：</p>
+<ol>
+<li><strong>最前方線</strong>：所有椎體<strong>前緣</strong>的連線</li>
+<li><strong>中間線</strong>：所有椎體<strong>後緣</strong>的連線</li>
+<li><strong>最後方線</strong>：所有椎板與棘突交界處的<strong>椎板線（spinolaminar white line）</strong></li>
+</ol>
+<p><img src="/learning_radiology/images/ch23/ch23_p315_2.jpeg" alt="The Three Cervical Lines"></p>
+<h4 id="fig-2328-the-three-cervical-lines">Fig. 23.28 The Three Cervical Lines</h4>
+<hr>
+<h3 id="jefferson-fracturec1-骨折">Jefferson Fracture（C1 骨折）</h3>
+<ul>
+<li><strong>C1 的骨折</strong>，通常涉及<strong>前弓和後弓</strong></li>
+<li>由**軸向負荷損傷（axial loading）**造成（如：跳水頭部撞擊池底）</li>
+<li><strong>特徵（radiographic hallmark）</strong>：張口位（open-mouth view）上，C1 的**側塊（lateral masses）**相對於 C2 <strong>雙側向外側偏移</strong></li>
+<li><strong>是一種自減壓骨折（self-decompressing fracture）</strong>，通常<strong>不會有神經學缺陷</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p316_1.jpeg" alt="Jefferson Fracture"></p>
+<h4 id="fig-2329-normal-open-mouth-view-and-jefferson-fracture">Fig. 23.29 Normal Open-mouth View and Jefferson Fracture</h4>
+<h3 id="hangmans-fracturec2-後方結構骨折">Hangman&rsquo;s Fracture（C2 後方結構骨折）</h3>
+<ul>
+<li><strong>C2 後方結構</strong>的骨折</li>
+<li>由**過伸-擠壓損傷（hyperextension-compression）**造成（如：未繫安全帶的車禍中，額頭撞擊擋風玻璃）</li>
+<li>骨折<strong>有效分離</strong>了 C2 椎體的後方與前方，使 C2 前方部分<strong>向前滑脫到 C3 上</strong></li>
+<li>通常<strong>無神經學缺陷</strong>（因為椎管變寬）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p316_2.jpeg" alt="Hangman’s Fracture"></p>
+<h4 id="fig-2330-hangmans-fracture">Fig. 23.30 Hangman&rsquo;s Fracture</h4>
+<h3 id="burst-fracture爆裂性骨折">Burst Fracture（爆裂性骨折）</h3>
+<ul>
+<li>最常見於<strong>頸椎、胸椎、上腰椎</strong></li>
+<li><strong>高能量軸向負荷損傷</strong>，椎間盤被撞入下方的椎體，椎體爆裂</li>
+<li>骨碎片<strong>向後進入椎管（retropulsed fragments）</strong></li>
+<li>大多數會有<strong>神經學缺陷</strong></li>
+<li><strong>CT</strong> 是識別椎管內骨碎片<strong>最佳</strong>的影像工具</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p317_1.jpeg" alt="Burst Fracture"></p>
+<h4 id="fig-2331-burst-fracture">Fig. 23.31 Burst Fracture</h4>
+<h3 id="chance-fracture水平脊椎骨折">Chance Fracture（水平脊椎骨折）</h3>
+<ul>
+<li>橫向骨折，通過<strong>整個椎體、椎弓根、棘突</strong></li>
+<li>通常與使用<strong>僅腰部安全帶</strong>的車禍有關</li>
+<li>常見於<strong>上腰椎-下胸椎</strong></li>
+<li><strong>高併發症</strong>：常合併腹部臟器損傷（尤其十二指腸、胰臟、腸繫膜）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch23/ch23_p317_2.jpeg" alt="Chance Fracture"></p>
+<h4 id="fig-2332-chance-fracture">Fig. 23.32 Chance Fracture</h4>
+<h3 id="locked-facets鎖定小關節">Locked Facets（鎖定小關節）</h3>
+<ul>
+<li>由**過度屈曲（hyperflexion）**造成</li>
+<li>下關節面滑移到上方椎體下關節面的<strong>前方</strong></li>
+<li>滑脫至少為椎體前後徑的 <strong>50%</strong></li>
+<li>幾乎<strong>必然導致神經學損傷</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>CT 上的 Naked Facet Sign</strong>：上關節面不再被上方下關節面包覆</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch23/ch23_p318_1.jpeg" alt="Normal and Bilateral Locked Facets"></p>
+<h4 id="fig-2333-normal-and-bilateral-locked-facets">Fig. 23.33 Normal and Bilateral Locked Facets</h4>
+<hr>
+<h2 id="-病理性骨折pathologic-fractures">🦴 病理性骨折（Pathologic Fractures）</h2>
+<ul>
+<li>在<strong>已有骨頭異常</strong>的情況下發生的骨折</li>
+<li>在<strong>極輕微或無創傷</strong>的情況下發生</li>
+</ul>
+<h3 id="insufficiency-fracture功能不全性骨折">Insufficiency Fracture（功能不全性骨折）</h3>
+<ul>
+<li><strong>骨質疏鬆</strong>導致骨骼強度降低</li>
+<li>最常見於<strong>停經後女性</strong></li>
+<li>常見部位：<strong>骨盆、胸椎、薦骨、脛骨、跟骨</strong></li>
+<li>典型表現：<strong>緻密硬化帶</strong>（而非透射線）</li>
+</ul>
+<blockquote>
+<p>⚠️ CT、MRI 或骨骼掃描比傳統 X 光更敏感</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch23/ch23_p318_2.jpeg" alt="Sacral Insufficiency Fractures"></p>
+<h4 id="fig-2334-sacral-insufficiency-fractures">Fig. 23.34 Sacral Insufficiency Fractures</h4>
+<h3 id="病理性骨折的診斷要點">病理性骨折的診斷要點：</h3>
+<ol>
+<li>必須先確認有骨折存在</li>
+<li>骨折周圍的骨頭應呈現<strong>異常密度或結構</strong>（代表潛在疾病）</li>
+</ol>
+<p><img src="/learning_radiology/images/ch23/ch23_p319_1.jpeg" alt="Pathologic Fracture"></p>
+<h4 id="fig-2335-pathologic-fracture">Fig. 23.35 Pathologic Fracture</h4>
+<hr>
+<h2 id="-case-quiz-23-解答">📝 Case Quiz 23 解答</h2>
+<p><strong>題目</strong>：31 歲男性，右側胸部鈍挫傷，有咳血。圖中顯示兩種肺創傷表現。</p>
+<p><strong>解答</strong>：圖中可見<strong>肺部撕裂傷（pulmonary laceration）</strong>（白箭頭）和周圍的<strong>肺部挫傷（pulmonary contusion）</strong>（黑箭頭）。肺部挫傷常在初期掩蓋肺部撕裂傷的存在。</p>
+<hr>
+<h2 id="-take-home-points">🎯 Take Home Points</h2>
+<ul>
+<li><strong>骨折</strong>是骨皮層連續性部分或完全的中斷</li>
+<li><strong>完全骨折</strong>（Complete fracture）涉及整個皮層；<strong>不完全骨折</strong>（Incomplete fracture）如 <strong>Torus</strong> 和 <strong>Greenstick</strong> 骨折，發生在骨頭較軟的兒童</li>
+<li>骨折線比營養管（nutrient canal）或生長板（growth plate）的透射線更黑、更尖銳、更鋸齒狀</li>
+<li><strong>脫位（Dislocation）</strong>：構成關節的兩塊骨頭不再接觸；<strong>半脫位（Subluxation）</strong>：仍部分接觸</li>
+<li>骨折依<strong>碎片數量</strong>、<strong>骨折線方向</strong>、<strong>空間關係</strong>、<strong>是否與外界相通</strong>來描述</li>
+<li>Simple fracture 有兩個碎片；Comminuted fracture 超過兩個碎片</li>
+<li>碎片關係描述四參數：<strong>移位、成角、縮短/分離、旋轉</strong></li>
+<li><strong>Avulsion fracture</strong>：由肌腱或韌帶強力拉扯造成</li>
+<li><strong>Stress fracture</strong>：傳統 X 光初期可能正常，數週後才出現骨膜新骨形成或緻密硬化帶</li>
+<li>常見 eponym 骨折：<strong>Colles</strong>（橈骨）、<strong>Smith</strong>（橈骨，掌側成角）、<strong>Jones</strong>（第五蹠骨）、<strong>Boxer</strong>（第五掌骨）、<strong>Lisfranc</strong> 脫位</li>
+<li>隱匿性骨折包括：<strong>Scaphoid、Buckle、Radial head、Supracondylar、後側肩脫位、髖部骨折</strong></li>
+<li>間接徵象：<strong>軟組織腫脹、脂肪條紋消失、關節積液、骨膜反應</strong></li>
+<li>骨折癒合：<strong>內骨膜癒合</strong>（骨折線模糊）和<strong>外骨膜癒合</strong>（外部骨痂橋接）</li>
+<li><strong>延遲癒合</strong>、<strong>畸形癒合</strong>、<strong>不癒合</strong>是三種癒合併發症</li>
+<li><strong>脊椎骨折</strong>比四肢骨折少見，但脊髓損傷風險極高；CT 已取代傳統 X 光</li>
+<li><strong>Jefferson</strong> 和 <strong>Hangman&rsquo;s</strong> 骨折是自減壓損傷，通常無神經學缺陷</li>
+<li><strong>病理性骨折</strong>：在已有骨病變的骨骼中，輕微創傷即發生的骨折</li>
+</ul>
+<hr>
+<h2 id="-專有名詞對照表">📖 專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Fracture</td>
+          <td>骨折</td>
+      </tr>
+      <tr>
+          <td>Simple fracture</td>
+          <td>簡單骨折</td>
+      </tr>
+      <tr>
+          <td>Comminuted fracture</td>
+          <td>粉碎性骨折</td>
+      </tr>
+      <tr>
+          <td>Segmental fracture</td>
+          <td>分段骨折</td>
+      </tr>
+      <tr>
+          <td>Butterfly fragment</td>
+          <td>蝴蝶碎片</td>
+      </tr>
+      <tr>
+          <td>Transverse fracture</td>
+          <td>橫向骨折</td>
+      </tr>
+      <tr>
+          <td>Oblique / Diagonal fracture</td>
+          <td>斜向骨折</td>
+      </tr>
+      <tr>
+          <td>Spiral fracture</td>
+          <td>螺旋形骨折</td>
+      </tr>
+      <tr>
+          <td>Displacement</td>
+          <td>移位</td>
+      </tr>
+      <tr>
+          <td>Angulation</td>
+          <td>成角</td>
+      </tr>
+      <tr>
+          <td>Shortening</td>
+          <td>短縮</td>
+      </tr>
+      <tr>
+          <td>Distraction</td>
+          <td>分離</td>
+      </tr>
+      <tr>
+          <td>Rotation</td>
+          <td>旋轉</td>
+      </tr>
+      <tr>
+          <td>Closed fracture</td>
+          <td>閉鎖性骨折</td>
+      </tr>
+      <tr>
+          <td>Open / Compound fracture</td>
+          <td>開放性/複雜性骨折</td>
+      </tr>
+      <tr>
+          <td>Avulsion fracture</td>
+          <td>撕脫性骨折</td>
+      </tr>
+      <tr>
+          <td>Stress fracture</td>
+          <td>疲勞性/壓力性骨折</td>
+      </tr>
+      <tr>
+          <td>Salter-Harris fracture</td>
+          <td>生長板骨折</td>
+      </tr>
+      <tr>
+          <td>Child abuse</td>
+          <td>兒童虐待</td>
+      </tr>
+      <tr>
+          <td>Colles fracture</td>
+          <td>Colles 骨折（遠端橈骨背側成角）</td>
+      </tr>
+      <tr>
+          <td>Smith fracture</td>
+          <td>Smith 骨折（遠端橈骨掌側成角）</td>
+      </tr>
+      <tr>
+          <td>Jones fracture</td>
+          <td>Jones 骨折（第五蹠骨基部骨折）</td>
+      </tr>
+      <tr>
+          <td>Boxer fracture</td>
+          <td>拳擊手骨折（第五掌骨頸骨折）</td>
+      </tr>
+      <tr>
+          <td>Lisfranc fracture-dislocation</td>
+          <td>Lisfranc 骨折脫位</td>
+      </tr>
+      <tr>
+          <td>Scaphoid fracture</td>
+          <td>舟狀骨骨折</td>
+      </tr>
+      <tr>
+          <td>Buckle fracture</td>
+          <td>嵌壓骨折</td>
+      </tr>
+      <tr>
+          <td>Radial head fracture</td>
+          <td>橈骨頭骨折</td>
+      </tr>
+      <tr>
+          <td>Supracondylar fracture</td>
+          <td>髁上骨折</td>
+      </tr>
+      <tr>
+          <td>Shoulder dislocation</td>
+          <td>肩關節脫位</td>
+      </tr>
+      <tr>
+          <td>Anterior dislocation</td>
+          <td>前側脫位</td>
+      </tr>
+      <tr>
+          <td>Posterior dislocation</td>
+          <td>後側脫位</td>
+      </tr>
+      <tr>
+          <td>Hip fracture</td>
+          <td>髖部骨折</td>
+      </tr>
+      <tr>
+          <td>Posterior fat-pad sign</td>
+          <td>後方脂肪墊徵象</td>
+      </tr>
+      <tr>
+          <td>Pronator quadratus fat stripe</td>
+          <td>旋前方肌脂肪條紋</td>
+      </tr>
+      <tr>
+          <td>Endosteal healing</td>
+          <td>內骨膜癒合</td>
+      </tr>
+      <tr>
+          <td>Periosteal healing</td>
+          <td>外骨膜癒合</td>
+      </tr>
+      <tr>
+          <td>Callus</td>
+          <td>骨痂</td>
+      </tr>
+      <tr>
+          <td>Delayed union</td>
+          <td>延遲癒合</td>
+      </tr>
+      <tr>
+          <td>Malunion</td>
+          <td>畸形癒合</td>
+      </tr>
+      <tr>
+          <td>Nonunion</td>
+          <td>不癒合</td>
+      </tr>
+      <tr>
+          <td>Pseudarthrosis</td>
+          <td>假關節</td>
+      </tr>
+      <tr>
+          <td>Jefferson fracture</td>
+          <td>Jefferson 骨折（C1 骨折）</td>
+      </tr>
+      <tr>
+          <td>Hangman&rsquo;s fracture</td>
+          <td>Hangman&rsquo;s 骨折（C2 後方結構骨折）</td>
+      </tr>
+      <tr>
+          <td>Burst fracture</td>
+          <td>爆裂性骨折</td>
+      </tr>
+      <tr>
+          <td>Chance fracture</td>
+          <td>水平脊椎骨折</td>
+      </tr>
+      <tr>
+          <td>Locked facets</td>
+          <td>鎖定小關節</td>
+      </tr>
+      <tr>
+          <td>Naked facet sign</td>
+          <td>裸露小關節徵象</td>
+      </tr>
+      <tr>
+          <td>Pathologic fracture</td>
+          <td>病理性骨折</td>
+      </tr>
+      <tr>
+          <td>Insufficiency fracture</td>
+          <td>功能不全性骨折</td>
+      </tr>
+      <tr>
+          <td>Avascular necrosis (AVN)</td>
+          <td>無血管性壞死</td>
+      </tr>
+      <tr>
+          <td>Osteomyelitis</td>
+          <td>骨髓炎</td>
+      </tr>
+      <tr>
+          <td>Growth plate / Physis</td>
+          <td>生長板</td>
+      </tr>
+      <tr>
+          <td>FOOSH (Fall On OutStretched Hand)</td>
+          <td>伸手撐地跌倒</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

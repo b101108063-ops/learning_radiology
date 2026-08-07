@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH27 辨識兒科疾病 - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch27-辨識兒科疾病">CH27 辨識兒科疾病</h1>
+<p><strong>Recognizing Pediatric Diseases</strong></p>
+<hr>
+<h2 id="-章節摘要">📖 章節摘要</h2>
+<p>本章節介紹新生兒和兒童常見的放射學疾病，包括：新生兒呼吸窘迫、兒童肺部疾病、頸部軟組織、攝入異物、生長板骨折（Salter-Harris 分型）、兒童虐待、壞死性結腸炎、食道閉鎖/氣管食道瘻管。</p>
+<hr>
+<h2 id="-新生兒呼吸窘迫neonatal-respiratory-distress">👶 新生兒呼吸窘迫（Neonatal Respiratory Distress）</h2>
+<h3 id="table-271-常見原因">Table 27.1 常見原因</h3>
+<table>
+  <thead>
+      <tr>
+          <th>疾病</th>
+          <th>特徵</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>暫時性新生兒呼吸急促（TTN）</td>
+          <td>最常見；自限性</td>
+      </tr>
+      <tr>
+          <td>新生兒呼吸窘迫症候群（NRDS）</td>
+          <td>早產兒；缺乏 surfactant</td>
+      </tr>
+      <tr>
+          <td>胎便吸入症候群（MAS）</td>
+          <td>足月/過熟兒</td>
+      </tr>
+      <tr>
+          <td>慢性肺疾病（CLD）</td>
+          <td>早產兒長期氧氣依賴</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="暫時性新生兒呼吸急促transient-tachypnea-of-the-newborn-ttn">暫時性新生兒呼吸急促（Transient Tachypnea of the Newborn, TTN）</h3>
+<ul>
+<li><strong>新生兒呼吸窘迫最常見的原因</strong></li>
+<li>常見於：<strong>剖腹產</strong>或<strong>急產</strong>的嬰兒</li>
+<li>由於肺部液體清除延遲</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li>肺部通常<strong>過度充氣</strong></li>
+<li>肺門周圍條紋密度（streaky perihilar linear densities）</li>
+<li><strong>葉間裂隙積液</strong></li>
+<li><strong>層狀肋膜積液（laminar pleural effusions）</strong></li>
+</ul>
+</blockquote>
+<hr>
+<h3 id="新生兒呼吸窘迫症候群neonatal-respiratory-distress-syndrome-nrds">新生兒呼吸窘迫症候群（Neonatal Respiratory Distress Syndrome, NRDS）</h3>
+<p>又稱：Hyaline Membrane Disease / Surfactant 缺乏症</p>
+<ul>
+<li><strong>早產兒的疾病</strong>（胎齡越小，發生率越高）</li>
+<li>由於<strong>肺 surfactant 缺乏</strong>造成</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li><strong>瀰漫性毛玻璃或細顆粒狀外觀</strong></li>
+<li><strong>雙側對稱分布</strong></li>
+<li>**空氣支氣管徵象（Air bronchograms）**常見</li>
+<li>肺部通常<strong>充氣不足（hypoaerated）</strong></li>
+</ul>
+</blockquote>
+<hr>
+<h3 id="胎便吸入症候群meconium-aspiration-syndrome-mas">胎便吸入症候群（Meconium Aspiration Syndrome, MAS）</h3>
+<ul>
+<li><strong>足月/過熟新生兒</strong>呼吸窘迫的常見原因</li>
+<li>由於胎兒窘迫時吸入含胎便的羊水造成</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li>肺部<strong>過度充氣</strong></li>
+<li>瀰漫性<strong>繩索樣密度（ropey densities）</strong></li>
+<li>可有<strong>片狀肺不張</strong>區域伴隨<strong>空氣滯留</strong>造成的透亮區</li>
+</ul>
+</blockquote>
+<hr>
+<h3 id="慢性肺疾病chronic-lung-disease-of-infancy-cld">慢性肺疾病（Chronic Lung Disease of Infancy, CLD）</h3>
+<p>又稱：Bronchopulmonary Dysplasia</p>
+<ul>
+<li><strong>早產兒</strong>急性肺疾病（通常 NRDS）的後遺症</li>
+<li>嬰兒有<strong>補充氧氣依賴</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li>肺部通常<strong>過度充氣</strong></li>
+<li><strong>海綿狀外觀</strong>（atelecasis 的粗糙線狀密度 + 氣囊滯留造成的透亮區混合）</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="-治療的併發症氣漏air-leak">💨 治療的併發症：氣漏（Air Leak）</h2>
+<blockquote>
+<p>⚠️ 在 TTN、NRDS、MAS 和 CLD 中，症狀突然惡化應懷疑<strong>氣漏</strong>——正壓通氣的併發症</p>
+</blockquote>
+<h3 id="table-272-氣漏表現">Table 27.2 氣漏表現</h3>
+<table>
+  <thead>
+      <tr>
+          <th>併發症</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>肺間質性氣腫（Pulmonary interstitial emphysema）</strong></td>
+          <td>肺泡破裂，空氣沿支氣管血管束擴散</td>
+      </tr>
+      <tr>
+          <td><strong>氣胸（Pneumothorax）</strong></td>
+          <td>肺泡破裂，空氣進入肋膜腔</td>
+      </tr>
+      <tr>
+          <td><strong>縱隔氣腫（Pneumomediastinum）</strong></td>
+          <td>空氣到達縱隔</td>
+      </tr>
+      <tr>
+          <td><strong>心包膜積氣（Pneumopericardium）</strong></td>
+          <td>積蓄在心包膜</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="spinnaker-sail-sign帆船徵象">Spinnaker Sail Sign（帆船徵象）</h3>
+<ul>
+<li>縱隔氣腫時，兩側胸腺被向上向外推，形成類似帆船帆的外觀</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p350_1.jpeg" alt="Spinnaker Sail Sign from Pneumomediastinum"></p>
+<h4 id="fig-278-spinnaker-sail-sign-from-pneumomediastinum">Fig. 27.8 Spinnaker Sail Sign from Pneumomediastinum</h4>
+<hr>
+<h2 id="-兒童肺部疾病">🫁 兒童肺部疾病</h2>
+<h3 id="反應性氣道疾病--細支氣管炎reactive-airways-disease--bronchiolitis">反應性氣道疾病 / 細支氣管炎（Reactive Airways Disease / Bronchiolitis）</h3>
+<ul>
+<li>是一個通用術語，包括喘鳴、呼吸急促、咳嗽</li>
+<li>初始發作常稱為<strong>細支氣管炎</strong></li>
+<li>與慢性<strong>氣喘</strong>不同，通常是<strong>暫時性</strong>的</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li><strong>支氣管周圍增厚（Peribronchial thickening）</strong></li>
+<li>支氣管横切面可見為小甜甜圈樣密度</li>
+<li>可有<strong>肺部過度充氣</strong></li>
+<li>可有黏液栓塞造成的<strong>肺不張</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p351_1.jpeg" alt="Reactive Airways Disease"></p>
+<h4 id="fig-2710-reactive-airways-disease">Fig. 27.10 Reactive Airways Disease</h4>
+<hr>
+<h3 id="氣喘asthma">氣喘（Asthma）</h3>
+<ul>
+<li><strong>臨床診斷</strong>，非放射學診斷</li>
+<li>胸片可幫助確定<strong>原因或併發症</strong></li>
+<li>併發症包括：<strong>肺不張（黏液栓塞）、氣胸、縱隔氣腫</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li>急性發作時或後：肺部<strong>過度充氣</strong>、橫膈扁平</li>
+<li>可有<strong>支氣管周圍增厚</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p351_2.jpeg" alt="Asthmatic with Pneumomediastinum"></p>
+<h4 id="fig-2711-asthmatic-with-pneumomediastinum">Fig. 27.11 Asthmatic with Pneumomediastinum</h4>
+<hr>
+<h3 id="肺炎pneumonia">肺炎（Pneumonia）</h3>
+<ul>
+<li>年齡是決定<strong>病因和臨床表現</strong>的重要因素</li>
+</ul>
+<table>
+  <thead>
+      <tr>
+          <th>年齡</th>
+          <th>常見原因</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>新生兒</td>
+          <td>B 群 β 溶血性鏈球菌</td>
+      </tr>
+      <tr>
+          <td>較大嬰兒</td>
+          <td>呼吸道病毒（RSV、副流感病毒、流感、腺病毒）；&gt;5 歲：黴漿菌</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li><strong>細菌性肺炎</strong>：通常<strong>肺葉實化（lobar consolidation）<strong>或</strong>圓形肺炎</strong>，10-30% 有肋膜積液</li>
+<li><strong>病毒性肺炎</strong>：通常<strong>間質浸潤</strong>或<strong>斑片狀實化</strong>（支氣管肺炎表現）</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="-頸部軟組織soft-tissues-of-the-neck">🔎 頸部軟組織（Soft Tissues of the Neck）</h2>
+<h3 id="增殖腺和扁桃腺tonsils-and-adenoids">增殖腺和扁桃腺（Tonsils and Adenoids）</h3>
+<ul>
+<li>新生兒時無可见增殖腺</li>
+<li>通常在 <strong>3-6 個月</strong>才可見放射學影像</li>
+<li>增殖腺可生長至約 <strong>6 歲</strong>，而後逐漸退化</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光診斷重點</strong>：</p>
+<ul>
+<li>頸部側位片是主要影像學檢查</li>
+<li>拍片時頸部應<strong>伸展</strong></li>
+<li>測量不準確；重點是<strong>鼻咽氣道的狹窄程度</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p372_1.jpeg" alt="Enlarged Adenoids"></p>
+<h4 id="fig-2713-enlarged-adenoids">Fig. 27.13 Enlarged Adenoids</h4>
+<hr>
+<h3 id="急性會厭炎epiglottitis">急性會厭炎（Epiglottitis）</h3>
+<ul>
+<li><strong>可危及生命</strong>的醫療緊急情況</li>
+<li>由<strong>會厭和杓狀會厭皺襞水腫</strong>造成氣道阻塞</li>
+<li>最常見病原：過去為 <strong>B 型流感嗜血桿菌（Haemophilus influenzae type B）</strong></li>
+<li>疫苗普及後發生率大幅下降</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>臨床三聯徵</strong>：流口水、嚴重吞嚥困難、伴隨吸氣喘鳴的呼吸窘迫</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>X 光表現</strong>：</p>
+<ul>
+<li><strong>會厭增大</strong>（不應拇指大小）</li>
+<li><strong>杓狀會厭皺襞增厚</strong></li>
+<li>有時可見吸氣時<strong>聲門下氣管狹窄</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p373_1.jpeg" alt="Epiglottitis"></p>
+<h4 id="fig-2714-epiglottitis">Fig. 27.14 Epiglottitis</h4>
+<hr>
+<h3 id="哮吼croup--laryngotracheobronchitis">哮吼（Croup / Laryngotracheobronchitis）</h3>
+<ul>
+<li>通常為<strong>病毒性</strong>，最常見：<strong>副流感病毒</strong></li>
+<li>好發年齡：<strong>6 個月至 3 歲</strong>（比會厭炎年幼）</li>
+<li>典型症狀：<strong>犬吠樣咳嗽</strong>、聲音嘶啞、吸氣喘鳴</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>X 光三重點（側位軟組織頸部 X 光）</strong>：</p>
+<ol>
+<li><strong>咽下部（Hypopharynx）擴張</strong></li>
+<li><strong>喉室（Laryngeal ventricle）擴張</strong></li>
+<li><strong>聲門下氣管模糊/狹窄</strong></li>
+</ol>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p373_2.jpeg" alt="Laryngotracheobronchitis (Croup)"></p>
+<h4 id="fig-2715-laryngotracheobronchitis-croup">Fig. 27.15 Laryngotracheobronchitis (Croup)</h4>
+<hr>
+<h2 id="-攝入異物ingested-foreign-bodies">🔩 攝入異物（Ingested Foreign Bodies）</h2>
+<ul>
+<li>大多數發生在 <strong>6 個月至 6 歲</strong></li>
+<li>超過 <strong>80%</strong> 可自行排出</li>
+<li>常見：硬幣、玩具、雞骨頭（不透射線）、魚骨（不透射線）</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>兩種特殊危險異物</strong>：</p>
+<ol>
+<li><strong>鈕扣電池（Button battery）</strong>：應<strong>緊急移除</strong>（可造成穿孔）</li>
+<li><strong>多顆磁鐵</strong>：可造成腸道穿孔（將腸道吸引在一起）</li>
+</ol>
+</blockquote>
+<blockquote>
+<p>⚠️ <strong>X 光辨識要點</strong>：</p>
+<ul>
+<li>食道中的硬幣：<strong>前後位呈圓形</strong>，側位呈扁平（因為食道前後徑寬）</li>
+<li>氣管中的硬幣：<strong>前後位呈end-on</strong>，側位呈圓形（因為氣管形狀）</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch27/ch27_p374_1.jpeg" alt="Ingested Coin in the Esophagus"></p>
+<h4 id="fig-2717-ingested-coin-in-the-esophagus">Fig. 27.17 Ingested Coin in the Esophagus</h4>
+<hr>
+<h2 id="-嬰兒心臟肥大的辨識recognizing-cardiomegaly-in-infants">👶 嬰兒心臟肥大的辨識（Recognizing Cardiomegaly in Infants）</h2>
+<ul>
+<li>新生兒和嬰兒心臟通常<strong>相對胸廓較大</strong></li>
+<li>成人心胸比 &gt; 50% 為異常；嬰兒可達 <strong>65%</strong> 仍屬正常</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>胸腺可能重疊心臟</strong>，有時類似心臟肥大
+正常胸腺略有分葉狀外觀</p>
+</blockquote>
+<hr>
+<h2 id="-生長板骨折salter-harris-分型">🦴 生長板骨折：Salter-Harris 分型</h2>
+<ul>
+<li>生長板（Epiphyseal plate / Physis）在成長中的骨骼中最脆弱</li>
+<li><strong>約佔兒童骨折的 30%</strong></li>
+<li>只發生在<strong>骨骼未成熟個體</strong></li>
+</ul>
+<h3 id="table-273-salter-harris-分型">Table 27.3 Salter-Harris 分型</h3>
+<table>
+  <thead>
+      <tr>
+          <th>分型</th>
+          <th>受傷結構</th>
+          <th>預後</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Type I</strong></td>
+          <td>僅生長板</td>
+          <td>良好</td>
+      </tr>
+      <tr>
+          <td><strong>Type II</strong></td>
+          <td>生長板 + 骨幹</td>
+          <td><strong>最常見</strong>；良好</td>
+      </tr>
+      <tr>
+          <td><strong>Type III</strong></td>
+          <td>生長板 + 骨骺</td>
+          <td>關節內骨折；較差</td>
+      </tr>
+      <tr>
+          <td><strong>Type IV</strong></td>
+          <td>生長板 + 骨骺 + 骨幹</td>
+          <td>較差</td>
+      </tr>
+      <tr>
+          <td><strong>Type V</strong></td>
+          <td>生長板壓砸傷</td>
+          <td><strong>最差</strong>；難以早期診斷</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="type-i僅生長板骨折">Type I：僅生長板骨折</h3>
+<ul>
+<li>**滑動性股骨骨骺（SCFE）**是 Type I 的表現</li>
+<li>SCFE 好發於較高/較重的<strong>青春期前和青春期男孩</strong></li>
+<li>股骨頭骨骺向<strong>下、內、後</strong>滑脫</li>
+<li>可造成<strong>股骨頭無血管性壞死</strong>（15%）</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p376_1.jpeg" alt="Slipped Capital Femoral Epiphysis (SCFE)"></p>
+<h4 id="fig-2721-slipped-capital-femoral-epiphysis-scfe">Fig. 27.21 Slipped Capital Femoral Epiphysis (SCFE)</h4>
+<h3 id="type-ii生長板--骨幹">Type II：生長板 + 骨幹</h3>
+<ul>
+<li><strong>最常見的 Salter-Harris 骨折（75%）</strong></li>
+<li>常見於<strong>遠端橈骨</strong></li>
+<li>癒合通常快速，生長很少受影響</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p376_2.jpeg" alt="Salter-Harris II Fracture"></p>
+<h4 id="fig-2722-salter-harris-ii-fracture">Fig. 27.22 Salter-Harris II Fracture</h4>
+<h3 id="type-iii生長板--骨骺">Type III：生長板 + 骨骺</h3>
+<ul>
+<li>骨折線通過<strong>骨骺</strong>，進入<strong>關節空間</strong></li>
+<li>可導致<strong>創傷後關節炎</strong>或<strong>不對稱生長板融合</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p377_1.jpeg" alt="Salter-Harris III Fracture"></p>
+<h4 id="fig-2723-salter-harris-iii-fracture">Fig. 27.23 Salter-Harris III Fracture</h4>
+<h3 id="type-iv生長板--骨骺--骨幹">Type IV：生長板 + 骨骺 + 骨幹</h3>
+<ul>
+<li>預後<strong>比 Type I、II 差</strong></li>
+<li>可導致生長板<strong>早期、不對稱融合</strong></li>
+<li>可能造成<strong>腿長差異、角度畸形</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p377_2.jpeg" alt="Salter-Harris IV Fracture"></p>
+<h4 id="fig-2724-salter-harris-iv-fracture">Fig. 27.24 Salter-Harris IV Fracture</h4>
+<h3 id="type-v生長板壓砸傷">Type V：生長板壓砸傷</h3>
+<ul>
+<li><strong>罕見</strong>，與血管損傷相關</li>
+<li>可導致生長板<strong>早期融合</strong></li>
+<li>在傳統 X 光上難以早期診斷</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p377_3.jpeg" alt="Salter-Harris V Fracture"></p>
+<h4 id="fig-2725-salter-harris-v-fracture">Fig. 27.25 Salter-Harris V Fracture</h4>
+<hr>
+<h2 id="-兒童虐待child-abuse">🚸 兒童虐待（Child Abuse）</h2>
+<h3 id="高度懷疑虐待的骨折table-274">高度懷疑虐待的骨折（Table 27.4）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>部位</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>遠端股骨、遠端肱骨、腕關節、踝關節</strong></td>
+          <td>骨骺 corner 骨折</td>
+      </tr>
+      <tr>
+          <td>多處</td>
+          <td>不同癒合階段的骨折</td>
+      </tr>
+      <tr>
+          <td>股骨、肱骨、脛骨</td>
+          <td><strong>&lt; 1 歲</strong> 的螺旋形骨折</td>
+      </tr>
+      <tr>
+          <td><strong>後側肋骨、撕脫的棘突</strong></td>
+          <td>&lt; 5 歲罕見於意外創傷</td>
+      </tr>
+      <tr>
+          <td>多處顱骨骨折</td>
+          <td>特別是凹陷、粉碎性、雙側</td>
+      </tr>
+      <tr>
+          <td>豐富骨痂形成的骨折</td>
+          <td>代表重複創傷且無固定</td>
+      </tr>
+      <tr>
+          <td>掌骨和蹠骨骨折</td>
+          <td>&lt; 5 歲罕見</td>
+      </tr>
+      <tr>
+          <td>胸骨、肩胛骨骨折</td>
+          <td>脊椎體骨折和半脫位</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="骨骺-corner-骨折mpc--metaphyseal-corner-fracture">骨骺 Corner 骨折（MPC / Metaphyseal Corner Fracture）</h3>
+<ul>
+<li>由於快速旋轉造成的小型剪切型骨折</li>
+<li>被視為<strong>虐待的診斷性證據</strong></li>
+<li>可有 <strong>bucket-handle 外觀</strong></li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p378_1.jpeg" alt="Child Abuse"></p>
+<h4 id="fig-2726-child-abuse">Fig. 27.26 Child Abuse</h4>
+<hr>
+<h2 id="-壞死性結腸炎necrotizing-enterocolitis-nec">🫧 壞死性結腸炎（Necrotizing Enterocolitis, NEC）</h2>
+<ul>
+<li><strong>新生兒最常見的胃腸道急症</strong></li>
+<li>早產兒較常見，但足月兒也可發生（通常有先前行心病史或母親使用古柯鹼）</li>
+<li><strong>發病通常在出生後第一週內</strong></li>
+</ul>
+<h3 id="臨床發現">臨床發現：</h3>
+<ul>
+<li>餵食不耐受、腹脹、腸鳴音減弱</li>
+</ul>
+<h3 id="x-光發現">X 光發現：</h3>
+<ul>
+<li><strong>Pneumatosis intestinalis（腸壁積氣）</strong>——新生兒 NEC 的<strong>特徵性病徵</strong></li>
+<li>腸道擴張、腸壁增厚（腸道分離）</li>
+<li><strong>門靜脈積氣（Portal venous gas）</strong>——肝臟邊緣可見分支狀空氣密度</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p379_1.jpeg" alt="Necrotizing Enterocolitis, Portal Venous Gas"></p>
+<h4 id="fig-2728-necrotizing-enterocolitis-portal-venous-gas">Fig. 27.28 Necrotizing Enterocolitis, Portal Venous Gas</h4>
+<h3 id="併發症">併發症：</h3>
+<ul>
+<li><strong>腸道狹窄</strong></li>
+<li><strong>短腸症候群</strong></li>
+<li>死亡率：&lt; 1500 克嬰兒為 <strong>10-44%</strong></li>
+</ul>
+<hr>
+<h2 id="-食道閉鎖--氣管食道瘻管esophageal-atresia-withwithout-tef">🔗 食道閉鎖 / 氣管食道瘻管（Esophageal Atresia with/without TEF）</h2>
+<ul>
+<li><strong>最常見的形式</strong>：盲端食道 + 氣管與遠端食道殘餘之間的瘻管連接</li>
+<li>常與其他胃腸道異常相關（肛門閉鎖、十二指腸閉鎖或狹窄）</li>
+<li>與 <strong>VACTERL</strong> 症候群相關</li>
+</ul>
+<h3 id="vacterl-縮寫">VACTERL 縮寫：</h3>
+<table>
+  <thead>
+      <tr>
+          <th>字母</th>
+          <th>異常</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>V</strong></td>
+          <td>Vertebral anomalies（脊椎異常）</td>
+      </tr>
+      <tr>
+          <td><strong>A</strong></td>
+          <td>Anal atresia（肛門閉鎖）</td>
+      </tr>
+      <tr>
+          <td><strong>C</strong></td>
+          <td>Cardiac abnormalities（心臟異常）</td>
+      </tr>
+      <tr>
+          <td><strong>T E</strong></td>
+          <td>TEF and/or Esophageal atresia（氣管食道瘻管/食道閉鎖）</td>
+      </tr>
+      <tr>
+          <td><strong>R</strong></td>
+          <td>Renal agenesis or dysplasia（腎發育不全或發育不良）</td>
+      </tr>
+      <tr>
+          <td><strong>L</strong></td>
+          <td>Limb defects（肢體缺陷）</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="x-光發現-1">X 光發現：</h3>
+<ul>
+<li><strong>無瘻管的食道閉鎖</strong>：無空氣進入胃腸道，腹部<strong>無氣</strong></li>
+<li><strong>有遠端瘻管</strong>（最常見類型）：
+<ul>
+<li>腹部有氣（經氣管到達）</li>
+<li>可見<strong>盲端擴張食道</strong>（如有管子會kink）</li>
+</ul>
+</li>
+</ul>
+<p><img src="/learning_radiology/images/ch27/ch27_p380_1.jpeg" alt="Esophageal Atresia with a Tracheoesophageal Fistula (TEF)"></p>
+<h4 id="fig-2729-esophageal-atresia-with-a-tracheoesophageal-fistula-tef">Fig. 27.29 Esophageal Atresia with a Tracheoesophageal Fistula (TEF)</h4>
+<hr>
+<h2 id="-case-quiz-27-解答">📝 Case Quiz 27 解答</h2>
+<p><strong>題目</strong>：圖中顯示多發性正在癒合的肋骨骨折（白箭頭）。所有骨折均涉及後側肋骨。</p>
+<p><strong>解答</strong>：研究顯示，在 <strong>3 歲以下兒童</strong>，肋骨骨折與虐待之間有極高的正預測值，特別是當骨折為多發性且主要位於後側和外側時（如本案例）。肋骨骨折可能是高達 <strong>1/3</strong> 患者虐待的唯一骨骼跡象。</p>
+<hr>
+<h2 id="-take-home-points">🎯 Take Home Points</h2>
+<ul>
+<li><strong>TTN</strong> 是新生兒呼吸窘迫最常見的原因，常見於剖腹產或急產</li>
+<li><strong>NRDS</strong> 是早產兒疾病，因 surfactant 缺乏；X光呈毛玻璃顆粒狀，有空氣支氣管徵象</li>
+<li><strong>胎便吸入</strong>是足月/過熟兒的常見原因；肺部過度充氣伴繩索樣密度</li>
+<li><strong>CLD</strong> 是早產兒長期氧氣依賴；海綿狀外觀</li>
+<li><strong>氣漏</strong>是正壓通氣的併發症，包括肺間質性氣腫、氣胸、縱隔氣腫、心包膜積氣</li>
+<li><strong>細支氣管炎/反應性氣道疾病</strong>：喘鳴、咳嗽；X光有支氣管周圍增厚</li>
+<li><strong>氣喘</strong>是臨床診斷；胸片可顯示原因或併發症</li>
+<li><strong>增殖腺增大</strong>的關鍵發現：鼻咽氣道顯著狹窄或消失</li>
+<li><strong>急性會厭炎</strong>可危及生命；會厭不應拇指大小；比哮吼年長（3-6 歲 vs 6個月至3歲）</li>
+<li><strong>哮吼</strong>通常為病毒性；X光三點：咽下部擴張、喉室擴張、聲門下氣管模糊/狹窄</li>
+<li><strong>異物攝入</strong>大多在6個月至6歲；鈕扣電池和磁鐵應移除</li>
+<li>嬰兒心胸比可達 <strong>65%</strong> 仍屬正常；胸腺可能類似心臟肥大</li>
+<li><strong>Salter-Harris 分型</strong>是生長板骨折的分類；Type I、II 預後良好；Type IV、V 預後差</li>
+<li><strong>兒童虐待</strong>高度懷疑的骨折：骨骺 corner 骨折、後側肋骨骨折、多發不同癒合階段的骨折</li>
+<li><strong>NEC</strong> 是新生兒最常見的胃腸道急症；Pneumatosis intestinalis 是特徵；可見門靜脈積氣</li>
+<li><strong>食道閉鎖/TEF</strong> 最常見形式是盲端食道+遠端氣管食道瘻管；與 VACTERL 相關</li>
+</ul>
+<hr>
+<h2 id="-專有名詞對照表">📖 專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Neonatal respiratory distress</td>
+          <td>新生兒呼吸窘迫</td>
+      </tr>
+      <tr>
+          <td>Transient tachypnea of the newborn (TTN)</td>
+          <td>暫時性新生兒呼吸急促</td>
+      </tr>
+      <tr>
+          <td>Neonatal respiratory distress syndrome (NRDS)</td>
+          <td>新生兒呼吸窘迫症候群</td>
+      </tr>
+      <tr>
+          <td>Hyaline membrane disease</td>
+          <td>透明膜疾病</td>
+      </tr>
+      <tr>
+          <td>Surfactant deficiency</td>
+          <td>Surfactant 缺乏</td>
+      </tr>
+      <tr>
+          <td>Meconium aspiration syndrome (MAS)</td>
+          <td>胎便吸入症候群</td>
+      </tr>
+      <tr>
+          <td>Chronic lung disease of infancy (CLD)</td>
+          <td>嬰兒慢性肺疾病</td>
+      </tr>
+      <tr>
+          <td>Bronchopulmonary dysplasia</td>
+          <td>支氣管肺發育不良</td>
+      </tr>
+      <tr>
+          <td>Air leak</td>
+          <td>氣漏</td>
+      </tr>
+      <tr>
+          <td>Pulmonary interstitial emphysema</td>
+          <td>肺間質性氣腫</td>
+      </tr>
+      <tr>
+          <td>Pneumothorax</td>
+          <td>氣胸</td>
+      </tr>
+      <tr>
+          <td>Pneumomediastinum</td>
+          <td>縱隔氣腫</td>
+      </tr>
+      <tr>
+          <td>Pneumopericardium</td>
+          <td>心包膜積氣</td>
+      </tr>
+      <tr>
+          <td>Spinnaker sail sign</td>
+          <td>帆船徵象</td>
+      </tr>
+      <tr>
+          <td>Reactive airways disease</td>
+          <td>反應性氣道疾病</td>
+      </tr>
+      <tr>
+          <td>Bronchiolitis</td>
+          <td>細支氣管炎</td>
+      </tr>
+      <tr>
+          <td>Peribronchial thickening</td>
+          <td>支氣管周圍增厚</td>
+      </tr>
+      <tr>
+          <td>Asthma</td>
+          <td>氣喘</td>
+      </tr>
+      <tr>
+          <td>Pneumonia</td>
+          <td>肺炎</td>
+      </tr>
+      <tr>
+          <td>Tonsils</td>
+          <td>扁桃腺</td>
+      </tr>
+      <tr>
+          <td>Adenoids</td>
+          <td>增殖腺</td>
+      </tr>
+      <tr>
+          <td>Epiglottitis</td>
+          <td>急性會厭炎</td>
+      </tr>
+      <tr>
+          <td>Croup</td>
+          <td>哮吼</td>
+      </tr>
+      <tr>
+          <td>Laryngotracheobronchitis</td>
+          <td>喉氣管支氣管炎</td>
+      </tr>
+      <tr>
+          <td>Steeple sign</td>
+          <td>尖塔徵象</td>
+      </tr>
+      <tr>
+          <td>Foreign body ingestion</td>
+          <td>異物攝入</td>
+      </tr>
+      <tr>
+          <td>Button battery</td>
+          <td>鈕扣電池</td>
+      </tr>
+      <tr>
+          <td>Magnet</td>
+          <td>磁鐵</td>
+      </tr>
+      <tr>
+          <td>Cardiomegaly</td>
+          <td>心臟肥大</td>
+      </tr>
+      <tr>
+          <td>Cardiothoracic ratio</td>
+          <td>心胸比</td>
+      </tr>
+      <tr>
+          <td>Thymus</td>
+          <td>胸腺</td>
+      </tr>
+      <tr>
+          <td>Salter-Harris fracture</td>
+          <td>Salter-Harris 骨折</td>
+      </tr>
+      <tr>
+          <td>Growth plate / Physis</td>
+          <td>生長板</td>
+      </tr>
+      <tr>
+          <td>Slipped capital femoral epiphysis (SCFE)</td>
+          <td>滑動性股骨骨骺</td>
+      </tr>
+      <tr>
+          <td>Metaphyseal corner fracture</td>
+          <td>骨骺 corner 骨折</td>
+      </tr>
+      <tr>
+          <td>Child abuse</td>
+          <td>兒童虐待</td>
+      </tr>
+      <tr>
+          <td>Necrotizing enterocolitis (NEC)</td>
+          <td>壞死性結腸炎</td>
+      </tr>
+      <tr>
+          <td>Pneumatosis intestinalis</td>
+          <td>腸壁積氣</td>
+      </tr>
+      <tr>
+          <td>Portal venous gas</td>
+          <td>門靜脈積氣</td>
+      </tr>
+      <tr>
+          <td>Short-gut syndrome</td>
+          <td>短腸症候群</td>
+      </tr>
+      <tr>
+          <td>Esophageal atresia</td>
+          <td>食道閉鎖</td>
+      </tr>
+      <tr>
+          <td>Tracheoesophageal fistula (TEF)</td>
+          <td>氣管食道瘻管</td>
+      </tr>
+      <tr>
+          <td>VACTERL</td>
+          <td>VACTERL 症候群</td>
+      </tr>
+  </tbody>
+</table>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

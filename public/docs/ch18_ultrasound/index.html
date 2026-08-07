@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CH18 Ultrasonography - Learning Radiology 學習放射科</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 0 auto; padding: 0 1rem; line-height: 1.7; color: #333; }
+header { border-bottom: 3px solid #1a5276; padding: 1rem 0; margin-bottom: 2rem; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header h1 a { color: #1a5276; text-decoration: none; }
+nav { background: #f4f4f4; padding: 0.75rem 1rem; border-radius: 5px; margin-bottom: 1.5rem; }
+nav a { color: #2874a6; text-decoration: none; margin-right: 1.5rem; font-size: 0.95rem; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; color: #1a5276; }
+h1 { color: #1a5276; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+h2 { color: #2874a6; margin-top: 2rem; }
+h3 { color: #1a6a8a; margin-top: 1.5rem; }
+h4 { color: #555; margin-top: 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background: #eaf2f8; color: #1a5276; }
+tr:nth-child(even) { background: #f9f9f9; }
+blockquote { background: #fef9e7; border-left: 4px solid #f39c12; padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 5px 5px 0; }
+blockquote p { margin: 0.3rem 0; }
+code { background: #f4f4f4; padding: 0.15rem 0.4rem; border-radius: 3px; font-size: 0.9em; }
+pre { background: #2c3e50; color: #ecf0f1; padding: 1rem; overflow-x: auto; border-radius: 5px; font-size: 0.85rem; }
+pre code { background: none; padding: 0; color: inherit; }
+img { max-width: 100%; height: auto; border-radius: 5px; margin: 1rem 0; }
+figure { margin: 1.5rem 0; text-align: center; }
+figcaption { font-size: 0.85rem; color: #666; margin-top: 0.3rem; font-style: italic; }
+.warning { background: #fadbd8; border-left-color: #e74c3c; }
+.tip { background: #d5f5e3; border-left-color: #27ae60; }
+.key-point { background: #eaf2f8; border-left-color: #1a5276; border-left-width: 4px; padding: 0.75rem 1rem; margin: 1rem 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: 0.3rem 0; }
+footer { border-top: 1px solid #ddd; padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: #888; font-size: 0.85rem; }
+.breadcrumb { font-size: 0.85rem; color: #888; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #888; }
+.chapter-nav { display: flex; justify-content: space-between; margin: 2rem 0; padding: 1rem; background: #eaf2f8; border-radius: 5px; }
+.chapter-nav a { color: #1a5276; text-decoration: none; font-weight: 500; }
+.chapter-nav a:hover { text-decoration: underline; }
+hr { border: none; border-top: 1px solid #eee; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<header>
+<h1><a href="/">Learning Radiology 學習放射科</a></h1>
+</header>
+<nav>
+<a href="/">首頁</a>
+<a href="/docs/ch1_recognizing_anything/">CH1</a>
+<a href="/docs/ch2_pulmonary_anatomy/">CH2</a>
+<a href="/docs/ch3_cardiac_anatomy/">CH3</a>
+<a href="/docs/">所有章節</a>
+</nav>
+<main>
+
+<h1 id="ch18-超音譜學原理及在腹部與骨盆腔影像的應用">CH18 超音譜學：原理及在腹部與骨盆腔影像的應用</h1>
+<h2 id="ultrasonography-understanding-the-principles-and-its-uses-in-abdominal-and-pelvic-imaging">(Ultrasonography: Understanding the Principles and Its Uses in Abdominal and Pelvic Imaging)</h2>
+<h2 id="章節摘要">章節摘要</h2>
+<p>本章由 Peter S. Wang, MD 撰寫，介紹超音譜學（Ultrasonography, US）的基本原理及其在腹部和骨盆腔影像的主要臨床應用。US 是一種利用高頻聲波反射成像的無創、無游離輻射的診斷工具。</p>
+<hr>
+<h2 id="1-超音譜學原理how-it-works">1. 超音譜學原理（How It Works）</h2>
+<h3 id="三大核心組成">三大核心組成</h3>
+<blockquote>
+<p>⚠️ <strong>重要：聲像圖（Sonogram）的產生依賴三個主要組成</strong>：</p>
+<ol>
+<li><strong>高頻聲波的產生</strong></li>
+<li><strong>反射波（回聲）的接收</strong></li>
+<li><strong>將回聲轉換為影像</strong></li>
+</ol>
+</blockquote>
+<h3 id="聲波與組織的交互作用">聲波與組織的交互作用</h3>
+<ul>
+<li>探頭（Transducer）發出極短的高頻聲波脈衝</li>
+<li>聲波在不同密度組織的**介面（interface）**處，部分反射、其餘穿透</li>
+<li>組織間的**聲阻抗（Acoustical Impedance）**差異越大，反射越多、穿透越少</li>
+</ul>
+<table>
+  <thead>
+      <tr>
+          <th>組織類型</th>
+          <th>聲波行為</th>
+          <th>US 表現</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>高聲阻抗差</strong>（如膽結石、骨骼）</td>
+          <td>大部分反射 → <strong>聲影（acoustic shadowing）</strong></td>
+          <td>明亮 + 後方暗區</td>
+      </tr>
+      <tr>
+          <td><strong>低聲阻抗差</strong>（如單純液體囊腫）</td>
+          <td>大部分穿透</td>
+          <td>後方增強（enhancement）</td>
+      </tr>
+      <tr>
+          <td><strong>介於兩者之間</strong>（如肝臟）</td>
+          <td>部分反射、部分穿透</td>
+          <td>中等回聲</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="table-181-常見組織的超音波表現">Table 18.1 常見組織的超音波表現</h3>
+<table>
+  <thead>
+      <tr>
+          <th>組織</th>
+          <th>US 表現</th>
+          <th>例子</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>液體（Fluid）</strong></td>
+          <td>低回聲或無回聲；可能有後方聲音增強</td>
+          <td>囊腫、膿疡、膽囊、膀胱、血管內血液</td>
+      </tr>
+      <tr>
+          <td><strong>鈣化（Calcium）</strong></td>
+          <td>高回聲；可能有後方聲影</td>
+          <td>膽結石、腎結石、骨骼、軟組織鈣化</td>
+      </tr>
+      <tr>
+          <td><strong>空氣（Air）</strong></td>
+          <td>高回聲焦點；可能有後方聲影</td>
+          <td>產氣性感染、腹腔游離空氣、壞死性小腸結腸炎、門靜脈氣體、pneumobilia</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="2-回聲強度echogenicity">2. 回聲強度（Echogenicity）</h2>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>高回聲（Hyperechoic / Echogenic）</strong>：組織反射較多回聲，在聲像圖上呈<strong>明亮/白色</strong></li>
+<li><strong>低回聲（Hypoechoic / Sonolucent）</strong>：組織穿透較多回聲，在聲像圖上呈<strong>黑暗/黑色</strong></li>
+<li><strong>無回聲（Anechoic）</strong>：幾乎完全穿透，聲像圖上呈<strong>黑色</strong></li>
+</ul>
+</blockquote>
+<h3 id="特殊現象">特殊現象</h3>
+<ul>
+<li><strong>後方聲影（Posterior Acoustic Shadowing）</strong>：高密度結構（如膽結石、骨骼）反射幾乎所有聲波，結構後方的組織呈低回聲</li>
+<li><strong>後方聲音增強（Posterior Acoustic Enhancement）</strong>：比周圍組織穿透更多的結構（如囊腫），其後方組織比周圍更回聲</li>
+</ul>
+<hr>
+<h2 id="3-超音波成像平面imaging-planes">3. 超音波成像平面（Imaging Planes）</h2>
+<table>
+  <thead>
+      <tr>
+          <th>平面</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>矢狀面（Sagittal / Longitudinal）</strong></td>
+          <td>沿身體或器官長軸；上方為淺層（靠近探頭），下方為深層（遠離探頭）；患者頭部在左側</td>
+      </tr>
+      <tr>
+          <td><strong>橫斷面（Transverse）</strong></td>
+          <td>垂直於長軸；患者右側在影像左側，左側在右側</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="4-頻率與解析度frequency-and-resolution">4. 頻率與解析度（Frequency and Resolution）</h2>
+<ul>
+<li><strong>高頻率</strong> = 高解析度 = 更多細節 = <strong>穿透深度較淺</strong></li>
+<li><strong>低頻率</strong> = 較低解析度 = <strong>可達更深組織</strong></li>
+<li>淺層結構或需要精細解析：選用<strong>高頻探頭</strong></li>
+<li>深層結構：選用<strong>低頻探頭</strong></li>
+</ul>
+<hr>
+<h2 id="5-超音波類型types-of-ultrasound">5. 超音波類型（Types of Ultrasound）</h2>
+<h3 id="table-182-超音波類型">Table 18.2 超音波類型</h3>
+<table>
+  <thead>
+      <tr>
+          <th>類型</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>A-Mode</strong></td>
+          <td>最簡單；沿一直線的信號振幅以尖波表示；主要用於眼科</td>
+      </tr>
+      <tr>
+          <td><strong>B-Mode</strong></td>
+          <td>診斷影像最常用；每個回聲以一個點表示，聲像圖由數千個點組成；可顯示即時運動</td>
+      </tr>
+      <tr>
+          <td><strong>M-Mode</strong></td>
+          <td>用於顯示運動結構，如血流或心臟瓣膜運動</td>
+      </tr>
+      <tr>
+          <td><strong>Doppler</strong></td>
+          <td>利用都卜勒效應評估血流；用於血管 US</td>
+      </tr>
+      <tr>
+          <td><strong>Duplex Ultrasonography</strong></td>
+          <td>同時使用灰階（或顏色都卜勒）可視化血管結構及血流，並用頻譜（波形）都卜勒定量血流</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="都卜勒效應doppler-ultrasonography">都卜勒效應（Doppler Ultrasonography）</h3>
+<blockquote>
+<p>⚠️ <strong>重要：血流方向以紅色和藍色表示</strong>：</p>
+<ul>
+<li><strong>紅色</strong> = 流向探頭</li>
+<li><strong>藍色</strong> = 遠離探頭</li>
+</ul>
+</blockquote>
+<hr>
+<h2 id="6-超音波的優缺點">6. 超音波的優缺點</h2>
+<h3 id="table-183-超音波優缺點">Table 18.3 超音波優缺點</h3>
+<table>
+  <thead>
+      <tr>
+          <th>優點</th>
+          <th>缺點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>無游離輻射</td>
+          <td>難以穿透骨骼</td>
+      </tr>
+      <tr>
+          <td>無已知長期副作用</td>
+          <td>含氣結構降低其效用</td>
+      </tr>
+      <tr>
+          <td>即時成像</td>
+          <td>肥胖患者可能難以穿透</td>
+      </tr>
+      <tr>
+          <td>幾乎無不適</td>
+          <td>依賴操作者的技術</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="7-膽道系統-gallbladder-and-biliary-system">7. 膽道系統（ Gallbladder and Biliary System）</h2>
+<h3 id="膽囊正常解剖超音造影">膽囊正常解剖：超音造影</h3>
+<ul>
+<li>膽囊是橢圓形囊袋，位於肝臟左右葉之間的葉間裂隙</li>
+<li>正常：充滿無回聲（anechoic）液體（即膽汁），壁厚 <strong>≤3 mm</strong></li>
+<li>超音波上：無回聲膽囊腔被高回聲壁包圍</li>
+</ul>
+<h3 id="膽結石與急性膽囊炎gallstones-and-acute-cholecystitis">膽結石與急性膽囊炎（Gallstones and Acute Cholecystitis）</h3>
+<blockquote>
+<p>⚠️ <strong>重要：急性膽囊炎的 US 發現</strong>：</p>
+<ul>
+<li>膽囊壁增厚（&gt;3 mm）</li>
+<li>膽囊周圍液體（pericholecystic fluid）</li>
+<li><strong>陽性的超音 Murphy 徵象</strong>（壓迫膽囊時引發疼痛）</li>
+<li>有膽結石存在時，US 對急性結石性膽囊炎的<strong>陽性預測值高達 94%</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p224_1.jpeg" alt="Normal gallbladder"></p>
+<h3 id="fig-183-normal-gallbladder">Fig. 18.3 Normal Gallbladder</h3>
+<p>矢狀 US 顯示正常擴張的膽囊（GB），充滿無回聲液體（即膽汁）。正常壁厚 ≤3 mm（箭頭）。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p225_1.jpeg" alt="Gallstones with shadowing"></p>
+<h3 id="fig-184-gallstones-with-posterior-acoustic-shadowing">Fig. 18.4 Gallstones with Posterior Acoustic Shadowing</h3>
+<p>此膽囊（GB）內有多枚高回聲膽結石（虛線箭頭）。當大部分聲波被結石反射回探頭時，結石深層（後方）的聲波減少，產生低回聲區或後方聲影（實線箭頭）。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p225_1.jpeg" alt="Sludge"></p>
+<h3 id="fig-185-sludge-in-the-gallbladder">Fig. 18.5 Sludge in the Gallbladder</h3>
+<p>膽囊（GB）內的膽泥（箭頭）與膽汁淤積相關。膽泥比正常無回聲膽汁更具回聲，但 Enough sound waves（橢圓形）能穿透，故不像膽結石那樣產生後方聲影。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p225_1.jpeg" alt="Acute cholecystitis"></p>
+<h3 id="fig-186-acute-cholecystitis">Fig. 18.6 Acute Cholecystitis</h3>
+<p>(A) 矢狀視圖顯示膽囊（GB）壁增厚（箭頭）。正常壁厚為 ≤3 mm，此壁厚達 6 mm，明顯增厚。(B) 膽囊（GB）周圍有無回聲新月形液體（箭頭）代表 pericholecystic fluid。患者 Murphy sign 為陽性。</p>
+<h3 id="膽道污泥biliary-sludge">膽道污泥（Biliary Sludge）</h3>
+<ul>
+<li>膽囊腔內的聚集物，含膽固醇結晶、膽紅素和糖蛋白</li>
+<li>常與膽汁淤積相關</li>
+<li><strong>有回聲但無聲影</strong>（可與膽結石鑑別）</li>
+</ul>
+<h3 id="hida-scan肝膽道核醫學掃描">HIDA Scan（肝膽道核醫學掃描）</h3>
+<ul>
+<li>急性膽囊炎的功能性診斷工具</li>
+<li><strong>膽囊未顯影</strong> = 膽囊管阻塞（通常為結石）</li>
+<li><strong>小腸未顯影</strong> = 膽總管阻塞</li>
+</ul>
+<h3 id="膽管正常解剖">膽管正常解剖</h3>
+<table>
+  <thead>
+      <tr>
+          <th>結構</th>
+          <th>直徑</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>左/右肝管</td>
+          <td>通常不可見（正常）</td>
+      </tr>
+      <tr>
+          <td>總肝管（CHD）</td>
+          <td>≤4 mm</td>
+      </tr>
+      <tr>
+          <td>總膽管（CBD）</td>
+          <td>≤6 mm</td>
+      </tr>
+      <tr>
+          <td>胰管</td>
+          <td>≤2 mm</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>⚠️ <strong>注意</strong>：正常肝內膽管在 US 上<strong>不可見</strong>。擴張時可視為與門靜脈並列的額外管狀無回聲結構，產生<strong>電車軌道徵（tram-track appearance）</strong>。</p>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p227_1.jpeg" alt="Dilated ducts"></p>
+<h3 id="fig-189-dilated-intrahepatic-and-extrahepatic-ducts">Fig. 18.9 Dilated Intrahepatic and Extrahepatic Ducts</h3>
+<p>(A) 肝內膽管正常在 US 上不可見。此案例因胰臟癌（未顯示）造成阻塞而擴張（箭頭）。(B) 總膽管因多枚高回聲膽結石（實線箭頭）而擴張至 1 cm，並產生後方聲影（虛線箭頭）。L=肝臟。</p>
+<hr>
+<h2 id="8-泌尿系統urinary-tract">8. 泌尿系統（Urinary Tract）</h2>
+<h3 id="腎臟正常解剖">腎臟正常解剖</h3>
+<ul>
+<li>正常大小：長 9-12 cm × 寬 4-5 cm × 厚 3-4 cm</li>
+<li>腎竇（含有脂肪）正常呈<strong>高回聲</strong></li>
+<li>腎盞（calyces）正常<strong>不可見</strong></li>
+<li>腎錐體（pyramids）呈<strong>低回聲</strong></li>
+<li>腎皮質回聲通常<strong>低於</strong>相鄰肝臟和脾臟</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p227_1.jpeg" alt="Normal kidney"></p>
+<h3 id="fig-1810-normal-right-kidney">Fig. 18.10 Normal Right Kidney</h3>
+<p>矢狀視圖中正常腎實質（箭頭）均勻低回聲，通常與相鄰肝臟（L）或脾臟相似或稍低。腎竇（S）主要由脂肪組成，比腎皮質更具回聲。</p>
+<h3 id="水腎hydronephrosis">水腎（Hydronephrosis）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>阻塞性尿路病變</strong>的典型 US 表現：擴張的盞系統</li>
+<li>高回聲腎竇含有擴張的、充滿液體的因此<strong>無回聲</strong>的腎盂</li>
+<li>輸尿管可擴張至結石阻塞的位置</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p228_1.jpeg" alt="Hydronephrosis"></p>
+<h3 id="fig-1811-hydronephrosis-sagittal-grayscale-and-color-doppler">Fig. 18.11 Hydronephrosis, Sagittal Grayscale and Color Doppler</h3>
+<p>(A) 右腎矢狀灰階影像，腎盂（P）和腎盞（C）顯著擴張並充滿無回聲液體（尿液），代表水腎。(B) 顏色都卜勒缺乏有助於區分擴張的腎收集系統（P）與會填充顏色的血管（箭頭）。</p>
+<h3 id="內科腎病medical-renal-disease">內科腎病（Medical Renal Disease）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li>早期：腎臟在 US 上可能正常</li>
+<li>進展期：腎皮質變得比肝臟和脾臟<strong>更高回聲</strong>（回聲型態逆轉）</li>
+<li>腎臟縮小 = 慢性疾病的指標</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p228_1.jpeg" alt="Chronic medical renal disease"></p>
+<h3 id="fig-1812-chronic-medical-renal-disease">Fig. 18.12 Chronic Medical Renal Disease</h3>
+<p>右腎（K）在矢狀視圖中較小，皮質較薄（箭頭），比相鄰肝臟（L）更具回聲，這是正常回聲型態的逆轉。</p>
+<hr>
+<h2 id="9-膀胱urinary-bladder">9. 膀胱（Urinary Bladder）</h2>
+<ul>
+<li>充滿液體的結構，非常適合 US 評估</li>
+<li>可評估：<strong>膀胱壁厚度、膀胱腫瘤、結石、憩室</strong></li>
+<li>可估算<strong>排尿後殘餘體積</strong>（對尿失禁、出口阻塞、神經性膀胱的評估很重要）</li>
+<li>充盈的膀胱作為<strong>聲窗（acoustic window）</strong>，使骨盆腔結構的評估更容易</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p229_1.jpeg" alt="Bladder tumor"></p>
+<h3 id="fig-1813-bladder-tumor-sagittal-views">Fig. 18.13 Bladder Tumor, Sagittal Views</h3>
+<p>(A) 灰階影像中可見一個息肉狀腫塊（箭頭）從膀胱（BL）後壁突出。(B) 顏色都卜勒顯示腫塊內有血管流動（箭頭），有助於區分腫瘤與碎屑或血塊（兩者皆無血管流動）。</p>
+<hr>
+<h2 id="10-陰囊超音造影scrotal-ultrasound">10. 陰囊超音造影（Scrotal Ultrasound）</h2>
+<h3 id="睪丸扭轉testicular-torsion">睪丸扭轉（Testicular Torsion）</h3>
+<ul>
+<li><strong>外科急症</strong>，需要及時診斷和治療以保住睪丸</li>
+<li>通常發生在青少年</li>
+<li>典型表現：<strong>疼痛性急性陰囊</strong></li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：顏色都卜勒 US（可顯示陰囊血流）是評估疑似扭轉的關鍵工具</p>
+<ul>
+<li><strong>扭轉側睪丸通常沒有血流</strong></li>
+<li><strong>Whirlpool sign（漩渦徵）</strong>：發現扭轉的血管蒂（具有漩渦狀外觀）可確診</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p230_1.jpeg" alt="Testicular torsion"></p>
+<h3 id="fig-1814-scrotal-ultrasound-left-testicular-torsion">Fig. 18.14 Scrotal Ultrasound, Left Testicular Torsion</h3>
+<p>使用相同都卜勒靈敏度設定獲得的雙側螢幕影像，右睪丸顯示正常顏色都卜勒血流（箭頭），左睪丸無顏色都卜勒血流，這是因精索結構扭轉導致同側睪丸血液供應喪失的結果。</p>
+<hr>
+<h2 id="11-腹主動脈瘤abdominal-aortic-aneurysms">11. 腹主動脈瘤（Abdominal Aortic Aneurysms）</h2>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>腹主動脈正常直徑 ≤3 cm</strong></li>
+<li><strong>主動脈瘤大小直接關係破裂風險</strong>
+<ul>
+<li>&lt;4 cm：破裂風險 &lt;10%</li>
+<li>4-5 cm：破裂風險近 <strong>25%</strong></li>
+</ul>
+</li>
+<li>US 是有<strong>無症狀、搏動性腹部腫塊</strong>時的<strong>首選篩檢工具</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p230_1.jpeg" alt="AAA"></p>
+<h3 id="fig-1815-abdominal-aortic-aneurysm">Fig. 18.15 Abdominal Aortic Aneurysm</h3>
+<p>主動脈矢狀視圖顯示腹主動脈呈梭形擴張達 4.3 cm（虛線箭頭之間）。主動脈瘤內有高回聲壁血栓（T），其餘有血流的通暢主動脈腔（Ao）為無回聲。直徑 4-5 cm 的主動脈瘤，破裂風險增加到近 25%。</p>
+<hr>
+<h2 id="12-女性骨盆腔器官female-pelvic-organs">12. 女性骨盆腔器官（Female Pelvic Organs）</h2>
+<h3 id="us-是評估女性骨盆腔腫塊或骨盆腔疼痛的首選檢查">US 是評估女性<strong>骨盆腔腫塊</strong>或<strong>骨盆腔疼痛</strong>的<strong>首選</strong>檢查</h3>
+<h3 id="正常子宫解剖">正常子宫解剖</h3>
+<ul>
+<li>子宮由厚的肌肉層（myometrium）和黏膜表面（endometrium）組成</li>
+<li>分為<strong>宮體</strong>（含宮角接收輸卵管）和<strong>宮頸</strong></li>
+<li><strong>位置描述</strong>：
+<ul>
+<li><strong>Version</strong>：宮頸相對於陰道的角度</li>
+<li><strong>Flexion</strong>：宮體相對於宮頸的角度</li>
+<li>通常為 <strong>Anteverted and anteflexed（前傾前屈）</strong></li>
+</ul>
+</li>
+</ul>
+<h3 id="子宮大小成人">子宮大小（成人）</h3>
+<ul>
+<li>最大尺寸：長約 8 cm × 寬 5 cm × 前後徑 4 cm</li>
+<li>多次生產後增大；老化後縮小</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p231_1.jpeg" alt="Normal uterus"></p>
+<h3 id="fig-1817-normal-uterus-sagittal">Fig. 18.17 Normal Uterus, Sagittal</h3>
+<p>子宫（實線箭頭）顯示在矢狀面上。停經前女性，子宮內膜隨月經週期階段不同而改變外觀。在早期增殖期，子宮內膜呈薄的線性高回聲結構（虛線箭頭）在子宫內。</p>
+<h3 id="超音輸卵管道影sonohysterography">超音輸卵管道影（Sonohysterography）</h3>
+<ul>
+<li>放置鹽水進入宮腔，同時進行經陰道 US 成像</li>
+<li>鹽水使正常塌陷的宮腔擴張，分離宮內膜壁</li>
+<li>可識別：<strong>宮內膜息肉、黏膜下肌瘤、粘連</strong></li>
+</ul>
+<h3 id="子宮肌瘤uterine-leiomyomas--fibroids">子宮肌瘤（Uterine Leiomyomas / Fibroids）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>子宫肌瘤是子宫最常見的腫瘤</strong>，發生率高達 50% 的 30 歲以上女性</li>
+<li>大多數無症狀；有症狀通常與大小相關（疼痛、不孕、月經過多）</li>
+<li>US 是<strong>首選</strong>檢查工具</li>
+</ul>
+</blockquote>
+<p><strong>US 表現</strong>：</p>
+<ul>
+<li><strong>異質性低回聲實質腫塊</strong>（heterogeneously hypoechoic）</li>
+<li>可分為：
+<ul>
+<li><strong>肌層內（Intramural）</strong>：最常見，被子宫肌肉包圍</li>
+<li><strong>黏膜下（Submucosal）</strong>：突入宮腔</li>
+<li><strong>漿膜下（Subserosal）</strong>：從子宫表面向外突出</li>
+<li><strong>有蒂（Pedunculated）</strong>：通過莖附著於子宫</li>
+</ul>
+</li>
+</ul>
+<p><strong>退化</strong>：可發生鈣化（後方聲影）、囊性或脂肪性退化</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p232_1.jpeg" alt="Uterine fibroids"></p>
+<h3 id="fig-1818-uterine-fibroids">Fig. 18.18 Uterine Fibroids</h3>
+<p>(A) 子宮肌瘤可為肌層內、黏膜下或漿膜下。(B) 子宮體內的肌層內肌瘤（F）被子宫肌肉（箭頭）包圍。(C) 黏膜下肌瘤（F）突入宮腔並撐開內膜（箭頭）。(D) 漿膜下肌瘤（F）從子宫（U）突出，不完全被子宫肌肉包圍（箭頭所指為缺乏子宫肌肉之處）。</p>
+<h3 id="子宮肌腺症adenomyosis">子宮肌腺症（Adenomyosis）</h3>
+<ul>
+<li><strong>子宫內膜組織異位於子宫肌肉層（myometrium）</strong></li>
+<li>通常發生在 35-50 歲女性</li>
+<li>US 表現：myometrium 增厚、myometrial cysts（囊腫）、，子宮呈球形增大</li>
+</ul>
+<h3 id="卵巢囊腫ovarian-cysts">卵巢囊腫（Ovarian Cysts）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li>停經前女性<strong>最常見的卵巢囊腫是功能性囊腫</strong>（濾泡囊腫、黃體囊腫）</li>
+<li><strong>功能性囊腫</strong>特徵：邊界清楚、薄壁、無回聲，內部液體回聲均勻</li>
+<li>囊腫可能含血，在 US 上呈<strong>格狀網狀回聲（lacy reticular echoes）</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p233_1.jpeg" alt="Simple ovarian cyst"></p>
+<h3 id="fig-1822-simple-ovarian-cyst">Fig. 18.22 Simple Ovarian Cyst</h3>
+<p>單純卵巢囊腫（C）為邊界清楚、薄壁、無回聲液體填充的結構。此卵巢矢狀視圖中囊腫附近還有兩枚單獨的濾泡（箭頭）。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p233_1.jpeg" alt="Hemorrhagic cyst"></p>
+<h3 id="fig-1823-hemorrhagic-ovarian-cyst">Fig. 18.23 Hemorrhagic Ovarian Cyst</h3>
+<p>右卵巢（虛線箭頭）矢狀 US 顯示一個囊腫性腫塊，內含格狀網狀回聲（實線箭頭），符合出血性囊腫。出血性囊腫也可含有收縮的血塊，在囊腫內呈無血管的高回聲物質，邊緣呈角狀、直線狀或凹面。</p>
+<h3 id="多囊性卵巢疾病polycystic-ovarian-disease--pcos">多囊性卵巢疾病（Polycystic Ovarian Disease / PCOS）</h3>
+<p><img src="/learning_radiology/images/ch18/ch18_p233_1.jpeg" alt="PCOS"></p>
+<h3 id="fig-1824-polycystic-ovarian-disease">Fig. 18.24 Polycystic Ovarian Disease</h3>
+<p>矢狀 US 圖像顯示左卵巢（O）增大，含有多個位於週邊的小濾泡（箭頭），符合多囊性卵巢。</p>
+<h3 id="非功能性卵巢囊腫">非功能性卵巢囊腫</h3>
+<table>
+  <thead>
+      <tr>
+          <th>囊腫類型</th>
+          <th>特點</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>皮樣囊腫（Dermoid cyst / Mature teratoma）</strong></td>
+          <td>含三個胚層組織，可含頭髮、骨骼、牙齒、脂肪；US 上為<strong>高回聲腫塊</strong>；25% 為雙側；可作為卵巢扭轉的 lead point</td>
+      </tr>
+      <tr>
+          <td><strong>巧克力囊腫（Endometrioma）</strong></td>
+          <td>子宮內膜異位的一部分；充滿褐紅色血液；常為雙側；呈<strong>snowstorm appearance（雪暴樣外觀）</strong></td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="/learning_radiology/images/ch18/ch18_p234_1.jpeg" alt="Ovarian dermoid"></p>
+<h3 id="fig-1825-ovarian-dermoid-cyst">Fig. 18.25 Ovarian Dermoid Cyst</h3>
+<p>US 圖像顯示右卵巢（O）內有一個高回聲實質腫塊（實線箭頭），有輕度後方聲影（虛線箭頭），符合皮樣囊腫（畸胎瘤）。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p235_1.jpeg" alt="Endometrioma"></p>
+<h3 id="fig-1826-endometrioma">Fig. 18.26 Endometrioma</h3>
+<p>右卵巢的橫向 US 圖像顯示一個囊腫性腫塊（箭頭），內含瀰漫性細低水平回聲，呈現雪暴樣外觀（snow-storm appearance），符合巧克力囊腫。</p>
+<h3 id="卵巢腫瘤ovarian-tumors">卵巢腫瘤（Ovarian Tumors）</h3>
+<blockquote>
+<p>⚠️ <strong>重要：惡性囊腫的特點</strong>：</p>
+<ul>
+<li>壁厚且不規則</li>
+<li>隔膜厚且不規則</li>
+<li>內部血管流動</li>
+<li>實質乳頭狀突起</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p235_1.jpeg" alt="Ovarian tumor"></p>
+<h3 id="fig-1827-ovarian-tumor-us-and-ct">Fig. 18.27 Ovarian Tumor, US and CT</h3>
+<p>(A) 橫向灰階 US 圖像顯示一個大型右卵巢囊腫（Cy），有多發週邊結節狀乳頭狀突起（箭頭）。(B) 同一患者盆腔軸位對比 CT 圖像顯示囊腫性大腫塊（Cy），有與 US 所見相似的結節狀突起相應的強化實質成分（箭頭）。</p>
+<h3 id="卵巢扭轉ovarian-torsion">卵巢扭轉（Ovarian Torsion）</h3>
+<ul>
+<li><strong>外科急症</strong></li>
+<li>表現：急性嚴重附件疼痛</li>
+<li>US 表現：<strong>卵巢不對稱增大</strong>，可能有卵巢增大</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p236_1.jpeg" alt="Ovarian torsion"></p>
+<h3 id="fig-1828-ovarian-torsion">Fig. 18.28 Ovarian Torsion</h3>
+<p>嚴重急性右附件疼痛患者的卵巢橫向 US 圖像，顯示右卵巢（箭頭）顯著增大並呈異質性回聲。卵巢週邊有一枚濾泡（F）。在急性附件疼痛和卵巢不對稱增大的背景下，卵巢扭轉是最可能的診斷。</p>
+<h3 id="骨盆腔發炎性疾病pelvic-inflammatory-disease-pid">骨盆腔發炎性疾病（Pelvic Inflammatory Disease, PID）</h3>
+<blockquote>
+<p>⚠️ <strong>重要：PID 的 US 發現</strong>：</p>
+<ul>
+<li>卵巢增大伴有多發囊腫和卵巢周圍發炎</li>
+<li>輸尿管積膿（pyosalpinx）：輸尿管充滿液體、擴張</li>
+<li>輸尿管卵巢膿塊（tubo-ovarian complex/TOA）：輸尿管和卵巢融合</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p236_1.jpeg" alt="PID"></p>
+<h3 id="fig-1829-pelvic-inflammatory-disease">Fig. 18.29 Pelvic Inflammatory Disease</h3>
+<p>(A) 矢狀視圖中有一個充滿液體和擴張的輸尿管（FT），內含膿液和碎屑（箭頭），代表輸尿管積膿。(B) 因進行性發炎，此橫向視圖顯示一個擴張和扭曲的輸尿管（黑色箭頭-FT）與相鄰卵巢（白色箭頭）融合產生輸尿管卵巢膿塊。</p>
+<hr>
+<h2 id="13-懷孕pregnancy">13. 懷孕（Pregnancy）</h2>
+<h3 id="us-對孕期的應用box-181">US 對孕期的應用（Box 18.1）</h3>
+<table>
+  <thead>
+      <tr>
+          <th>用途</th>
+          <th>說明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>胎兒存在與胎齡</td>
+          <td>第一孕期主要目標</td>
+      </tr>
+      <tr>
+          <td>胎兒異常與可行性</td>
+          <td>第二/三孕期主要目標</td>
+      </tr>
+      <tr>
+          <td>多胞胎存在</td>
+          <td>—</td>
+      </tr>
+      <tr>
+          <td>胎盤定位</td>
+          <td>—</td>
+      </tr>
+      <tr>
+          <td>羊水量</td>
+          <td>—</td>
+      </tr>
+      <tr>
+          <td>子宮內生長遲滯（IUGR）</td>
+          <td>—</td>
+      </tr>
+      <tr>
+          <td>指導侵入性檢查</td>
+          <td>如羊膜穿刺、絨毛取樣、子宮內輸血</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="子宫外孕ectopic-pregnancy">子宫外孕（Ectopic Pregnancy）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>大多數子宫外孕位於輸尿管</strong></li>
+<li>如果在宮腔內發現<strong>妊娠囊（gestational sac）、卵黃囊（yolk sac）或胚胎</strong>，可以<strong>有效排除</strong>子宫外孕</li>
+<li><strong>β-HCG ≥ 3,000 mIU/mL</strong> 時，正常宮內孕通常可在經陰道 US 上可見</li>
+<li><strong>大量腹腔游離液體（血液）</strong> = 推定存在宫外孕</li>
+<li>子宫內和宫外孕同時存在（heterotopic pregnancy）在接受生育治療者之外極為罕見</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p237_1.jpeg" alt="Early intrauterine pregnancy"></p>
+<h3 id="fig-1830-early-intrauterine-pregnancy">Fig. 18.30 Early Intrauterine Pregnancy</h3>
+<p>矢狀視圖中可見宮內妊娠囊（G）（為無回聲液體填充結構），內含單一存活胚胎（E）。胎齡可由頭臀長（兩箭頭之間，此為 1.8 cm，對應胎齡 8 週 2 天）估算。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p238_1.jpeg" alt="Ectopic pregnancy"></p>
+<h3 id="fig-1831-ectopic-pregnancy">Fig. 18.31 Ectopic Pregnancy</h3>
+<p>早期孕確的盆腔矢狀 US 圖像顯示子宫（U）有正常內膜（箭頭），無宮內妊娠囊。子宫後方右側附件區有一個宮外妊娠囊（G），內含單一存活胚胎（虛線箭頭），符合輸尿管子宫外孕。</p>
+<h3 id="β-hcg-與懷孕診斷流程">β-HCG 與懷孕診斷流程</h3>
+<table>
+  <thead>
+      <tr>
+          <th>β-HCG 狀況</th>
+          <th>解讀</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>≥3,000 mIU/mL 且無宮內/宫外孕可見</td>
+          <td>考慮子宫外孕或早期流產</td>
+      </tr>
+      <tr>
+          <td>β-HCG 每 2-3 天約加倍</td>
+          <td>正常宮內孕</td>
+      </tr>
+      <tr>
+          <td>β-HCG 上升速度低於正常</td>
+          <td>子宫外孕可能</td>
+      </tr>
+      <tr>
+          <td>β-HCG 下降</td>
+          <td>流產可能性</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="胎兒異常的超音診斷">胎兒異常的超音診斷</h3>
+<table>
+  <thead>
+      <tr>
+          <th>系統</th>
+          <th>可診斷的異常</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>中樞神經系統</td>
+          <td>腦積水、無腦畸形（anencephaly）、神經管缺陷</td>
+      </tr>
+      <tr>
+          <td>骨骼異常</td>
+          <td>軟骨發育不全、成骨不全</td>
+      </tr>
+      <tr>
+          <td>胃腸道異常</td>
+          <td>食道閉鎖、十二指腸閉鎖、膽道囊腫</td>
+      </tr>
+      <tr>
+          <td>泌尿生殖道異常</td>
+          <td>多囊性發育不良腎（MPCKD）、先天性輸尿管腎盂接合處阻塞</td>
+      </tr>
+      <tr>
+          <td>心臟異常</td>
+          <td>左心發育不全、橫隔膜修補術後異常</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="葡萄胎molar-pregnancy">葡萄胎（Molar Pregnancy）</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li>子宮大小與胎齡<strong>不成比例增大</strong></li>
+<li><strong>β-HCG &gt;100,000 mIU/mL</strong>（正常懷孕 &lt;60,000 mIU/mL）</li>
+<li>治療：<strong>子宫排空</strong>；約 20% 的完全性葡萄胎可能留有持續性滋養層組織，需追蹤 β-HCG</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p238_1.jpeg" alt="Molar pregnancy"></p>
+<h3 id="fig-1834-molar-pregnancy">Fig. 18.34 Molar Pregnancy</h3>
+<p>孕確女性的子宫（箭頭）矢狀經腹 US 圖像，顯示一個含有多發小囊性空間（白色橢圓形）的腫塊。無正常外觀的胎兒。這些發現合併顯著升高的 β-HCG，符合葡萄胎。</p>
+<hr>
+<h2 id="14-腹部疝氣abdominal-hernias">14. 腹部疝氣（Abdominal Hernias）</h2>
+<ul>
+<li>疝氣是組織（通常是腸道）通過腹壁缺陷的突出</li>
+<li>US 評估：<strong>患者仰臥</strong>，進行 Valsalva maneuver（增加腹內壓）可誘發疝氣</li>
+<li><strong>站立 + Valsalva</strong> 可進一步增加腹內壓，提高疝氣誘發率</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p239_1.jpeg" alt="Inguinal hernia"></p>
+<h3 id="fig-1835-right-inguinal-hernia示意圖">Fig. 18.35 Right Inguinal Hernia（示意圖）</h3>
+<p>最常見的腹壁疝氣位置是腹股溝區域。突出組織可能含有脂肪、腸道（如此圖所示）和/或內臟器官的組合。腹壁缺陷可能夾住突出的腸道造成腸阻塞，或壓迫腸道供血血管造成腸道缺血（絞窄）。</p>
+<hr>
+<h2 id="15-急性闌尾炎acute-appendicitis">15. 急性闌尾炎（Acute Appendicitis）</h2>
+<blockquote>
+<p>⚠️ <strong>重要：US 上的異常闌尾</strong>：</p>
+<ul>
+<li>盲端、無蠕動的管狀結構</li>
+<li>直徑 <strong>≥6 mm</strong></li>
+<li><strong>不可壓縮（noncompressible）</strong>（使用 graded compression 技術）</li>
+<li>探頭按壓時可能<strong>有壓痛</strong></li>
+<li>約 <strong>1/3</strong> 的闌尾炎病例有糞石（fecalith）</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p240_1.jpeg" alt="Appendicitis US"></p>
+<h3 id="fig-1836-acute-appendicitis">Fig. 18.36 Acute Appendicitis</h3>
+<p>右下腹 US 圖像顯示一個厚的管狀結構（實線箭頭），有盲端（虛線箭頭），符合急性闌尾炎。有一枚闌尾糞石阻塞此闌尾並產生後方聲影（見線上附屬視頻 Video 18.7）。</p>
+<hr>
+<h2 id="16-腹水ascites">16. 腹水（Ascites）</h2>
+<ul>
+<li>正常腹膜腔只有數毫升液體</li>
+<li>大量腹水時，四個象限都容易識別</li>
+<li>少量時：首先聚集在<strong>右上腹肝臟與橫膈膜之間</strong>（右肋膜竇，右側結腸旁溝向上流動）</li>
+<li>其他常見位置：<strong>Douglas 窩</strong>（女性）和<strong>直腸膀胱窩</strong>（男性）</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>漏出液（Transudate）</strong>：主要為無回聲</li>
+<li><strong>滲出液（Exudate）<strong>或含血液/膿液：可能</strong>含回聲</strong></li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p240_1.jpeg" alt="Ascites"></p>
+<h3 id="fig-1837-ascites">Fig. 18.37 Ascites</h3>
+<p>右上腹矢狀 US 圖像顯示肝臟（L）周圍有腹水（A）。腹水為無回聲，符合漏出液。滲出性腹水可能含有內部回聲。橫膈膜（箭頭）是肝臟和右肺之間的薄的線性高回聲結構。此患者有肋膜積液（P）介於橫膈膜和肺底之間。</p>
+<hr>
+<h2 id="17-肌肉骨骼系統musculoskeletal-system">17. 肌肉骨骼系統（Musculoskeletal System）</h2>
+<h3 id="超音肌肉骨骼應用">超音肌肉骨骼應用</h3>
+<blockquote>
+<p>⚠️ <strong>重要</strong>：</p>
+<ul>
+<li><strong>肌腱病變（Tendinopathy）</strong>：肌腱增厚或肌腱周圍有液體</li>
+<li><strong>肌腱撕裂</strong>：肌腱內有液體或肌腱纖維不連續</li>
+<li><strong>關節積液</strong>、淺層韌帶、肌肉、小關節</li>
+<li><strong>異物偵測</strong>：木屑、金屬、玻璃、塑膠（X 光可能看不見的）可呈高回聲</li>
+</ul>
+</blockquote>
+<p><img src="/learning_radiology/images/ch18/ch18_p241_1.jpeg" alt="Foreign body"></p>
+<h3 id="fig-1839-foreign-body-in-the-ear-lobe">Fig. 18.39 Foreign Body in the Ear Lobe</h3>
+<p>患者投訴左耳垂腫脹和發紅。左耳垂 US 圖像顯示一個線性高回聲結構（箭頭），對應於意外拉入耳垂耳道環的塑膠背襯。</p>
+<p><img src="/learning_radiology/images/ch18/ch18_p241_1.jpeg" alt="Tenosynovitis"></p>
+<h3 id="fig-1838-extensor-pollicis-longus-tendon">Fig. 18.38 Extensor Pollicis Longus Tendon</h3>
+<p>正常肌腱呈高回聲條紋狀（虛線箭頭）。此肌腱周圍有無回聲液體（實線箭頭），符合腱鞘炎。</p>
+<hr>
+<h2 id="18-對比增強超音譜學contrast-enhanced-ultrasound-ceus">18. 對比增強超音譜學（Contrast-Enhanced Ultrasound, CEUS）</h2>
+<ul>
+<li>使用<strong>微氣泡對比劑</strong>（microbubble contrast agent）</li>
+<li><strong>無腎毒性</strong>（不同於 CT 和 MRI 的對比劑）</li>
+<li>優點：
+<ul>
+<li>評估肝臟和腎臟腫塊的<strong>強化模式</strong></li>
+<li>確定血管流動和組織灌注</li>
+<li>軟組織腫瘤的診斷</li>
+</ul>
+</li>
+</ul>
+<p><img src="/learning_radiology/images/ch18/ch18_p241_1.jpeg" alt="CEUS"></p>
+<h3 id="fig-1840-contrast-enhanced-ultrasound">Fig. 18.40 Contrast-Enhanced Ultrasound</h3>
+<p>(A) 右腎對比增強 US 顯示一個有內部強化的腫塊（箭頭），符合腎細胞癌。(B) 另一患者的左腎腫塊無內部強化（箭頭），符合單純囊腫。</p>
+<hr>
+<h2 id="take-home-points重點複習">Take Home Points｜重點複習</h2>
+<blockquote>
+<p><strong>1.</strong> 聲像圖的產生依賴三個主要組成：<strong>高頻聲波的產生、反射波的接收、將回聲轉換為影像</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>2.</strong> <strong>Hyperechoic（高回聲）</strong> = 明亮/白色；<strong>Hypoechoic/Anechoic（低/無回聲）</strong> = 黑暗/黑色</p>
+</blockquote>
+<blockquote>
+<p><strong>3.</strong> <strong>紅色</strong> = 血流流向探頭；<strong>藍色</strong> = 血流遠離探頭</p>
+</blockquote>
+<blockquote>
+<p><strong>4.</strong> US 無已知長期副作用，是<strong>安全的孕期成像工具</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>5.</strong> <strong>膽結石</strong>為高回聲並產生<strong>後方聲影</strong>；膽泥有回聲但<strong>無聲影</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>6.</strong> 急性膽囊炎 US 發現：<strong>壁增厚（&gt;3 mm）+ pericholecystic fluid + 陽性 Murphy sign</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>7.</strong> 阻塞性尿路病變的典型 US 表現：<strong>擴張的盞系統</strong>（無回聲充盈的腎盂）</p>
+</blockquote>
+<blockquote>
+<p><strong>8.</strong> 内科腎病：腎皮質變得比肝臟和脾臟<strong>更高回聲</strong>（回聲型態逆轉）</p>
+</blockquote>
+<blockquote>
+<p><strong>9.</strong> <strong>睪丸扭轉</strong>是外科急症，US 上表現為扭轉側<strong>缺乏血流</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>10.</strong> <strong>腹主動脈瘤</strong>：正常直徑 ≤3 cm；4-5 cm 時破裂風險近 25%；US 是<strong>首選篩檢工具</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>11.</strong> 子宮肌瘤（fibroids）：<strong>異質性低回聲實質腫塊</strong>；可為肌層內、黏膜下或漿膜下</p>
+</blockquote>
+<blockquote>
+<p><strong>12.</strong> 子宮內膜異位（Adenomyosis）：myometrium 內有小囊腫；子宫呈球形增大</p>
+</blockquote>
+<blockquote>
+<p><strong>13.</strong> <strong>功能性囊腫</strong>（濾泡囊腫、黃體囊腫）是停經前女性<strong>最常見的卵巢囊腫</strong>：薄壁、無回聲</p>
+</blockquote>
+<blockquote>
+<p><strong>14.</strong> <strong>皮樣囊腫</strong>：高回聲實質腫塊（可含脂肪/鈣化）；<strong>巧克力囊腫</strong>：呈雪暴樣（snowstorm）外觀</p>
+</blockquote>
+<blockquote>
+<p><strong>15.</strong> <strong>惡性卵巢囊腫</strong>：壁厚不規則、隔膜厚不規則、內部血管流動、實質乳頭狀突起</p>
+</blockquote>
+<blockquote>
+<p><strong>16.</strong> <strong>卵巢扭轉</strong>：外科急症；US 上<strong>不對稱增大</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>17.</strong> PID：輸尿管積膿（pyosalpinx）和輸尿管卵巢膿塊（Tubo-ovarian abscess）</p>
+</blockquote>
+<blockquote>
+<p><strong>18.</strong> US 是<strong>安全可靠的孕期胎兒成像工具</strong>，可重複進行</p>
+</blockquote>
+<blockquote>
+<p><strong>19.</strong> <strong>宫内孕可有效排除宫外孕</strong>；β-HCG ≥3,000 mIU/mL 時正常宮內孕通常可見</p>
+</blockquote>
+<blockquote>
+<p><strong>20.</strong> <strong>葡萄胎</strong>：β-HCG &gt;100,000 mIU/mL + 子宮與胎齡不成比例</p>
+</blockquote>
+<blockquote>
+<p><strong>21.</strong> 闌尾炎 US：<strong>盲端管狀結構，直徑 ≥6 mm，不可壓縮</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>22.</strong> <strong>CEUS</strong>（對比增強 US）使用微氣泡對比劑，<strong>無腎毒性</strong></p>
+</blockquote>
+<hr>
+<h2 id="專有名詞對照表">專有名詞對照表</h2>
+<table>
+  <thead>
+      <tr>
+          <th>英文</th>
+          <th>中文</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Ultrasonography (US)</td>
+          <td>超音譜學/超聲檢查</td>
+      </tr>
+      <tr>
+          <td>Transducer</td>
+          <td>探頭/換能器</td>
+      </tr>
+      <tr>
+          <td>Acoustic impedance</td>
+          <td>聲阻抗</td>
+      </tr>
+      <tr>
+          <td>Echogenicity</td>
+          <td>回聲強度</td>
+      </tr>
+      <tr>
+          <td>Hyperechoic / Echogenic</td>
+          <td>高回聲/回聲性</td>
+      </tr>
+      <tr>
+          <td>Hypoechoic / Sonolucent</td>
+          <td>低回聲/超音透明</td>
+      </tr>
+      <tr>
+          <td>Anechoic</td>
+          <td>無回聲</td>
+      </tr>
+      <tr>
+          <td>Acoustic shadowing</td>
+          <td>後方聲影</td>
+      </tr>
+      <tr>
+          <td>Acoustic enhancement</td>
+          <td>後方聲音增強</td>
+      </tr>
+      <tr>
+          <td>Through-transmission</td>
+          <td>透射/穿透</td>
+      </tr>
+      <tr>
+          <td>Grayscale</td>
+          <td>灰階</td>
+      </tr>
+      <tr>
+          <td>Doppler ultrasound</td>
+          <td>都卜勒超音</td>
+      </tr>
+      <tr>
+          <td>Color Doppler</td>
+          <td>顏色都卜勒</td>
+      </tr>
+      <tr>
+          <td>Spectral Doppler</td>
+          <td>頻譜都卜勒</td>
+      </tr>
+      <tr>
+          <td>Real-time imaging</td>
+          <td>即時成像</td>
+      </tr>
+      <tr>
+          <td>Acoustic window</td>
+          <td>聲窗</td>
+      </tr>
+      <tr>
+          <td>Gallbladder (GB)</td>
+          <td>膽囊</td>
+      </tr>
+      <tr>
+          <td>Gallstones</td>
+          <td>膽結石</td>
+      </tr>
+      <tr>
+          <td>Biliary sludge</td>
+          <td>膽道污泥/膽泥</td>
+      </tr>
+      <tr>
+          <td>Acute cholecystitis</td>
+          <td>急性膽囊炎</td>
+      </tr>
+      <tr>
+          <td>Sonographic Murphy sign</td>
+          <td>超音 Murphy 徵象</td>
+      </tr>
+      <tr>
+          <td>Pericholecystic fluid</td>
+          <td>膽囊周圍液體</td>
+      </tr>
+      <tr>
+          <td>Common bile duct (CBD)</td>
+          <td>總膽管</td>
+      </tr>
+      <tr>
+          <td>Common hepatic duct (CHD)</td>
+          <td>總肝管</td>
+      </tr>
+      <tr>
+          <td>Hydronephrosis</td>
+          <td>水腎/腎積水</td>
+      </tr>
+      <tr>
+          <td>Medical renal disease</td>
+          <td>內科腎病</td>
+      </tr>
+      <tr>
+          <td>Bladder tumor</td>
+          <td>膀胱腫瘤</td>
+      </tr>
+      <tr>
+          <td>Testicular torsion</td>
+          <td>睪丸扭轉</td>
+      </tr>
+      <tr>
+          <td>Scrotal ultrasound</td>
+          <td>陰囊超音檢查</td>
+      </tr>
+      <tr>
+          <td>Whirlpool sign</td>
+          <td>漩渦徵</td>
+      </tr>
+      <tr>
+          <td>Abdominal aortic aneurysm (AAA)</td>
+          <td>腹主動脈瘤</td>
+      </tr>
+      <tr>
+          <td>Uterine leiomyoma / Fibroid</td>
+          <td>子宮肌瘤/纖維瘤</td>
+      </tr>
+      <tr>
+          <td>Adenomyosis</td>
+          <td>子宮肌腺症</td>
+      </tr>
+      <tr>
+          <td>Endometrium</td>
+          <td>子宮內膜</td>
+      </tr>
+      <tr>
+          <td>Myometrium</td>
+          <td>子宮肌肉層</td>
+      </tr>
+      <tr>
+          <td>Ovarian cyst</td>
+          <td>卵巢囊腫</td>
+      </tr>
+      <tr>
+          <td>Functional cyst</td>
+          <td>功能性囊腫</td>
+      </tr>
+      <tr>
+          <td>Follicular cyst</td>
+          <td>濾泡囊腫</td>
+      </tr>
+      <tr>
+          <td>Corpus luteal cyst</td>
+          <td>黃體囊腫</td>
+      </tr>
+      <tr>
+          <td>Hemorrhagic cyst</td>
+          <td>出血性囊腫</td>
+      </tr>
+      <tr>
+          <td>Polycystic ovarian disease (PCOS)</td>
+          <td>多囊性卵巢疾病</td>
+      </tr>
+      <tr>
+          <td>Dermoid cyst / Mature teratoma</td>
+          <td>皮樣囊腫/成熟畸胎瘤</td>
+      </tr>
+      <tr>
+          <td>Endometrioma / Chocolate cyst</td>
+          <td>巧克力囊腫</td>
+      </tr>
+      <tr>
+          <td>Ovarian torsion</td>
+          <td>卵巢扭轉</td>
+      </tr>
+      <tr>
+          <td>Pelvic inflammatory disease (PID)</td>
+          <td>骨盆腔發炎性疾病</td>
+      </tr>
+      <tr>
+          <td>Pyosalpinx</td>
+          <td>輸尿管積膿</td>
+      </tr>
+      <tr>
+          <td>Tubo-ovarian abscess (TOA)</td>
+          <td>輸尿管卵巢膿塊</td>
+      </tr>
+      <tr>
+          <td>Tubo-ovarian complex</td>
+          <td>輸尿管卵巢膿塊</td>
+      </tr>
+      <tr>
+          <td>Ectopic pregnancy</td>
+          <td>子宮外孕/异位妊娠</td>
+      </tr>
+      <tr>
+          <td>Gestational sac</td>
+          <td>妊娠囊</td>
+      </tr>
+      <tr>
+          <td>Yolk sac</td>
+          <td>卵黃囊</td>
+      </tr>
+      <tr>
+          <td>Molar pregnancy</td>
+          <td>葡萄胎</td>
+      </tr>
+      <tr>
+          <td>β-HCG</td>
+          <td>β-人類絨毛膜性腺激素</td>
+      </tr>
+      <tr>
+          <td>Fetal anomalies</td>
+          <td>胎兒異常</td>
+      </tr>
+      <tr>
+          <td>Amniotic fluid</td>
+          <td>羊水</td>
+      </tr>
+      <tr>
+          <td>Placenta</td>
+          <td>胎盤</td>
+      </tr>
+      <tr>
+          <td>Abdominal hernia</td>
+          <td>腹部疝氣</td>
+      </tr>
+      <tr>
+          <td>Inguinal hernia</td>
+          <td>腹股溝疝氣</td>
+      </tr>
+      <tr>
+          <td>Valsalva maneuver</td>
+          <td>Valsalva 動作（用力呼氣）</td>
+      </tr>
+      <tr>
+          <td>Appendicitis</td>
+          <td>闌尾炎</td>
+      </tr>
+      <tr>
+          <td>Appendicolith / Fecalith</td>
+          <td>闌尾糞石</td>
+      </tr>
+      <tr>
+          <td>Ascites</td>
+          <td>腹水</td>
+      </tr>
+      <tr>
+          <td>Transudate</td>
+          <td>滲漏液/漏出液</td>
+      </tr>
+      <tr>
+          <td>Exudate</td>
+          <td>滲出液</td>
+      </tr>
+      <tr>
+          <td>Musculoskeletal</td>
+          <td>肌肉骨骼的</td>
+      </tr>
+      <tr>
+          <td>Tendinopathy</td>
+          <td>肌腱病變</td>
+      </tr>
+      <tr>
+          <td>Tenosynovitis</td>
+          <td>腱鞘炎</td>
+      </tr>
+      <tr>
+          <td>Foreign body</td>
+          <td>異物</td>
+      </tr>
+      <tr>
+          <td>Contrast-enhanced ultrasound (CEUS)</td>
+          <td>對比增強超音譜學</td>
+      </tr>
+      <tr>
+          <td>Microbubble contrast agent</td>
+          <td>微氣泡對比劑</td>
+      </tr>
+      <tr>
+          <td>Sonohysterography</td>
+          <td>超音輸卵管道影</td>
+      </tr>
+      <tr>
+          <td>Graded compression</td>
+          <td>等級加壓法</td>
+      </tr>
+      <tr>
+          <td>Anechoic</td>
+          <td>無回聲</td>
+      </tr>
+      <tr>
+          <td>Hypoechoic</td>
+          <td>低回聲</td>
+      </tr>
+      <tr>
+          <td>Hyperechoic</td>
+          <td>高回聲</td>
+      </tr>
+      <tr>
+          <td>Sagittal plane</td>
+          <td>矢狀面</td>
+      </tr>
+      <tr>
+          <td>Transverse plane</td>
+          <td>橫斷面</td>
+      </tr>
+      <tr>
+          <td>Acoustic shadowing</td>
+          <td>聲影</td>
+      </tr>
+      <tr>
+          <td>Acoustic enhancement</td>
+          <td>聲音增強</td>
+      </tr>
+      <tr>
+          <td>Tram-track appearance</td>
+          <td>電車軌道徵</td>
+      </tr>
+      <tr>
+          <td>Snowstorm appearance</td>
+          <td>雪暴樣外觀</td>
+      </tr>
+      <tr>
+          <td>M-mode</td>
+          <td>M 模式</td>
+      </tr>
+      <tr>
+          <td>B-mode</td>
+          <td>B 模式</td>
+      </tr>
+      <tr>
+          <td>A-mode</td>
+          <td>A 模式</td>
+      </tr>
+      <tr>
+          <td>HIDA scan</td>
+          <td>肝膽道核醫學掃描</td>
+      </tr>
+      <tr>
+          <td>Hepatobiliary</td>
+          <td>肝膽的</td>
+      </tr>
+      <tr>
+          <td>Gestational age</td>
+          <td>胎齡</td>
+      </tr>
+      <tr>
+          <td>Crown-rump length (CRL)</td>
+          <td>頭臀長</td>
+      </tr>
+      <tr>
+          <td>In vitro fertilization (IVF)</td>
+          <td>體外受精</td>
+      </tr>
+      <tr>
+          <td>Heterotopic pregnancy</td>
+          <td>子宮內外同時懷孕</td>
+      </tr>
+      <tr>
+          <td>Dystopia cordis</td>
+          <td>心臟異位</td>
+      </tr>
+      <tr>
+          <td>Anencephaly</td>
+          <td>無腦畸形</td>
+      </tr>
+      <tr>
+          <td>Malignant</td>
+          <td>惡性</td>
+      </tr>
+      <tr>
+          <td>Benign</td>
+          <td>良性</td>
+      </tr>
+      <tr>
+          <td>Bilateral</td>
+          <td>雙側</td>
+      </tr>
+      <tr>
+          <td>Unilateral</td>
+          <td>單側</td>
+      </tr>
+      <tr>
+          <td>Septation</td>
+          <td>隔膜</td>
+      </tr>
+      <tr>
+          <td>Papillary projection</td>
+          <td>乳頭狀突起</td>
+      </tr>
+      <tr>
+          <td>Corpus luteum</td>
+          <td>黃體</td>
+      </tr>
+      <tr>
+          <td>Follicle</td>
+          <td>濾泡</td>
+      </tr>
+      <tr>
+          <td>Ovulation</td>
+          <td>排卵</td>
+      </tr>
+      <tr>
+          <td>Menstruation</td>
+          <td>月經</td>
+      </tr>
+      <tr>
+          <td>Menopause</td>
+          <td>停經/更年期</td>
+      </tr>
+      <tr>
+          <td>Premenopausal</td>
+          <td>停經前</td>
+      </tr>
+      <tr>
+          <td>Postmenopausal</td>
+          <td>停經後</td>
+      </tr>
+      <tr>
+          <td>Anteverted / Retroverted</td>
+          <td>前傾/後傾</td>
+      </tr>
+      <tr>
+          <td>Anteflexed / Retroflexed</td>
+          <td>前屈/後屈</td>
+      </tr>
+      <tr>
+          <td>Cervix</td>
+          <td>子宮頸</td>
+      </tr>
+      <tr>
+          <td>Vagina</td>
+          <td>陰道</td>
+      </tr>
+      <tr>
+          <td>Cul-de-sac</td>
+          <td>道格拉斯窩/直腸子宫窩</td>
+      </tr>
+      <tr>
+          <td>Paracentesis</td>
+          <td>腹腔穿刺放液</td>
+      </tr>
+      <tr>
+          <td>Tethered</td>
+          <td>粘連/束縛</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="case-quiz-18-解答">Case Quiz 18 解答</h2>
+<p><strong>（PDF 第 221 頁）</strong></p>
+<blockquote>
+<p>腎臟上極有一個無回聲腫塊（白色箭頭），有強 Through-transmission（黑色箭頭），符合<strong>腎臟單純囊腫</strong>。單純囊腫相對常見，幾乎總是臨床上無症狀，很少可能出血並導致急性疼痛。</p>
+</blockquote>
+<hr>
+<p><em>本章由 Learning Radiology, 4th Edition, Peter S. Wang, MD 編寫</em></p>
+
+
+</main>
+<footer>
+<p>Learning Radiology 學習放射科 | 學習放射科基礎知識 | 原文：Learning Radiology 5th Edition (2024)</p>
+</footer>
+</body>
+</html>

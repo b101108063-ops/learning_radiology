@@ -54,7 +54,7 @@ weight: 10
 
 - **後縱隔**最常見的腫瘤類型
 - 包括：**神經纖維瘤（neurofibroma）**、**許旺細胞瘤（Schwannoma）**、**神經節瘤（ganglioneuroma）**、**神經母細胞瘤（neuroblastoma）**
-- **神經鞘瘤（Schwannoma）**最常見，幾乎總是良性
+- **神經鞘瘤（Schwannoma）** 最常見，幾乎總是良性
 - 常發生於 **20-50 歲**，生長緩慢，可能晚期才出現症狀
 
 ---
@@ -64,7 +64,7 @@ weight: 10
 ### 定義
 
 - **結節（Nodule）**：直徑 **< 3 cm**
-- **腫塊（Mass）**：直�徑 **> 3 cm**
+- **腫塊（Mass）**：直徑 **> 3 cm**
 
 ### 良性与恶性結節的鑑別（Benign vs. Malignant）
 
@@ -133,7 +133,7 @@ weight: 10
 
 - **胸部 X 光片**：可能正常或非特異性（浸潤、胸水）
 - **Konstantin 結構（knuckle sign）**：中心肺动脉突出
-- ** Hampton's hump**：楔形肺基底朝向胸壁的浸潤（肺梗死區域）
+- **Hampton's hump**：楔形肺基底朝向胸壁的浸潤（肺梗死區域）
 
 ### 診斷方法
 

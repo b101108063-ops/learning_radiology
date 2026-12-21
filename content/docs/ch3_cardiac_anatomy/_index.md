@@ -48,8 +48,8 @@ weight: 3
 
 3. **容量過載（Volume overload）比壓力過載（Pressure overload）造成更明顯的 chamber 擴大**
    - **regurgitant valve（逆流瓣膜）比 stenotic valve（狹窄瓣膜）造成的心臟更大**
-   - 例如：**aortic regurgitation（主動脈瓣逆流）**的心臟通常比 **aortic stenosis（主動脈瓣狹窄）** 大
-   - **mitral regurgitation（二尖瓣逆流）**的左心房通常比 **mitral stenosis（二尖瓣狹窄）** 大
+   - 例如：**aortic regurgitation（主動脈瓣逆流）** 的心臟通常比 **aortic stenosis（主動脈瓣狹窄）** 大
+   - **mitral regurgitation（二尖瓣逆流）** 的左心房通常比 **mitral stenosis（二尖瓣狹窄）** 大
 
 ---
 

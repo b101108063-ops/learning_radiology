@@ -21,7 +21,7 @@ weight: 19
 
 ### 都卜勒原理（Doppler Principle）
 
-超聲波訊號從** stationary（靜止）**物體反射時，返回訊號頻率理論上與發射頻率相同。當訊號從** moving（移動）**物體（如血液細胞）反射時，頻率會根據目標速度而改變——這就是**都卜勒效應（Doppler effect）**。
+超聲波訊號從 **stationary（靜止）** 物體反射時，返回訊號頻率理論上與發射頻率相同。當訊號從 **moving（移動）** 物體（如血液細胞）反射時，頻率會根據目標速度而改變——這就是**都卜勒效應（Doppler effect）**。
 
 **臨床應用：**
 - 當血管狹窄時，血流速度必須增加才能通過較小的管腔
@@ -31,7 +31,7 @@ weight: 19
 
 ### 頸動脈疾病（Carotid Arteries）
 
-- **Carotid ultrasonography（頸動脈超聲波）**是非侵入性評估顱外 atherosclerotic disease（粥狀硬化疾病）的首選檢查
+- **Carotid ultrasonography（頸動脈超聲波）** 是非侵入性評估顱外 atherosclerotic disease（粥狀硬化疾病）的首選檢查
 - 也用於評估頸部雜音、術前篩檢、以及術後血管通暢性評估
 - **當狹窄超過 50% 時，血流速度會升高**
 - 超聲波可評估：
@@ -43,7 +43,7 @@ weight: 19
 ### 周邊血管疾病（Peripheral Artery Disease, PAD）
 
 - 主因為 atherosclerotic plaques（粥狀硬化斑塊）沉積在四肢血管
-- 導致**間歇性跛行（claudication）**或休息時疼痛
+- 導致**間歇性跛行（claudication）** 或休息時疼痛
 
 **風險因子：**
 - 吸煙、糖尿病、高血壓、高血脂、男性、黑人種族
@@ -120,7 +120,7 @@ weight: 19
 
 
 - **新生兒顱內出血**常見於早產兒，尤其是妊娠<34週
-- **Germinal matrix（腦室膜）**位於尾狀核與丘腦之間的室管膜下區，是胎兒發育中神經細胞的來源
+- **Germinal matrix（腦室膜）** 位於尾狀核與丘腦之間的室管膜下區，是胎兒發育中神經細胞的來源
 - 出血在此處發生，因為此處血管豐富但脆弱
 
 **超聲波表現：**

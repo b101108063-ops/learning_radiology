@@ -24,7 +24,7 @@ weight: 17
 
 ### 視頻吞嚥檢查（Video Esophagography）
 
-- 診斷和記錄**吸入（aspiration）**的首選檢查
+- 診斷和記錄**吸入（aspiration）** 的首選檢查
 - fluoroscopy 配合數位/錄影動態捕捉
 
 ### 橫向收縮波（Tertiary Waves）
@@ -169,7 +169,7 @@ weight: 17
 
 > ⚠️ **重要**：
 > - 大多數結腸息肉為**增生性息肉（hyperplastic polyps）**，**無惡性潛能**
-> - **腺瘤性息肉（Adenomatous polyps）**有低度惡性潛能，與息肉大小相關
+> - **腺瘤性息肉（Adenomatous polyps）** 有低度惡性潛能，與息肉大小相關
 > - **>1.5 cm 的腺瘤性息肉約有 10% 為惡性**
 > - 早期偵測和移除腺瘤性息肉可降低惡性轉化的機會
 
@@ -180,7 +180,7 @@ weight: 17
 ### 腸套疊（Intussusception）
 
 - 息肉可作為 lead point，拖著一段腸道套入遠端腸腔
-- 特徵性**螺旋彈簧徵（coiled-spring appearance）**在鋇劑灌腸檢查上
+- 特徵性**螺旋彈簧徵（coiled-spring appearance）** 在鋇劑灌腸檢查上
 
 ![Intussusception](/learning_radiology/images/ch17/ch17_p206_1.jpeg)
 ### Fig. 17.12 Intussusception, Barium Enema and CT Scan

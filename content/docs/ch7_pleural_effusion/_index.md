@@ -16,7 +16,7 @@ weight: 7
 
 ## 什麼是肋膜積液（What is a Pleural Effusion?）
 
-- **肋膜積液**是液體堆積在**臟層肋膜（visceral pleura）**與**壁層肋膜（parietal pleura）**之間的潛在空間（potential space）
+- **肋膜積液**是液體堆積在**臟層肋膜（visceral pleura）** 與**壁層肋膜（parietal pleura）** 之間的潛在空間（potential space）
 - 正常情況下，肋膜腔含有少量液體（約 5-15 mL），具有潤滑作用
 - 當液體異常增加時，即形成肋膜積液
 
@@ -57,7 +57,7 @@ weight: 7
 ### 積液的位置與分布（Location and Distribution）
 
 - **大多數肋膜積液初始堆積於**：橫膈與肺底之間，稱為**肺下積液（subpulmonic effusion）**
-- **隨著積液量增加**：形成**半月形（meniscus shape）**外觀
+- **隨著積液量增加**：形成**半月形（meniscus shape）** 外觀
 - **非常大積液**：可能類似腫瘤，導致縱隔結構向對側移位
 
 ### 游離液 vs. 分隔液（Free-flowing vs. Loculated）
@@ -73,7 +73,7 @@ weight: 7
 
 ### 葉間積液（Fissural Pseudotumors / Vanishing Tumors）
 
-- 堆積在**肺葉間裂縫（fissures）**中的肋膜積液
+- 堆積在**肺葉間裂縫（fissures）** 中的肋膜積液
 - 最常見於**充血性心臟衰竭（CHF）**
 - 邊界銳利，當心臟衰竭治療後積液會消退
 
@@ -107,9 +107,9 @@ weight: 7
 4. 大多數積液初始堆積在橫膈與肺底之間（**肺下積液**）；隨量增加形成半月形外觀
 5. 非常大的積液可能類似腫塊，導致縱隔結構向對側移位
 6. 沒有肋膜粘連時，積液會自由流動並隨姿勢改變位置；有粘連時（通常來自舊感染或血胸），積液會**分隔（loculated）**，外觀不尋常
-7. **假腫瘤（pseudotumor）**是積液堆積在肺裂中（最常見於小裂），最常續發於充血性心臟衰竭；治療心臟衰竭後會消退
-8. **層狀積液（laminar effusion）**最好在側位片肋骨橫膈角上方辨識，最常見於 CHF 或淋巴管癌轉移
-9. **水氣胸（hydropneumothorax）**同時含空氣與液體，在直立胸片上可見直線型空氣-液體界面
+7. **假腫瘤（pseudotumor）** 是積液堆積在肺裂中（最常見於小裂），最常續發於充血性心臟衰竭；治療心臟衰竭後會消退
+8. **層狀積液（laminar effusion）** 最好在側位片肋骨橫膈角上方辨識，最常見於 CHF 或淋巴管癌轉移
+9. **水氣胸（hydropneumothorax）** 同時含空氣與液體，在直立胸片上可見直線型空氣-液體界面
 
 ---
 

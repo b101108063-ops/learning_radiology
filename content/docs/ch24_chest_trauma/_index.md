@@ -56,7 +56,7 @@ weight: 24
 - 臟層肋膜（visceral pleura）隨肺臟向肺門收縮
 - 臟層肋膜在氣胸時變得可見
 
-> ⚠️ **必須能夠識別臟層肋膜線（visceral pleural line）**才能做出氣胸的確定診斷
+> ⚠️ **必須能夠識別臟層肋膜線（visceral pleural line）** 才能做出氣胸的確定診斷
 
 ### 辨識氣胸的關鍵徵象（Box 24.2）
 

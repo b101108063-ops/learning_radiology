@@ -18,7 +18,7 @@ weight: 20
 
 ### 氫原子核與磁場
 
-- 臨床 MRI 掃描儀利用**氫原子核（ hydrogen nuclei）**的特性（一個質子）
+- 臨床 MRI 掃描儀利用**氫原子核（ hydrogen nuclei）** 的特性（一個質子）
 - 每個質子帶正電荷並有**自旋（spin）**——移動的電荷產生磁場，使每個質子像一個小磁鐵（**magnetic moment，磁矩**）
 
 **當患者進入 MRI 掃描儀：**
@@ -32,7 +32,7 @@ weight: 20
 
 1. 發射線圈（Transmitter coils）發送短暫的**射頻（RF）脈衝**
 2. RF 脈衝使質子偏離原本與主磁場對齊的方向
-3. 當 RF 脈衝**關閉**，質子**弛緩（relax）**並重新對齊主磁場
+3. 當 RF 脈衝**關閉**，質子**弛緩（relax）** 並重新對齊主磁場
 4. 質子釋放能量，產生**射頻訊號（echo）**，被接收線圈偵測
 5. 電腦將接收到的訊號重建為影像
 
@@ -67,7 +67,7 @@ weight: 20
 ### T1 弛緩（T1 Relaxation）
 
 - T1 = **縱向弛緩時間（longitudinal relaxation time）**
-- 質子從橫向平面**恢復到縱向（平行於磁場）**所需的時間
+- 質子從橫向平面**恢復到縱向（平行於磁場）** 所需的時間
 
 ### T2 弛緩（T2 Relaxation）
 
@@ -117,7 +117,7 @@ weight: 20
 
 ### 脂肪抑制（Fat Suppression）
 
-- MRI 可選擇性**抑制（cancel out）**某些組織的信號
+- MRI 可選擇性**抑制（cancel out）** 某些組織的信號
 - 最常用於脂肪——使脂肪在脂肪抑制影像上變**暗（Dark）**
 
 **臨床應用：**
@@ -173,7 +173,7 @@ weight: 20
 - **Gadolinium 不建議用於孕婦**——會穿過胎盤
 
 #### 腎功能不全
-- **Nephrogenic Systemic Fibrosis（NSF，腎源性全身纖維化）**與 gadolinium 相關
+- **Nephrogenic Systemic Fibrosis（NSF，腎源性全身纖維化）** 與 gadolinium 相關
 - 現今常用的**group II gadolinium 製劑** NSF 風險可忽略不計
 
 ---

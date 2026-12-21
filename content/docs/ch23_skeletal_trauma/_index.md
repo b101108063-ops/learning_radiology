@@ -11,7 +11,7 @@ weight: 23
 
 ## 📖 章節摘要
 
-本章節系統性介紹**骨折（fracture）**的分類與描述方式。骨折的描述主要基於四個參數：碎片數量、骨折線方向、碎片間的空間關係、以及是否與外界相通。此外，也涵蓋常見的骨折 eponym（如 Colles、Smith、Jones 骨折等）、隱匿性骨折、骨折癒合過程、脊椎創傷、以及病理性骨折。
+本章節系統性介紹**骨折（fracture）** 的分類與描述方式。骨折的描述主要基於四個參數：碎片數量、骨折線方向、碎片間的空間關係、以及是否與外界相通。此外，也涵蓋常見的骨折 eponym（如 Colles、Smith、Jones 骨折等）、隱匿性骨折、骨折癒合過程、脊椎創傷、以及病理性骨折。
 
 ---
 
@@ -273,7 +273,7 @@ weight: 23
 
 ### 癒合過程：
 1. **立即**：骨折處**出血**
-2. **數週後**：**造骨細胞（osteoclasts）**移除受損骨頭，骨折線可能輕微變寬
+2. **數週後**：**造骨細胞（osteoclasts）** 移除受損骨頭，骨折線可能輕微變寬
 3. **數週後**：新骨（**callus / 骨痂**）開始橋接骨折縫隙
 
 ### 兩種癒合方式：
@@ -311,7 +311,7 @@ weight: 23
 - 脊椎骨折比四肢骨折少見，但因**脊髓損傷**的風險而特別重要
 - **CT** 已取代傳統 X 光，成為評估脊椎創傷的首選
 - 最常見於 **T12、L1、L2**，佔所有胸腰椎骨折的 **50% 以上**
-- **壓迫性骨折（Compression fracture）**是最常見的脊椎骨折類型
+- **壓迫性骨折（Compression fracture）** 是最常見的脊椎骨折類型
 
 ### 三條頸椎線（The Three Cervical Lines）
 
@@ -329,8 +329,8 @@ weight: 23
 ### Jefferson Fracture（C1 骨折）
 
 - **C1 的骨折**，通常涉及**前弓和後弓**
-- 由**軸向負荷損傷（axial loading）**造成（如：跳水頭部撞擊池底）
-- **特徵（radiographic hallmark）**：張口位（open-mouth view）上，C1 的**側塊（lateral masses）**相對於 C2 **雙側向外側偏移**
+- 由**軸向負荷損傷（axial loading）** 造成（如：跳水頭部撞擊池底）
+- **特徵（radiographic hallmark）**：張口位（open-mouth view）上，C1 的**側塊（lateral masses）** 相對於 C2 **雙側向外側偏移**
 - **是一種自減壓骨折（self-decompressing fracture）**，通常**不會有神經學缺陷**
 
 ![Jefferson Fracture](/learning_radiology/images/ch23/ch23_p316_1.jpeg)
@@ -339,7 +339,7 @@ weight: 23
 ### Hangman's Fracture（C2 後方結構骨折）
 
 - **C2 後方結構**的骨折
-- 由**過伸-擠壓損傷（hyperextension-compression）**造成（如：未繫安全帶的車禍中，額頭撞擊擋風玻璃）
+- 由**過伸-擠壓損傷（hyperextension-compression）** 造成（如：未繫安全帶的車禍中，額頭撞擊擋風玻璃）
 - 骨折**有效分離**了 C2 椎體的後方與前方，使 C2 前方部分**向前滑脫到 C3 上**
 - 通常**無神經學缺陷**（因為椎管變寬）
 
@@ -369,7 +369,7 @@ weight: 23
 
 ### Locked Facets（鎖定小關節）
 
-- 由**過度屈曲（hyperflexion）**造成
+- 由**過度屈曲（hyperflexion）** 造成
 - 下關節面滑移到上方椎體下關節面的**前方**
 - 滑脫至少為椎體前後徑的 **50%**
 - 幾乎**必然導致神經學損傷**

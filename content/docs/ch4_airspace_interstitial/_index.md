@@ -158,7 +158,7 @@ Interstitial lung disease 在 X 光上呈現離散的「顆粒」狀病變，分
 
 ### 📦 Interstitial Lung Disease 特徵總整理（Box 4.3）
 
-- 呈現**網狀（reticular）、結節狀（nodular）或網結狀（reticulonodular）**模式
+- 呈現**網狀（reticular）、結節狀（nodular）或網結狀（reticulonodular）** 模式
 - 疾病「顆粒」被**正常充氣肺組織**分隔
 - 邊緣**銳利、離散**
 - 可為局竃性或瀰漫性分布
@@ -328,7 +328,7 @@ CT 軸位片顯示肺底部、周邊分布的異常，符合 UIP 典型分布。
 
 ## 🟤 Mixed Airspace & Interstitial Disease——結核病
 
-並非所有疾病都遵守單一模式的規則，有些疾病同時呈現兩種模式，或先以 airspace 表現，後續演變為 interstitial。**結核病（Tuberculosis, TB）**就是典型的混合型疾病。
+並非所有疾病都遵守單一模式的規則，有些疾病同時呈現兩種模式，或先以 airspace 表現，後續演變為 interstitial。**結核病（Tuberculosis, TB）** 就是典型的混合型疾病。
 
 全球約 **1/3 人口**已感染 Mycobacterium tuberculosis。美國結核病發生率下降，但開發中國家仍在上升。大多數感染者無症狀，約 1/10 會發展成活動性結核。
 
@@ -355,7 +355,7 @@ CT 軸位片顯示肺底部、周邊分布的異常，符合 UIP 典型分布。
 
 ![Fig. 4.17 結核性肋膜積液](/learning_radiology/images/ch4/ch4_p057_4.jpeg)
 
-右側大型肋膜積液（箭頭）。結核性積液為滲出液，可見於初發或再發型結核，但更常見於初發型。通常為單側，且有** loculate（分隔）傾向**。患者可能症狀輕微但積液已大量。
+右側大型肋膜積液（箭頭）。結核性積液為滲出液，可見於初發或再發型結核，但更常見於初發型。通常為單側，且有 **loculate（分隔）傾向**。患者可能症狀輕微但積液已大量。
 
 ---
 

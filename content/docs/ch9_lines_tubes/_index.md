@@ -45,7 +45,7 @@ weight: 9
 ### 適應症（Why They Are Used）
 
 - 喉部或以上水平的气道阻塞
-- 需要**長期（>21 天）**機械通氣的呼吸衰竭
+- 需要**長期（>21 天）** 機械通氣的呼吸衰竭
 - 睡眠呼吸中止症的氣道阻塞
 - 影響吞嚥或呼吸的肌肉麻痺
 
@@ -67,7 +67,7 @@ weight: 9
 ### 正確放置（Correct Placement）
 
 - 導管尖應位於**上腔靜脈（Superior Vena Cava, SVC）**或**右心房上部**
-- **鎖骨下靜脈（Subclavian vein）**或**內頸靜脈（Internal jugular vein）**是最常見的置入路徑
+- **鎖骨下靜脈（Subclavian vein）** 或**內頸靜脈（Internal jugular vein）** 是最常見的置入路徑
 
 ### 錯誤放置與併發症（Incorrect Placement & Complications）
 
@@ -145,7 +145,7 @@ weight: 9
 
 - 理想位置：管尖在**幽門後（postpyloric）**，即**十二指腸或空腸**
 - 置入胃內也很常見
-- 管尖可由**附有金屬重量（weighted metallic tip）**的線性不透射線標記物識別
+- 管尖可由**附有金屬重量（weighted metallic tip）** 的線性不透射線標記物識別
 
 ### 錯誤放置與併發症（Incorrect Placement & Complications）
 

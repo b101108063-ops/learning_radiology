@@ -13,7 +13,7 @@ weight: 28
 
 ## 章節摘要
 
-本章介紹**介入放射學（Interventional Radiology）**的核心概念，涵蓋微創影像導引診斷與治療技術。從血管通路建立、肺栓塞處理、腫瘤消融到血管修復，系統性講解各種常見介入手術的適應症、操作流程、效益與風險。
+本章介紹**介入放射學（Interventional Radiology）** 的核心概念，涵蓋微創影像導引診斷與治療技術。從血管通路建立、肺栓塞處理、腫瘤消融到血管修復，系統性講解各種常見介入手術的適應症、操作流程、效益與風險。
 
 ---
 
@@ -130,7 +130,7 @@ weight: 28
 2. 規劃皮膚穿刺點→結節的路徑
 3. 避開血管、神經，減少胸膜穿刺次數
 4. 影像導引確認針尖在病灶内
-5. 可同時留置**游離標記（fiducial marker）**供日後放射治療定位
+5. 可同時留置**游離標記（fiducial marker）** 供日後放射治療定位
 
 ### 風險
 
@@ -218,7 +218,7 @@ TIPS = Transjugular Intrahepatic Portosystemic Shunt
 
 ### 重要觀念（IMPORTANT POINTS）
 
-> **肝性腦病變（Hepatic Encephalopathy）**是常見術後併發症：血液繞過肝臟未被解毒，氨等副產物增加。多可藥物控制。
+> **肝性腦病變（Hepatic Encephalopathy）** 是常見術後併發症：血液繞過肝臟未被解毒，氨等副產物增加。多可藥物控制。
 
 ![Fig. 28.10 肝硬化與靜脈曲張](/learning_radiology/images/ch28/ch28_p392_1.jpeg)
 ### Fig. 28.10 Cirrhosis and Varices

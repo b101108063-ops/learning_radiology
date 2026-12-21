@@ -104,7 +104,7 @@ weight: 2
 
 ## 三、側位胸片 (Lateral Chest Radiograph)
 
-標準兩視野胸腔檢查包括：**正面（frontal）**與**左側位（left lateral）**站立片。
+標準兩視野胸腔檢查包括：**正面（frontal）** 與**左側位（left lateral）** 站立片。
 
 ### Box 2.1 為什麼要看側位片？
 
@@ -136,7 +136,7 @@ weight: 2
 
 > **診斷陷阱 ⚠️：**
 > 進行側位片時，病人應將雙手高舉過頭。如果病人太虛弱無法抬手，**手臂的軟組織陰影**會重疊在胸骨後空間，**可能被誤認為淋巴結病變**。
-> 解決方法：找出**肱骨（humerus）**的位置來確認是否為手臂陰影（見 Fig. 2.8）
+> 解決方法：找出**肱骨（humerus）** 的位置來確認是否為手臂陰影（見 Fig. 2.8）
 
 ![手臂陰影覆蓋胸骨後空間](/learning_radiology/images/ch2/ch2_p032_1.jpeg)
 ![Fig. 2.8](/learning_radiology/images/ch2/ch2_p032_1.jpeg)

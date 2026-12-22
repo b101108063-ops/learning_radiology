@@ -1,0 +1,48 @@
+# 網站設定：書名、首頁分組（只供瀏覽）。新增的章節會自動列入；沒對到分組的會列在「其他」。
+title: Learning Radiology
+sub: Recognizing the Basics 中文學習筆記，共 {n} 章
+hint: 搜尋徵象、疾病或檢查
+example: pneumothorax
+order: weight
+kinds: section
+skip:
+- _index.md
+- docs/_index.md
+groups:
+- {name: 胸部與心臟, from: 1, to: 11}
+- {name: 腹部, from: 12, to: 17}
+- {name: 超音波與 MRI, from: 18, to: 20}
+- {name: 骨骼與脊椎, from: 21, to: 23}
+- {name: 創傷、腦與兒科, from: 24, to: 27}
+- {name: 介入與乳房, from: 28, to: 29}
+# 章名（覆寫頁面自己的 title）
+titles:
+  docs/ch1_recognizing_anything/_index.md: 辨識一切：過去、現在與未來
+  docs/ch2_pulmonary_anatomy/_index.md: 辨識正常肺部解剖
+  docs/ch3_cardiac_anatomy/_index.md: 辨識正常心臟解剖
+  docs/ch4_airspace_interstitial/_index.md: 辨識肺部浸潤病變（Airspace vs Interstitial）
+  docs/ch5_opacified_hemithorax/_index.md: 辨識肺部實化與不透性病變
+  docs/ch6_atelectasis/_index.md: 辨識肺塌陷（Atelectasis）
+  docs/ch7_pleural_effusion/_index.md: 辨識肋膜積液（Pleural Effusion）
+  docs/ch8_pneumonia/_index.md: 辨識肺炎（Pneumonia）
+  docs/ch9_lines_tubes/_index.md: 辨識管路與導管位置
+  docs/ch10_other_chest/_index.md: 辨識其他胸部疾病
+  docs/ch11_adult_heart/_index.md: 辨識成人心臟疾病
+  docs/ch12_normal_abdomen/_index.md: 辨識正常腹部：傳統X光
+  docs/ch13_abdomen_ct/_index.md: 辨識正常腹部：CT
+  docs/ch14_bowel_obstruction/_index.md: 辨識腸道阻塞與麻痺性腸氣
+  docs/ch15_extraluminal_air/_index.md: 辨識腹腔游離空氣
+  docs/ch16_calcifications/_index.md: 辨識異常鈣化
+  docs/ch17_gi_hepatobiliary/_index.md: 辨識胃腸道、肝膽、泌尿異常
+  docs/ch18_ultrasound/_index.md: 超音波原理與應用
+  docs/ch19_vascular_pocus/_index.md: 血管、小兒與床邊超音波
+  docs/ch20_mri/_index.md: 磁振造影原理
+  docs/ch21_appendicular/_index.md: 辨識四肢關節疾病
+  docs/ch22_spine/_index.md: 辨識脊椎疾病
+  docs/ch23_skeletal_trauma/_index.md: 辨識骨骼創傷
+  docs/ch24_chest_trauma/_index.md: 辨識胸部創傷
+  docs/ch25_abdomen_trauma/_index.md: 辨識腹部與骨盆腔創傷
+  docs/ch26_brain/_index.md: 辨識腦腫瘤與創傷
+  docs/ch27_pediatric/_index.md: 辨識兒科疾病
+  docs/ch28_interventional/_index.md: 影像導引介入治療
+  docs/ch29_breast/_index.md: 乳房影像
